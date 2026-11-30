@@ -3,7 +3,7 @@
   "name": "Bioderma Sensibio H2O Eye Biphasic Micellar Makeup Remover for Sensitive Skin 125ml",
   "url": "https://www.chemistwarehouse.com.au/buy/117363/bioderma-sensibio-h2o-eye-biphasic-micellar-makeup-remover-for-sensitive-skin-125ml",
   "currency": "AUD",
-  "current_price": 22.04,
+  "current_price": 19.39,
   "rrp": 27.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -40,9 +40,13 @@
     {
       "date": "2026-11-26",
       "price": 22.04
+    },
+    {
+      "date": "2026-11-30",
+      "price": 19.39
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

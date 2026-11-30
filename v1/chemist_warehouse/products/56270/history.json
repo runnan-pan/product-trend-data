@@ -3,7 +3,7 @@
   "name": "Morning Fresh Dishwashing Liquid 1.25lt Lemon",
   "url": "https://www.chemistwarehouse.com.au/buy/56270/morning-fresh-dishwashing-liquid-1-25lt-lemon",
   "currency": "AUD",
-  "current_price": 10.79,
+  "current_price": 7.74,
   "rrp": 15.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-26",
       "price": 10.79
+    },
+    {
+      "date": "2026-11-30",
+      "price": 7.74
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

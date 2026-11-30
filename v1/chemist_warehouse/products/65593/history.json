@@ -3,7 +3,7 @@
   "name": "Gillette Mach 3 Sensitive 8 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/65593/gillette-mach-3-sensitive-8-pack",
   "currency": "AUD",
-  "current_price": 17.32,
+  "current_price": 22.99,
   "rrp": 38.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-26",
       "price": 17.32
+    },
+    {
+      "date": "2026-11-30",
+      "price": 22.99
     }
   ],
-  "snapshot_days": 95,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 98,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

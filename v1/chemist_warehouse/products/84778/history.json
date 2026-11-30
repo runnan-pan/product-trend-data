@@ -3,7 +3,7 @@
   "name": "OsmoLax Relief Laxative Powder 49 Dose 833g - Macrogol Constipation Relief with No Salty Taste, Flavour Free & Salt Free",
   "url": "https://www.chemistwarehouse.com.au/buy/84778/osmolax-relief-laxative-powder-49-dose-833g-macrogol-constipation-relief-with-no-salty-taste-flavour-free-salt-free",
   "currency": "AUD",
-  "current_price": 26.54,
+  "current_price": 23.79,
   "rrp": 33.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-26",
       "price": 26.54
+    },
+    {
+      "date": "2026-11-30",
+      "price": 23.79
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

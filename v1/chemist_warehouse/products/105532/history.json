@@ -3,7 +3,7 @@
   "name": "Freezeframe Pigment Clear Face Solutions 25ml",
   "url": "https://www.chemistwarehouse.com.au/buy/105532/freezeframe-pigment-clear-face-solutions-25ml",
   "currency": "AUD",
-  "current_price": 53.54,
+  "current_price": 47.99,
   "rrp": 69.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-26",
       "price": 53.54
+    },
+    {
+      "date": "2026-11-30",
+      "price": 47.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -3,7 +3,7 @@
   "name": "Nexcare Micropore Gentle Paper Tape White 50.8mm x 9.14m",
   "url": "https://www.chemistwarehouse.com.au/buy/50526/nexcare-micropore-gentle-paper-tape-white-50-8mm-x-9-14m",
   "currency": "AUD",
-  "current_price": 8.54,
+  "current_price": 9.49,
   "rrp": 10.29,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-26",
       "price": 8.54
+    },
+    {
+      "date": "2026-11-30",
+      "price": 9.49
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

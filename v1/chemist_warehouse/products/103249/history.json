@@ -3,7 +3,7 @@
   "name": "Bioderma Atoderm Intensive Gel Moussant Hydrating Foaming Cleanser 500ml",
   "url": "https://www.chemistwarehouse.com.au/buy/103249/bioderma-atoderm-intensive-gel-moussant-hydrating-foaming-cleanser-500ml",
   "currency": "AUD",
-  "current_price": 28.79,
+  "current_price": 25.69,
   "rrp": 36.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-26",
       "price": 28.79
+    },
+    {
+      "date": "2026-11-30",
+      "price": 25.69
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

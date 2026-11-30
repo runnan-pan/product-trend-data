@@ -3,7 +3,7 @@
   "name": "My Beauty Hair Poly Band 72 Pack Brown",
   "url": "https://www.chemistwarehouse.com.au/buy/104355/my-beauty-hair-poly-band-72-pack-brown",
   "currency": "AUD",
-  "current_price": 5.39,
+  "current_price": 5.99,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-26",
       "price": 5.39
+    },
+    {
+      "date": "2026-11-30",
+      "price": 5.99
     }
   ],
-  "snapshot_days": 95,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 98,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

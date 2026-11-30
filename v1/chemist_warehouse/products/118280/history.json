@@ -3,7 +3,7 @@
   "name": "Infacol Effective Colic Relief 85ml",
   "url": "https://www.chemistwarehouse.com.au/buy/118280/infacol-effective-colic-relief-85ml",
   "currency": "AUD",
-  "current_price": 25.19,
+  "current_price": 27.99,
   "rrp": 28.19,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-26",
       "price": 25.19
+    },
+    {
+      "date": "2026-11-30",
+      "price": 27.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

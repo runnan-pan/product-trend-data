@@ -3,7 +3,7 @@
   "name": "Musashi Plant Protein Vanilla 900g",
   "url": "https://www.chemistwarehouse.com.au/buy/91360/musashi-plant-protein-vanilla-900g",
   "currency": "AUD",
-  "current_price": 33.74,
+  "current_price": 44.99,
   "rrp": 74.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-26",
       "price": 33.74
+    },
+    {
+      "date": "2026-11-30",
+      "price": 44.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

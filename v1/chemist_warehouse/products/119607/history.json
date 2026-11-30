@@ -3,7 +3,7 @@
   "name": "Essano Vitamin C Facial Oil 20ml",
   "url": "https://www.chemistwarehouse.com.au/buy/119607/essano-vitamin-c-facial-oil-20ml",
   "currency": "AUD",
-  "current_price": 23.39,
+  "current_price": 17.99,
   "rrp": 29.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-11-26",
       "price": 23.39
+    },
+    {
+      "date": "2026-11-30",
+      "price": 17.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

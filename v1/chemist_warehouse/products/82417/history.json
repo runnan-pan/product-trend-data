@@ -3,7 +3,7 @@
   "name": "Mustela Hydra-Bebe Body Lotion 300ml",
   "url": "https://www.chemistwarehouse.com.au/buy/82417/mustela-hydra-bebe-body-lotion-300ml",
   "currency": "AUD",
-  "current_price": 24.74,
+  "current_price": 21.29,
   "rrp": 28.4,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-11-26",
       "price": 24.74
+    },
+    {
+      "date": "2026-11-30",
+      "price": 21.29
     }
   ],
-  "snapshot_days": 95,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 98,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

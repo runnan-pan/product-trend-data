@@ -3,7 +3,7 @@
   "name": "Vicks VapoDrops + Cough Honey Lemon Menthol 36 Lozenges",
   "url": "https://www.chemistwarehouse.com.au/buy/82706/vicks-vapodrops-cough-honey-lemon-menthol-36-lozenges",
   "currency": "AUD",
-  "current_price": 9.89,
+  "current_price": 10.99,
   "rrp": 11.9,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-27",
       "price": 9.89
+    },
+    {
+      "date": "2026-11-30",
+      "price": 10.99
     }
   ],
-  "snapshot_days": 95,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 98,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

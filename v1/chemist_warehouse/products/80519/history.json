@@ -3,7 +3,7 @@
   "name": "Metamucil Fibre Supplement Wild Berry Smooth 114 Doses",
   "url": "https://www.chemistwarehouse.com.au/buy/80519/metamucil-fibre-supplement-wild-berry-smooth-114-doses",
   "currency": "AUD",
-  "current_price": 35.0,
+  "current_price": 32.79,
   "rrp": 46.9,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-18",
       "price": 35.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 32.79
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

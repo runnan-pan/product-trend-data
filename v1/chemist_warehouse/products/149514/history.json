@@ -3,7 +3,7 @@
   "name": "Senokot Dual Action 200 Tablets",
   "url": "https://www.chemistwarehouse.com.au/buy/149514/senokot-dual-action-200-tablets",
   "currency": "AUD",
-  "current_price": 20.99,
+  "current_price": 16.49,
   "rrp": 21.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-10-15",
       "price": 20.99
+    },
+    {
+      "date": "2026-11-30",
+      "price": 16.49
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

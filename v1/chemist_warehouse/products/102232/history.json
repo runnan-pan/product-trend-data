@@ -3,7 +3,7 @@
   "name": "Rimmel Lasting Finish Lip Liner Bitten Red 580",
   "url": "https://www.chemistwarehouse.com.au/buy/102232/rimmel-lasting-finish-lip-liner-bitten-red-580",
   "currency": "AUD",
-  "current_price": 6.46,
+  "current_price": 7.69,
   "rrp": 12.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-11-26",
       "price": 6.46
+    },
+    {
+      "date": "2026-11-30",
+      "price": 7.69
     }
   ],
-  "snapshot_days": 95,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 98,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

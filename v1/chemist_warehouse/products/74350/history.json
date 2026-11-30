@@ -3,7 +3,7 @@
   "name": "INC. Shred Max Pro Vanilla Flavour 2kg",
   "url": "https://www.chemistwarehouse.com.au/buy/74350/inc-shred-max-pro-vanilla-flavour-2kg",
   "currency": "AUD",
-  "current_price": 103.49,
+  "current_price": 80.49,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-11-26",
       "price": 103.49
+    },
+    {
+      "date": "2026-11-30",
+      "price": 80.49
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

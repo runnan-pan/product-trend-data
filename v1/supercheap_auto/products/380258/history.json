@@ -3,8 +3,8 @@
   "name": "Ridge Ryder Electric Winch 12V 12000lb",
   "url": "https://www.supercheapauto.com.au/p/ridge-ryder-ridge-ryder-electric-winch-12v-12000lb/380258.html",
   "currency": "AUD",
-  "current_price": 374.25,
-  "rrp": 499.0,
+  "current_price": 499.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -43,9 +43,13 @@
     {
       "date": "2026-11-27",
       "price": 374.25
+    },
+    {
+      "date": "2026-11-30",
+      "price": 499.0
     }
   ],
-  "snapshot_days": 94,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 97,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

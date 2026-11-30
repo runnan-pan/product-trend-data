@@ -3,7 +3,7 @@
   "name": "Optifast VLCD Protein Plus Shake Vanilla 10 Pack 630g",
   "url": "https://www.chemistwarehouse.com.au/buy/139032/optifast-vlcd-protein-plus-shake-vanilla-10-pack-630g",
   "currency": "AUD",
-  "current_price": 47.24,
+  "current_price": 39.99,
   "rrp": 61.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-11-26",
       "price": 47.24
+    },
+    {
+      "date": "2026-11-30",
+      "price": 39.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

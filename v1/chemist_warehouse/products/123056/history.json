@@ -3,7 +3,7 @@
   "name": "Herbal Essences\u00a0Bio Renew\u00a0Argan Oil of Morocco Shampoo 600ml",
   "url": "https://www.chemistwarehouse.com.au/buy/123056/herbal-essences-bio-renew-argan-oil-of-morocco-shampoo-600ml-new",
   "currency": "AUD",
-  "current_price": 13.94,
+  "current_price": 8.74,
   "rrp": 17.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-11-26",
       "price": 13.94
+    },
+    {
+      "date": "2026-11-30",
+      "price": 8.74
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

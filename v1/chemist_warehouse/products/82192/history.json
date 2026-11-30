@@ -3,7 +3,7 @@
   "name": "Redken Pillow Proof Two Day Extender Dry Shampoo 153ml",
   "url": "https://www.chemistwarehouse.com.au/buy/82192/redken-pillow-proof-two-day-extender-dry-shampoo-153ml",
   "currency": "AUD",
-  "current_price": 26.09,
+  "current_price": 28.99,
   "rrp": 39.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-26",
       "price": 26.09
+    },
+    {
+      "date": "2026-11-30",
+      "price": 28.99
     }
   ],
-  "snapshot_days": 96,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 99,
+  "last_seen": "2026-11-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
