@@ -3,8 +3,8 @@
   "name": "Dr Hamid Eyelash and Eyebrow Regrowth 5ml",
   "url": "https://www.chemistwarehouse.com.au/buy/148173/dr-hamid-eyelash-and-eyebrow-regrowth-5ml",
   "currency": "AUD",
-  "current_price": 54.99,
-  "rrp": null,
+  "current_price": 30.24,
+  "rrp": 54.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 54.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 30.24
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

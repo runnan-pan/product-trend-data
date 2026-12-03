@@ -3,9 +3,9 @@
   "name": "Nature's Sunshine Vitamin C 1000 Time Release 150 Tablets",
   "url": "https://www.chemistwarehouse.com.au/buy/153675/nature-s-sunshine-vitamin-c-1000-time-release-150-tablets",
   "currency": "AUD",
-  "current_price": 35.96,
+  "current_price": 40.76,
   "rrp": 47.95,
-  "in_stock": false,
+  "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-12",
       "price": 35.96
+    },
+    {
+      "date": "2026-12-01",
+      "price": 40.76
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

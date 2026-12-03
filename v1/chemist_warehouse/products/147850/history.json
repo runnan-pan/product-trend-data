@@ -3,7 +3,7 @@
   "name": "DreamZ Spring Mattress Pillow Top 7 Zone Pocket Spring  Memory Foam 32CM Queen",
   "url": "https://www.chemistwarehouse.com.au/buy/147850/dreamz-spring-mattress-pillow-top-7-zone-pocket-spring-memory-foam-32cm-queen",
   "currency": "AUD",
-  "current_price": 279.99,
+  "current_price": 321.99,
   "rrp": 799.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-23",
       "price": 279.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 321.99
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

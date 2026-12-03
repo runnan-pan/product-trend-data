@@ -3,7 +3,7 @@
   "name": "Be Fit Food 10 Meal Gluten Free Bundle",
   "url": "https://www.chemistwarehouse.com.au/buy/153994/be-fit-food-10-meal-gluten-free-bundle",
   "currency": "AUD",
-  "current_price": 121.77,
+  "current_price": 135.3,
   "rrp": 139.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-20",
       "price": 121.77
+    },
+    {
+      "date": "2026-12-02",
+      "price": 135.3
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

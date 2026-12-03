@@ -3,17 +3,21 @@
   "name": "Chemical Guys Total Interior Clean & Protectant 30PK Wipes",
   "url": "https://www.supercheapauto.com.au/p/chemical-guys-chemical-guys-total-interior-clean-protectant-30pk-wipes/743686.html",
   "currency": "AUD",
-  "current_price": 27.99,
-  "rrp": null,
+  "current_price": 19.59,
+  "rrp": 27.99,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-30",
       "price": 27.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 19.59
     }
   ],
-  "snapshot_days": 1,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 3,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

@@ -3,7 +3,7 @@
   "name": "BioMagnetic Knee Support Beige",
   "url": "https://www.chemistwarehouse.com.au/buy/130292/biomagnetic-knee-support-beige",
   "currency": "AUD",
-  "current_price": 29.95,
+  "current_price": 37.49,
   "rrp": 45.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-15",
       "price": 29.95
+    },
+    {
+      "date": "2026-12-01",
+      "price": 37.49
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

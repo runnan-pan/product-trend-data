@@ -3,16 +3,12 @@
   "name": "Livingstone Liv-Pore Premium Microporous Surgical Paper Tape With Dispenser 25mm x 9m 12 Pieces/Box",
   "url": "https://www.chemistwarehouse.com.au/buy/154302/livingstone-liv-pore-premium-microporous-surgical-paper-tape-25mm-x-9m-12-pieces-box",
   "currency": "AUD",
-  "current_price": 18.99,
+  "current_price": 21.99,
   "rrp": 24.49,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 21.99
-    },
     {
       "date": "2026-09-07",
       "price": 19.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-12",
       "price": 18.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 21.99
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

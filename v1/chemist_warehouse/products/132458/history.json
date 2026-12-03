@@ -3,7 +3,7 @@
   "name": "Xarelto 15mg Tablets 56 (2 x 28) - Rivaroxaban",
   "url": "https://www.chemistwarehouse.com.au/buy/132458/xarelto-15mg-tablets-56-2-x-28-rivaroxaban",
   "currency": "AUD",
-  "current_price": 25.0,
+  "current_price": 29.0,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 25.0
+    },
+    {
+      "date": "2026-12-01",
+      "price": 29.0
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

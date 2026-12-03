@@ -3,8 +3,8 @@
   "name": "Bedra Bedding Mattress Bed Mattress 3D Mesh Fabric Firm Foam Spring 22cm 7-Zone Single",
   "url": "https://www.chemistwarehouse.com.au/buy/149275/bedra-bedding-mattress-bed-mattress-3d-mesh-fabric-firm-foam-spring-22cm-7-zone-single",
   "currency": "AUD",
-  "current_price": 137.66,
-  "rrp": 169.9,
+  "current_price": 169.9,
+  "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-11",
       "price": 137.66
+    },
+    {
+      "date": "2026-12-01",
+      "price": 169.9
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -3,18 +3,22 @@
   "name": "Tints of Nature Henna Cream Dark Brown 70ml",
   "url": "https://www.chemistwarehouse.com.au/buy/141326/tints-of-nature-henna-cream-dark-brown-70ml",
   "currency": "AUD",
-  "current_price": 21.21,
+  "current_price": 23.95,
   "rrp": 24.95,
-  "in_stock": true,
+  "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-21",
       "price": 21.21
+    },
+    {
+      "date": "2026-12-01",
+      "price": 23.95
     }
   ],
-  "snapshot_days": 10,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

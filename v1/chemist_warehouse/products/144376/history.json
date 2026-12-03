@@ -3,7 +3,7 @@
   "name": "Clevinger Bamboo Memory Foam Seat Cushion Ergonomic Office Chair Car Cushion with Washable Cover 1pc",
   "url": "https://www.chemistwarehouse.com.au/buy/144376/clevinger-bamboo-memory-foam-seat-cushion-1pc",
   "currency": "AUD",
-  "current_price": 42.95,
+  "current_price": 44.99,
   "rrp": 99.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-11-12",
       "price": 42.95
+    },
+    {
+      "date": "2026-12-01",
+      "price": 44.99
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

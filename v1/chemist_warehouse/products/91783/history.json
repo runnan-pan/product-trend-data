@@ -3,7 +3,7 @@
   "name": "L'Oreal Men Expert Hydra Energetic Scrub 100mL",
   "url": "https://www.chemistwarehouse.com.au/buy/91783/l-oreal-men-expert-hydra-energetic-scrub-100ml",
   "currency": "AUD",
-  "current_price": 9.99,
+  "current_price": 8.39,
   "rrp": 11.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-30",
       "price": 9.99
+    },
+    {
+      "date": "2026-12-02",
+      "price": 8.39
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

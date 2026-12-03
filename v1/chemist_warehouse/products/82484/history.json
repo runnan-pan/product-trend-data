@@ -3,7 +3,7 @@
   "name": "Oral B Gum Care & Enamel Restore Toothpaste 110g",
   "url": "https://www.chemistwarehouse.com.au/buy/82484/oral-b-gum-care-enamel-restore-toothpaste-110g",
   "currency": "AUD",
-  "current_price": 4.99,
+  "current_price": 4.5,
   "rrp": 9.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 4.99
+    },
+    {
+      "date": "2026-12-02",
+      "price": 4.5
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

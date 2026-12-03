@@ -3,16 +3,12 @@
   "name": "Livingstone Walking Frame Adjustable Folding Aluminium with Step by Step Function 56cm",
   "url": "https://www.chemistwarehouse.com.au/buy/147426/livingstone-walking-frame-adjustable-folding-aluminium-with-step-by-step-function-56cm",
   "currency": "AUD",
-  "current_price": 89.99,
+  "current_price": 118.49,
   "rrp": 129.99,
   "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 118.49
-    },
     {
       "date": "2026-09-07",
       "price": 89.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-12",
       "price": 89.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 118.49
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

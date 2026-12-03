@@ -3,7 +3,7 @@
   "name": "BoPeep Kids Play Mat Baby Crawling Pad Floor Foldable XPE Foam Non-slip Star",
   "url": "https://www.chemistwarehouse.com.au/buy/136036/bopeep-kids-play-mat-baby-crawling-pad-floor-foldable-xpe-foam-non-slip-star",
   "currency": "AUD",
-  "current_price": 36.95,
+  "current_price": 47.99,
   "rrp": 99.99,
   "in_stock": false,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-23",
       "price": 36.95
+    },
+    {
+      "date": "2026-12-01",
+      "price": 47.99
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

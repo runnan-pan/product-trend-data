@@ -3,8 +3,8 @@
   "name": "Rescue Remedy Sleep Pastilles 50g",
   "url": "https://www.chemistwarehouse.com.au/buy/137072/rescue-remedy-sleep-pastilles-50g",
   "currency": "AUD",
-  "current_price": 14.99,
-  "rrp": 19.72,
+  "current_price": 15.99,
+  "rrp": 20.9,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-30",
       "price": 14.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 15.99
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

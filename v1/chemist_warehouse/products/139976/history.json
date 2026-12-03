@@ -3,16 +3,12 @@
   "name": "Livingstone Comprehensive Travel First Aid Kit In Green Pouch Bundle",
   "url": "https://www.chemistwarehouse.com.au/buy/139976/livingstone-comprehensive-travel-first-aid-kit-in-green-pouch-bundle",
   "currency": "AUD",
-  "current_price": 47.99,
+  "current_price": 56.49,
   "rrp": 62.49,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 56.49
-    },
     {
       "date": "2026-09-07",
       "price": 47.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-12",
       "price": 47.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 56.49
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

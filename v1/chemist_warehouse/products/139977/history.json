@@ -3,7 +3,7 @@
   "name": "Livingstone Finger Pulse Oximeter Adult and Youth Each",
   "url": "https://www.chemistwarehouse.com.au/buy/139977/livingstone-finger-pulse-oximeter-adult-and-youth-each",
   "currency": "AUD",
-  "current_price": 49.99,
+  "current_price": 65.49,
   "rrp": 72.49,
   "in_stock": true,
   "pharmacist_only": false,
@@ -40,9 +40,13 @@
     {
       "date": "2026-11-03",
       "price": 49.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 65.49
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

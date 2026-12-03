@@ -3,7 +3,7 @@
   "name": "BoPeep EVA Foam Kids Play Mat Floor Kid Crawling Interlocking 60x60 Navy",
   "url": "https://www.chemistwarehouse.com.au/buy/144487/bopeep-eva-foam-kids-play-mat-floor-kid-crawling-interlocking-60x60-navy",
   "currency": "AUD",
-  "current_price": 18.99,
+  "current_price": 19.99,
   "rrp": 56.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-23",
       "price": 18.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 19.99
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

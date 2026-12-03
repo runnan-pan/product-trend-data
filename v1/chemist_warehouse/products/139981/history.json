@@ -3,16 +3,12 @@
   "name": "Livingstone Bath Bag Wet Wipes Cleaning Towel 8 Wipes/Box 50Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/139981/livingstone-bath-bag-wet-wipes-cleaning-towel-8-wipes-box-50pack",
   "currency": "AUD",
-  "current_price": 99.99,
+  "current_price": 107.99,
   "rrp": 119.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 107.99
-    },
     {
       "date": "2026-09-07",
       "price": 99.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-12",
       "price": 99.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 107.99
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

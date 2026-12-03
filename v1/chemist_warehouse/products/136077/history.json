@@ -3,7 +3,7 @@
   "name": "BoPeep Kids Toilet Ladder Toddler Training Step Stool Soft Seat Non Slip Grey",
   "url": "https://www.chemistwarehouse.com.au/buy/136077/bopeep-kids-toilet-ladder-toddler-training-step-stool-soft-seat-non-slip-grey",
   "currency": "AUD",
-  "current_price": 28.95,
+  "current_price": 36.99,
   "rrp": 74.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-23",
       "price": 28.95
+    },
+    {
+      "date": "2026-12-01",
+      "price": 36.99
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

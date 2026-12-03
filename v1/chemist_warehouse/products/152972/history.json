@@ -3,7 +3,7 @@
   "name": "Thermoskin Sacroiliac Support Belt S/M",
   "url": "https://www.chemistwarehouse.com.au/buy/152972/thermoskin-sacroiliac-support-belt-medium",
   "currency": "AUD",
-  "current_price": 44.08,
+  "current_price": 49.6,
   "rrp": 55.1,
   "in_stock": true,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-12",
       "price": 44.08
+    },
+    {
+      "date": "2026-12-01",
+      "price": 49.6
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

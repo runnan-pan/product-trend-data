@@ -3,16 +3,12 @@
   "name": "Fix-A-Roll Adhesive Dressing Fixation Retention Tape Plaster 2.5cm x 10m Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/146203/fix-a-roll-adhesive-dressing-fixation-retention-tape-plaster-2-5cm-x-10m-pack",
   "currency": "AUD",
-  "current_price": 10.99,
+  "current_price": 12.49,
   "rrp": 13.49,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 12.49
-    },
     {
       "date": "2026-09-07",
       "price": 10.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-12",
       "price": 10.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 12.49
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

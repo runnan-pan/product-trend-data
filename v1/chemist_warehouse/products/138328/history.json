@@ -3,7 +3,7 @@
   "name": "Nature's Sunshine Saw Palmetto 100Capsules",
   "url": "https://www.chemistwarehouse.com.au/buy/138328/nature-s-sunshine-saw-palmetto-100capsules",
   "currency": "AUD",
-  "current_price": 46.46,
+  "current_price": 52.66,
   "rrp": 61.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-12",
       "price": 46.46
+    },
+    {
+      "date": "2026-12-01",
+      "price": 52.66
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

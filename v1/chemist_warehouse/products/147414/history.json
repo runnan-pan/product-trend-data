@@ -3,7 +3,7 @@
   "name": "Livingstone Syringe Luer Slip Tip Red Plunger Sterile 5ml 100 Pieces/Box",
   "url": "https://www.chemistwarehouse.com.au/buy/147414/livingstone-syringe-luer-slip-tip-red-plunger-sterile-5ml-100-pieces-box",
   "currency": "AUD",
-  "current_price": 16.99,
+  "current_price": 18.49,
   "rrp": 19.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-11-11",
       "price": 16.99
+    },
+    {
+      "date": "2026-12-01",
+      "price": 18.49
     }
   ],
-  "snapshot_days": 99,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 101,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

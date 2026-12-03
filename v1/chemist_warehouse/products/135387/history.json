@@ -3,7 +3,7 @@
   "name": "DreamZ Bedding Luxury Pillowtop Mattress Topper Mat Pad Protector Cover Double Size",
   "url": "https://www.chemistwarehouse.com.au/buy/135387/dreamz-bedding-luxury-pillowtop-mattress-topper-mat-pad-protector-cover-double-size",
   "currency": "AUD",
-  "current_price": 31.95,
+  "current_price": 41.99,
   "rrp": 119.0,
   "in_stock": false,
   "pharmacist_only": false,
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-23",
       "price": 31.95
+    },
+    {
+      "date": "2026-12-01",
+      "price": 41.99
     }
   ],
-  "snapshot_days": 98,
-  "last_seen": "2026-11-30",
+  "snapshot_days": 100,
+  "last_seen": "2026-12-02",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
