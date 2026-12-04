@@ -3,7 +3,7 @@
   "name": "John Plunketts SuperFade Treatment Cream 60ml",
   "url": "https://www.chemistwarehouse.com.au/buy/40905/john-plunketts-superfade-treatment-cream-60ml",
   "currency": "AUD",
-  "current_price": 35.49,
+  "current_price": 28.69,
   "rrp": 40.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-10-19",
       "price": 35.49
+    },
+    {
+      "date": "2026-12-04",
+      "price": 28.69
     }
   ],
-  "snapshot_days": 101,
-  "last_seen": "2026-12-02",
+  "snapshot_days": 103,
+  "last_seen": "2026-12-04",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

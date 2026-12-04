@@ -3,7 +3,7 @@
   "name": "Cherub Baby Food Pouch Spoons & Spouts Bundle - Cerulean & Sage Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/137850/cherub-baby-food-pouch-spoons-spouts-bundle-cerulean-sage-pack",
   "currency": "AUD",
-  "current_price": 29.99,
+  "current_price": 29.0,
   "rrp": null,
   "in_stock": false,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-10-28",
       "price": 29.99
+    },
+    {
+      "date": "2026-12-04",
+      "price": 29.0
     }
   ],
-  "snapshot_days": 100,
-  "last_seen": "2026-12-02",
+  "snapshot_days": 102,
+  "last_seen": "2026-12-04",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
