@@ -1,0 +1,28 @@
+{
+  "product_id": "jbl-bar-1300mk2-1114-true-atmos-soundbar-6605065",
+  "sku": "50096825",
+  "name": "JBL Bar 1300Mk2 11.1.4 True Atmos Soundbar",
+  "url": "https://www.thegoodguys.com.au/jbl-bar-1300mk2-1114-true-atmos-soundbar-6605065",
+  "currency": "AUD",
+  "current_price": 1749.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1499.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1349.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1749.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

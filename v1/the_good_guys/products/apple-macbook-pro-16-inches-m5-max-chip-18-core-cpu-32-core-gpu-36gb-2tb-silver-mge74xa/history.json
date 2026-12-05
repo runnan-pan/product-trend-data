@@ -1,0 +1,24 @@
+{
+  "product_id": "apple-macbook-pro-16-inches-m5-max-chip-18-core-cpu-32-core-gpu-36gb-2tb-silver-mge74xa",
+  "sku": "50098280",
+  "name": "Apple MacBook Pro 16\" M5 Max chip 18-core CPU, 32-core GPU 36GB 2TB - Silver",
+  "url": "https://www.thegoodguys.com.au/apple-macbook-pro-16-inches-m5-max-chip-18-core-cpu-32-core-gpu-36gb-2tb-silver-mge74xa",
+  "currency": "AUD",
+  "current_price": 7099.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 6997.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 7099.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "samsung-galaxy-a57-5g-256gb-lilac-11901362223",
+  "sku": "50098548",
+  "name": "Samsung Galaxy A57 5G 256GB awesome Lilac",
+  "url": "https://www.thegoodguys.com.au/samsung-galaxy-a57-5g-256gb-lilac-11901362223",
+  "currency": "AUD",
+  "current_price": 799.0,
+  "rrp": 949.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 949.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

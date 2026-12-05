@@ -1,0 +1,24 @@
+{
+  "product_id": "acer-aspire-lite-14-14-inches-ryzen-3-8gb-256gb-laptop-nxdpfsa001",
+  "sku": "50098090",
+  "name": "Acer Aspire Lite 14 14\" Ryzen 3 8GB 256GB Laptop",
+  "url": "https://www.thegoodguys.com.au/acer-aspire-lite-14-14-inches-ryzen-3-8gb-256gb-laptop-nxdpfsa001",
+  "currency": "AUD",
+  "current_price": 799.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 499.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

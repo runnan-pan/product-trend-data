@@ -1,0 +1,28 @@
+{
+  "product_id": "bosch-8kg-heat-pump-dryer-wqg235d8au",
+  "sku": "50085923",
+  "name": "Bosch 8kg Heat Pump Dryer",
+  "url": "https://www.thegoodguys.com.au/bosch-8kg-heat-pump-dryer-wqg235d8au",
+  "currency": "AUD",
+  "current_price": 1699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1699.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1511.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

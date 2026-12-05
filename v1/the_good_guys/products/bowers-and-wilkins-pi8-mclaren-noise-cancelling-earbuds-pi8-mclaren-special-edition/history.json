@@ -1,0 +1,24 @@
+{
+  "product_id": "bowers-and-wilkins-pi8-mclaren-noise-cancelling-earbuds-pi8-mclaren-special-edition",
+  "sku": "50094566",
+  "name": "Bowers and Wilkins PI8 McLaren Noise Cancelling Earbuds",
+  "url": "https://www.thegoodguys.com.au/bowers-and-wilkins-pi8-mclaren-noise-cancelling-earbuds-pi8-mclaren-special-edition",
+  "currency": "AUD",
+  "current_price": 849.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 745.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 849.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

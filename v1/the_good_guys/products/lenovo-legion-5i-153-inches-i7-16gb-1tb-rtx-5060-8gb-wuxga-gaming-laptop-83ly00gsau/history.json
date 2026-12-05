@@ -1,0 +1,24 @@
+{
+  "product_id": "lenovo-legion-5i-153-inches-i7-16gb-1tb-rtx-5060-8gb-wuxga-gaming-laptop-83ly00gsau",
+  "sku": "50098096",
+  "name": "Lenovo Legion 5i 15.3\" i7 16GB 1TB RTX 5060 8GB WUXGA Gaming Laptop",
+  "url": "https://www.thegoodguys.com.au/lenovo-legion-5i-153-inches-i7-16gb-1tb-rtx-5060-8gb-wuxga-gaming-laptop-83ly00gsau",
+  "currency": "AUD",
+  "current_price": 2699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1999.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

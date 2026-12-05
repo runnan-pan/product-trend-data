@@ -1,0 +1,24 @@
+{
+  "product_id": "lenovo-loq-156-i5-16gb-512gb-rtx5060-8gb-gaming-laptop-83sc006aau",
+  "sku": "50097908",
+  "name": "Lenovo LOQ 15.6\" i5 16GB 512GB RTX5060 8GB Gaming Laptop",
+  "url": "https://www.thegoodguys.com.au/lenovo-loq-156-i5-16gb-512gb-rtx5060-8gb-gaming-laptop-83sc006aau",
+  "currency": "AUD",
+  "current_price": 2299.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1597.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2299.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

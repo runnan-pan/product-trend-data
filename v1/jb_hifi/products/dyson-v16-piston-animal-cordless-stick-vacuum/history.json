@@ -1,0 +1,24 @@
+{
+  "product_id": "dyson-v16-piston-animal-cordless-stick-vacuum",
+  "sku": "817755",
+  "name": "Dyson V16 Piston Animal Cordless Stick Vacuum",
+  "url": "https://www.jbhifi.com.au/products/dyson-v16-piston-animal-cordless-stick-vacuum",
+  "currency": "AUD",
+  "current_price": 888.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 845.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 888.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

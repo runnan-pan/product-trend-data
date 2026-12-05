@@ -1,0 +1,28 @@
+{
+  "product_id": "emilia-90cm-induction-freestanding-cooker-stainless-steel-emind96fs",
+  "sku": "50095589",
+  "name": "Emilia 90cm Induction Freestanding Cooker, Stainless Steel",
+  "url": "https://www.thegoodguys.com.au/emilia-90cm-induction-freestanding-cooker-stainless-steel-emind96fs",
+  "currency": "AUD",
+  "current_price": 2999.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2999.0
+    },
+    {
+      "date": "2026-12-01",
+      "price": 5099.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 2999.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "tp-link-smart-2k-video-doorbell-mini-tapo-d205",
+  "sku": "50096271",
+  "name": "TP-LINK Smart 2K Video Doorbell Mini",
+  "url": "https://www.thegoodguys.com.au/tp-link-smart-2k-video-doorbell-mini-tapo-d205",
+  "currency": "AUD",
+  "current_price": 99.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 69.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 99.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

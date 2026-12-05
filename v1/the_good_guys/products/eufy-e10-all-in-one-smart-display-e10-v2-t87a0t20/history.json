@@ -1,0 +1,24 @@
+{
+  "product_id": "eufy-e10-all-in-one-smart-display-e10-v2-t87a0t20",
+  "sku": "50100252",
+  "name": "eufy E10 All in One Smart Display E10 (V2)",
+  "url": "https://www.thegoodguys.com.au/eufy-e10-all-in-one-smart-display-e10-v2-t87a0t20",
+  "currency": "AUD",
+  "current_price": 449.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 359.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 449.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

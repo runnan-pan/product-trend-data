@@ -1,0 +1,28 @@
+{
+  "product_id": "linsar-55-inches-qled-4k-ultra-hd-tv-ls55qldvtv",
+  "sku": "50099463",
+  "name": "Linsar 55\" QLED 4K Ultra HD TV 2026",
+  "url": "https://www.thegoodguys.com.au/linsar-55-inches-qled-4k-ultra-hd-tv-ls55qldvtv",
+  "currency": "AUD",
+  "current_price": 549.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 549.0
+    },
+    {
+      "date": "2026-12-01",
+      "price": 599.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 549.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

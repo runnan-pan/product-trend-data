@@ -1,0 +1,28 @@
+{
+  "product_id": "westinghouse-90cm-induction-pyrolytic-steam-freestanding-cooker-wfep9757dd",
+  "sku": "50085629",
+  "name": "Westinghouse 90cm Induction Pyrolytic Steam Freestanding Cooker",
+  "url": "https://www.thegoodguys.com.au/westinghouse-90cm-induction-pyrolytic-steam-freestanding-cooker-wfep9757dd",
+  "currency": "AUD",
+  "current_price": 4799.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 3428.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 3216.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

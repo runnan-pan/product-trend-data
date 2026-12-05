@@ -1,0 +1,24 @@
+{
+  "product_id": "lenovo-yoga-slim-7-14-inches-oled-copilot-plus-pc-core-ultra-16gb-512gb-laptop-83r00010au",
+  "sku": "50101205",
+  "name": "Lenovo Yoga Slim 7 14\" OLED Copilot+ PC Core Ultra 16GB 512GB Laptop",
+  "url": "https://www.thegoodguys.com.au/lenovo-yoga-slim-7-14-inches-oled-copilot-plus-pc-core-ultra-16gb-512gb-laptop-83r00010au",
+  "currency": "AUD",
+  "current_price": 2199.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1299.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2199.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

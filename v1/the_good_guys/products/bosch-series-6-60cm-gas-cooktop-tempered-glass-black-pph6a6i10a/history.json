@@ -1,0 +1,28 @@
+{
+  "product_id": "bosch-series-6-60cm-gas-cooktop-tempered-glass-black-pph6a6i10a",
+  "sku": "50095562",
+  "name": "Bosch Series 6, 60cm Gas Cooktop Tempered Glass, Black",
+  "url": "https://www.thegoodguys.com.au/bosch-series-6-60cm-gas-cooktop-tempered-glass-black-pph6a6i10a",
+  "currency": "AUD",
+  "current_price": 1479.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 852.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 999.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1479.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

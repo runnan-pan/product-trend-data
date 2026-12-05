@@ -1,0 +1,24 @@
+{
+  "product_id": "dell-wireless-mouse-wm126-black-570-aamo",
+  "sku": "50052430",
+  "name": "Dell Wireless Mouse WM126 - Black",
+  "url": "https://www.thegoodguys.com.au/dell-wireless-mouse-wm126-black-570-aamo",
+  "currency": "AUD",
+  "current_price": 20.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 15.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 20.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

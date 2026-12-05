@@ -1,0 +1,24 @@
+{
+  "product_id": "smeg-90cm-induction-freestanding-cooker-c9imn2",
+  "sku": "50088935",
+  "name": "Smeg Classic 90cm Induction Freestanding Cooker",
+  "url": "https://www.thegoodguys.com.au/smeg-90cm-induction-freestanding-cooker-c9imn2",
+  "currency": "AUD",
+  "current_price": 4990.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 4638.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 4990.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,28 @@
+{
+  "product_id": "westinghouse-60cm-dark-stainless-steel-15-place-freestanding-dishwasher-wsf6606kxc",
+  "sku": "50096224",
+  "name": "Westinghouse 60cm Dark Stainless Steel 15 Place Freestanding Dishwasher",
+  "url": "https://www.thegoodguys.com.au/westinghouse-60cm-dark-stainless-steel-15-place-freestanding-dishwasher-wsf6606kxc",
+  "currency": "AUD",
+  "current_price": 799.0,
+  "rrp": 1018.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1049.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 1018.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

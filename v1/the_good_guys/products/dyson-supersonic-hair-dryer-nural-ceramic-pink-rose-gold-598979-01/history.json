@@ -1,0 +1,28 @@
+{
+  "product_id": "dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01",
+  "sku": "50093742",
+  "name": "Dyson Supersonic Hair Dryer Nural Ceramic Pink / Rose Gold",
+  "url": "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-nural-ceramic-pink-rose-gold-598979-01",
+  "currency": "AUD",
+  "current_price": 699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 498.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 448.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

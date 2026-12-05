@@ -1,0 +1,28 @@
+{
+  "product_id": "baseus-p1-pro-3k-indoor-security-camera-s0tv022130",
+  "sku": "50099454",
+  "name": "Baseus P1 Pro 3K Indoor Security Camera",
+  "url": "https://www.thegoodguys.com.au/baseus-p1-pro-3k-indoor-security-camera-s0tv022130",
+  "currency": "AUD",
+  "current_price": 119.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 79.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 69.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 119.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

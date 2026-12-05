@@ -1,0 +1,24 @@
+{
+  "product_id": "homedics-hot-and-cold-relief-gel-sleeve-hand-sr-ghn800-au",
+  "sku": "50091377",
+  "name": "Homedics Hot and Cold Relief Gel Sleeve - Hand",
+  "url": "https://www.thegoodguys.com.au/homedics-hot-and-cold-relief-gel-sleeve-hand-sr-ghn800-au",
+  "currency": "AUD",
+  "current_price": 20.0,
+  "rrp": 29.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 29.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 20.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

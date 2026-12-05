@@ -1,0 +1,24 @@
+{
+  "product_id": "nothing-ear-a-a10600063",
+  "sku": "50098620",
+  "name": "Nothing Ear (a)",
+  "url": "https://www.thegoodguys.com.au/nothing-ear-a-a10600063",
+  "currency": "AUD",
+  "current_price": 169.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 159.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 169.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

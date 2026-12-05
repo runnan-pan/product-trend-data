@@ -1,0 +1,20 @@
+{
+  "product_id": "canon-cli651-xl-value-pack-cli651xlvp",
+  "sku": "50028009",
+  "name": "Canon CLI651 XL Value Pack",
+  "url": "https://www.thegoodguys.com.au/canon-cli651-xl-value-pack-cli651xlvp",
+  "currency": "AUD",
+  "current_price": 113.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 113.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

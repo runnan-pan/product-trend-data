@@ -1,0 +1,24 @@
+{
+  "product_id": "asus-vivobook-16-16-inches-snapdragon-x1-8gb-256gb-laptop-f1607qa-mb187w",
+  "sku": "50100027",
+  "name": "Asus Vivobook 16 16\" Snapdragon X1 8GB 256GB Laptop",
+  "url": "https://www.thegoodguys.com.au/asus-vivobook-16-16-inches-snapdragon-x1-8gb-256gb-laptop-f1607qa-mb187w",
+  "currency": "AUD",
+  "current_price": 1399.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 769.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1399.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

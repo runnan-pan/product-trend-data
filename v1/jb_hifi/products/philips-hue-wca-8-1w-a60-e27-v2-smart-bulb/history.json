@@ -1,0 +1,24 @@
+{
+  "product_id": "philips-hue-wca-8-1w-a60-e27-v2-smart-bulb",
+  "sku": "840293",
+  "name": "Philips Hue WCA 8.1W A60 E27 V2 Smart Bulb",
+  "url": "https://www.jbhifi.com.au/products/philips-hue-wca-8-1w-a60-e27-v2-smart-bulb",
+  "currency": "AUD",
+  "current_price": 129.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 84.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 129.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "braun-multiquick-9-hand-blender",
+  "sku": "512405",
+  "name": "Braun Multiquick 9 Hand Blender",
+  "url": "https://www.jbhifi.com.au/products/braun-multiquick-9-hand-blender",
+  "currency": "AUD",
+  "current_price": 279.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 228.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 279.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

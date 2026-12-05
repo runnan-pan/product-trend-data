@@ -1,0 +1,24 @@
+{
+  "product_id": "westinghouse-90cm-4-zone-ceramic-cooktop-whc942be",
+  "sku": "50100199",
+  "name": "Westinghouse 90cm 4 Zone Ceramic Cooktop",
+  "url": "https://www.thegoodguys.com.au/westinghouse-90cm-4-zone-ceramic-cooktop-whc942be",
+  "currency": "AUD",
+  "current_price": 899.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 849.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 899.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

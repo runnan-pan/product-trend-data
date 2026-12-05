@@ -1,0 +1,32 @@
+{
+  "product_id": "hisense-65-inches-ur9sau-rgb-4k-miniled-170hz-tv-2026-65ur9sau",
+  "sku": "50098591",
+  "name": "Hisense 65\" UR9SAU RGB 4K MiniLED 170Hz TV 2026",
+  "url": "https://www.thegoodguys.com.au/hisense-65-inches-ur9sau-rgb-4k-miniled-170hz-tv-2026-65ur9sau",
+  "currency": "AUD",
+  "current_price": 3295.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2466.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 1944.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2377.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3295.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

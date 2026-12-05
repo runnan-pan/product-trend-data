@@ -1,0 +1,24 @@
+{
+  "product_id": "westinghouse-c36kw-h44kw-reverse-cycle-split-system-wsd36hwa",
+  "sku": "50090371",
+  "name": "Westinghouse C3.6kW H4.4kW Reverse Cycle Split System",
+  "url": "https://www.thegoodguys.com.au/westinghouse-c36kw-h44kw-reverse-cycle-split-system-wsd36hwa",
+  "currency": "AUD",
+  "current_price": 1199.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 799.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1199.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

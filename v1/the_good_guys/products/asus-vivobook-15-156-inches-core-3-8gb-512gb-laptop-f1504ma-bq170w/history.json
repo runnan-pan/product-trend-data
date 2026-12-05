@@ -1,0 +1,24 @@
+{
+  "product_id": "asus-vivobook-15-156-inches-core-3-8gb-512gb-laptop-f1504ma-bq170w",
+  "sku": "50100028",
+  "name": "Asus Vivobook 15 15.6\" Core 3 8GB 512GB Laptop",
+  "url": "https://www.thegoodguys.com.au/asus-vivobook-15-156-inches-core-3-8gb-512gb-laptop-f1504ma-bq170w",
+  "currency": "AUD",
+  "current_price": 1499.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 794.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1499.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

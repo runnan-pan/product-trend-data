@@ -1,0 +1,28 @@
+{
+  "product_id": "electrolux-60cm-pyrolytic-oven-with-steambake-black-500-series-evep6615df",
+  "sku": "50098140",
+  "name": "Electrolux 60cm Pyrolytic Oven with SteamBake, Black - 500 Series",
+  "url": "https://www.thegoodguys.com.au/electrolux-60cm-pyrolytic-oven-with-steambake-black-500-series-evep6615df",
+  "currency": "AUD",
+  "current_price": 1499.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 990.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 942.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1499.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

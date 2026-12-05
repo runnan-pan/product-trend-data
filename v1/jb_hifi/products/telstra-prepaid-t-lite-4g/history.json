@@ -1,0 +1,24 @@
+{
+  "product_id": "telstra-prepaid-t-lite-4g",
+  "sku": "750561",
+  "name": "Telstra Prepaid T-Lite 4G",
+  "url": "https://www.jbhifi.com.au/products/telstra-prepaid-t-lite-4g",
+  "currency": "AUD",
+  "current_price": 39.0,
+  "rrp": 59.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 59.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 39.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

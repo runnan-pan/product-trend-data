@@ -1,0 +1,24 @@
+{
+  "product_id": "remington-airvive-digital-hair-dryer-ec8930au",
+  "sku": "50097557",
+  "name": "Remington Airvive Digital Hair Dryer",
+  "url": "https://www.thegoodguys.com.au/remington-airvive-digital-hair-dryer-ec8930au",
+  "currency": "AUD",
+  "current_price": 169.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 159.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 169.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

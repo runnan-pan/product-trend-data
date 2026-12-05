@@ -1,0 +1,24 @@
+{
+  "product_id": "canon-r50-single-lens-kit-r50kis",
+  "sku": "50085344",
+  "name": "Canon R50 Single Lens Kit",
+  "url": "https://www.thegoodguys.com.au/canon-r50-single-lens-kit-r50kis",
+  "currency": "AUD",
+  "current_price": 1399.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 987.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1399.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

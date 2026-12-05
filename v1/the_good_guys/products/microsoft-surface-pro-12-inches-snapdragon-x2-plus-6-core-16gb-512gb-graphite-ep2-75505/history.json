@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-pro-12-inches-snapdragon-x2-plus-6-core-16gb-512gb-graphite-ep2-75505",
+  "sku": "50101094",
+  "name": "Microsoft Surface Pro 12\" Snapdragon X2 Plus 6 Core 16GB 512GB - Graphite",
+  "url": "https://www.thegoodguys.com.au/microsoft-surface-pro-12-inches-snapdragon-x2-plus-6-core-16gb-512gb-graphite-ep2-75505",
+  "currency": "AUD",
+  "current_price": 2199.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1899.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2199.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

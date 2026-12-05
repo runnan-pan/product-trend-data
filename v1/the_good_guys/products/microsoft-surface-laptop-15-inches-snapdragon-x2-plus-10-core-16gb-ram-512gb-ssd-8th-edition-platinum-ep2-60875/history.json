@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-laptop-15-inches-snapdragon-x2-plus-10-core-16gb-ram-512gb-ssd-8th-edition-platinum-ep2-60875",
+  "sku": "50099270",
+  "name": "Microsoft Surface Laptop 15\" Snapdragon X2 Plus 10 Core 16GB 512GB 8th Edition - Platinum",
+  "url": "https://www.thegoodguys.com.au/microsoft-surface-laptop-15-inches-snapdragon-x2-plus-10-core-16gb-ram-512gb-ssd-8th-edition-platinum-ep2-60875",
+  "currency": "AUD",
+  "current_price": 2899.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2299.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2899.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "lenovo-ideacentre-27-inches-core-ultra-7-16gb-1tb-aio-f0jw005yau",
+  "sku": "50100169",
+  "name": "Lenovo IdeaCentre 27\" Core Ultra 7 16GB 1TB AIO",
+  "url": "https://www.thegoodguys.com.au/lenovo-ideacentre-27-inches-core-ultra-7-16gb-1tb-aio-f0jw005yau",
+  "currency": "AUD",
+  "current_price": 1999.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1499.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1999.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

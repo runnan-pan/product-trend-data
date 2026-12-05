@@ -1,0 +1,24 @@
+{
+  "product_id": "samsung-tab-s11-5g-12gb-128gb-grey-sm-x736bzaaats",
+  "sku": "50095824",
+  "name": "Samsung Tab S11 5G 12GB 128GB - Grey",
+  "url": "https://www.thegoodguys.com.au/samsung-tab-s11-5g-12gb-128gb-grey-sm-x736bzaaats",
+  "currency": "AUD",
+  "current_price": 1249.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1799.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1249.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

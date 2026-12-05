@@ -1,0 +1,32 @@
+{
+  "product_id": "hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau",
+  "sku": "50098565",
+  "name": "Hisense 75\" Q6SAU 4K Hi-QLED Smart TV 2026",
+  "url": "https://www.thegoodguys.com.au/hisense-75-inches-q6sau-4k-hi-qled-smart-tv-2026-75q6sau",
+  "currency": "AUD",
+  "current_price": 1095.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 945.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 888.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 945.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1095.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

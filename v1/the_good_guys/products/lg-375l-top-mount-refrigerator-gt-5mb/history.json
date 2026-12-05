@@ -1,0 +1,24 @@
+{
+  "product_id": "lg-375l-top-mount-refrigerator-gt-5mb",
+  "sku": "50090474",
+  "name": "LG 375L Top Mount Refrigerator",
+  "url": "https://www.thegoodguys.com.au/lg-375l-top-mount-refrigerator-gt-5mb",
+  "currency": "AUD",
+  "current_price": 849.0,
+  "rrp": 999.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 999.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 849.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

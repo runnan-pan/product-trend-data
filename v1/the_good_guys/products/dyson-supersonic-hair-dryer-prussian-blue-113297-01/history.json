@@ -1,0 +1,32 @@
+{
+  "product_id": "dyson-supersonic-hair-dryer-prussian-blue-113297-01",
+  "sku": "50094487",
+  "name": "Dyson Supersonic Hair Dryer Prussian Blue",
+  "url": "https://www.thegoodguys.com.au/dyson-supersonic-hair-dryer-prussian-blue-113297-01",
+  "currency": "AUD",
+  "current_price": 599.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 398.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 298.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 348.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 599.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

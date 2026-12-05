@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-laptop-13-inches-snapdragon-x2-plus-6-core-16gb-256gb-violet-ep2-85690",
+  "sku": "50101093",
+  "name": "Microsoft Surface Laptop 13\" Snapdragon X2 Plus 6 Core 16GB 256GB - Violet",
+  "url": "https://www.thegoodguys.com.au/microsoft-surface-laptop-13-inches-snapdragon-x2-plus-6-core-16gb-256gb-violet-ep2-85690",
+  "currency": "AUD",
+  "current_price": 2099.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1749.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2099.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "excelair-24kw-radiant-outdoor-heater-eoha24r",
+  "sku": "50072678",
+  "name": "Excelair 2.4kW Radiant Outdoor Heater",
+  "url": "https://www.thegoodguys.com.au/excelair-24kw-radiant-outdoor-heater-eoha24r",
+  "currency": "AUD",
+  "current_price": 399.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 391.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 399.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

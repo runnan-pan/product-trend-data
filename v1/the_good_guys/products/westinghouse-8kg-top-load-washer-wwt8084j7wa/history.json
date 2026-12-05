@@ -1,0 +1,24 @@
+{
+  "product_id": "westinghouse-8kg-top-load-washer-wwt8084j7wa",
+  "sku": "50079433",
+  "name": "Westinghouse 8kg Top Load Washer",
+  "url": "https://www.thegoodguys.com.au/westinghouse-8kg-top-load-washer-wwt8084j7wa",
+  "currency": "AUD",
+  "current_price": 894.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 699.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 894.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

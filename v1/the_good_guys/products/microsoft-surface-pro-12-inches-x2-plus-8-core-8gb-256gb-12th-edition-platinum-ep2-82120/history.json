@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-pro-12-inches-x2-plus-8-core-8gb-256gb-12th-edition-platinum-ep2-82120",
+  "sku": "50100021",
+  "name": "Microsoft Surface Pro 12\" X2 Plus 8 Core 8GB 256GB 12th Edition - Platinum",
+  "url": "https://www.thegoodguys.com.au/microsoft-surface-pro-12-inches-x2-plus-8-core-8gb-256gb-12th-edition-platinum-ep2-82120",
+  "currency": "AUD",
+  "current_price": 1499.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1199.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1499.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

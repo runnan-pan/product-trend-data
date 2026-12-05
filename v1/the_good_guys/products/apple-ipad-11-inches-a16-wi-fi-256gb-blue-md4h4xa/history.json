@@ -1,0 +1,24 @@
+{
+  "product_id": "apple-ipad-11-inches-a16-wi-fi-256gb-blue-md4h4xa",
+  "sku": "50094067",
+  "name": "Apple iPad 11\" (A16) Wi-Fi 256GB - Blue",
+  "url": "https://www.thegoodguys.com.au/apple-ipad-11-inches-a16-wi-fi-256gb-blue-md4h4xa",
+  "currency": "AUD",
+  "current_price": 947.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 860.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 947.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

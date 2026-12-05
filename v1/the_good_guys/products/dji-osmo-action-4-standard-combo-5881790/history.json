@@ -1,0 +1,24 @@
+{
+  "product_id": "dji-osmo-action-4-standard-combo-5881790",
+  "sku": "50089898",
+  "name": "DJI Osmo Action 4 Standard Combo",
+  "url": "https://www.thegoodguys.com.au/dji-osmo-action-4-standard-combo-5881790",
+  "currency": "AUD",
+  "current_price": 359.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 298.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 359.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

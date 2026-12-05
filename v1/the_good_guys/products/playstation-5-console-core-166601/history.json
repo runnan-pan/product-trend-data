@@ -1,0 +1,20 @@
+{
+  "product_id": "playstation-5-console-core-166601",
+  "sku": "50088345",
+  "name": "PlayStation 5 Console",
+  "url": "https://www.thegoodguys.com.au/playstation-5-console-core-166601",
+  "currency": "AUD",
+  "current_price": 999.0,
+  "rrp": null,
+  "in_stock": false,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 999.0
+    }
+  ],
+  "snapshot_days": 2,
+  "last_seen": "2026-11-27",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

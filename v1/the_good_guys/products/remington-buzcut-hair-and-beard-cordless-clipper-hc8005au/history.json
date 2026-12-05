@@ -1,0 +1,28 @@
+{
+  "product_id": "remington-buzcut-hair-and-beard-cordless-clipper-hc8005au",
+  "sku": "50100692",
+  "name": "Remington BuzCut Hair and Beard Cordless Clipper",
+  "url": "https://www.thegoodguys.com.au/remington-buzcut-hair-and-beard-cordless-clipper-hc8005au",
+  "currency": "AUD",
+  "current_price": 129.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 129.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 103.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 129.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

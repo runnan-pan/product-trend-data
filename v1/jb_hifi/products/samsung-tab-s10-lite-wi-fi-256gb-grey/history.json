@@ -1,0 +1,24 @@
+{
+  "product_id": "samsung-tab-s10-lite-wi-fi-256gb-grey",
+  "sku": "831650",
+  "name": "Samsung Tab S10 Lite Wi-Fi 256GB (Grey)",
+  "url": "https://www.jbhifi.com.au/products/samsung-tab-s10-lite-wi-fi-256gb-grey",
+  "currency": "AUD",
+  "current_price": 699.0,
+  "rrp": 799.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 799.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

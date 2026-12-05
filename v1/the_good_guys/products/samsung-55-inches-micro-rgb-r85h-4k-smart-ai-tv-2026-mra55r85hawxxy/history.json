@@ -1,0 +1,28 @@
+{
+  "product_id": "samsung-55-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra55r85hawxxy",
+  "sku": "50098490",
+  "name": "Samsung 55\" MICRO RGB R85H 4K Smart AI TV 2026",
+  "url": "https://www.thegoodguys.com.au/samsung-55-inches-micro-rgb-r85h-4k-smart-ai-tv-2026-mra55r85hawxxy",
+  "currency": "AUD",
+  "current_price": 2195.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1491.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 1391.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2195.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

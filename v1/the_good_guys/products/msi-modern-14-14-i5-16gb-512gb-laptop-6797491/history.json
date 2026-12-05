@@ -1,0 +1,24 @@
+{
+  "product_id": "msi-modern-14-14-i5-16gb-512gb-laptop-6797491",
+  "sku": "50098353",
+  "name": "MSI Modern 14 14 i5 16GB 512GB Laptop",
+  "url": "https://www.thegoodguys.com.au/msi-modern-14-14-i5-16gb-512gb-laptop-6797491",
+  "currency": "AUD",
+  "current_price": 1199.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 899.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 1199.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

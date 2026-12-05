@@ -1,0 +1,24 @@
+{
+  "product_id": "eufy-clean-robovac-l60-ses-t2278t11",
+  "sku": "50088727",
+  "name": "eufy Clean Robovac L60 SES",
+  "url": "https://www.thegoodguys.com.au/eufy-clean-robovac-l60-ses-t2278t11",
+  "currency": "AUD",
+  "current_price": 799.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 297.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

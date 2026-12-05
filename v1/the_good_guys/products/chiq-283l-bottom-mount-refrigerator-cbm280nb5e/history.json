@@ -1,0 +1,24 @@
+{
+  "product_id": "chiq-283l-bottom-mount-refrigerator-cbm280nb5e",
+  "sku": "50101040",
+  "name": "CHiQ 283L Bottom Mount Refrigerator",
+  "url": "https://www.thegoodguys.com.au/chiq-283l-bottom-mount-refrigerator-cbm280nb5e",
+  "currency": "AUD",
+  "current_price": 699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 599.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

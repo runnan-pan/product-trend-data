@@ -1,0 +1,32 @@
+{
+  "product_id": "hisense-85kg-series-3s-front-load-washer-hwf3s8514x",
+  "sku": "50098429",
+  "name": "Hisense 8.5kg Series 3S Front Load Washer",
+  "url": "https://www.thegoodguys.com.au/hisense-85kg-series-3s-front-load-washer-hwf3s8514x",
+  "currency": "AUD",
+  "current_price": 699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 575.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 499.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 575.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

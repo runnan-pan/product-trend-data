@@ -1,0 +1,24 @@
+{
+  "product_id": "alienware-16-inches-laptop-backpack-aw5625p-460-bfcp",
+  "sku": "50094999",
+  "name": "Alienware 16\" Laptop Backpack (AW5625P)",
+  "url": "https://www.thegoodguys.com.au/alienware-16-inches-laptop-backpack-aw5625p-460-bfcp",
+  "currency": "AUD",
+  "current_price": 129.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 89.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 129.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

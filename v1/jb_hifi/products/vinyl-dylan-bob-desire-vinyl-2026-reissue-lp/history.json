@@ -1,0 +1,24 @@
+{
+  "product_id": "vinyl-dylan-bob-desire-vinyl-2026-reissue-lp",
+  "sku": "911797",
+  "name": "Desire (Vinyl) (2026 Reissue)",
+  "url": "https://www.jbhifi.com.au/products/vinyl-dylan-bob-desire-vinyl-2026-reissue-lp",
+  "currency": "AUD",
+  "current_price": 79.99,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 63.99
+    },
+    {
+      "date": "2026-11-30",
+      "price": 79.99
+    }
+  ],
+  "snapshot_days": 5,
+  "last_seen": "2026-11-30",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

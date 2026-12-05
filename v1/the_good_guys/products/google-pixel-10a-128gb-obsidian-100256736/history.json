@@ -1,0 +1,32 @@
+{
+  "product_id": "google-pixel-10a-128gb-obsidian-100256736",
+  "sku": "50097900",
+  "name": "Google Pixel 10a 128GB Obsidian",
+  "url": "https://www.thegoodguys.com.au/google-pixel-10a-128gb-obsidian-100256736",
+  "currency": "AUD",
+  "current_price": 949.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 699.0
+    },
+    {
+      "date": "2026-12-01",
+      "price": 949.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 699.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 949.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

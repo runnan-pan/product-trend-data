@@ -1,0 +1,28 @@
+{
+  "product_id": "apple-macbook-air-13-inches-m5-chip-10-core-cpu-8-core-gpu-16gb-512gb-sky-blue-mdhh4xa",
+  "sku": "50098264",
+  "name": "Apple MacBook Air 13\" M5 chip 10-core CPU, 8-core GPU 16GB 512GB - Sky Blue",
+  "url": "https://www.thegoodguys.com.au/apple-macbook-air-13-inches-m5-chip-10-core-cpu-8-core-gpu-16gb-512gb-sky-blue-mdhh4xa",
+  "currency": "AUD",
+  "current_price": 1849.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1849.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1797.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1849.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

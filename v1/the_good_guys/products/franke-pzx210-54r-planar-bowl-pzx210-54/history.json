@@ -1,0 +1,24 @@
+{
+  "product_id": "franke-pzx210-54r-planar-bowl-pzx210-54",
+  "sku": "50041194",
+  "name": "Franke PZX210-54R Planar Bowl",
+  "url": "https://www.thegoodguys.com.au/franke-pzx210-54r-planar-bowl-pzx210-54",
+  "currency": "AUD",
+  "current_price": 989.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 791.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 989.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

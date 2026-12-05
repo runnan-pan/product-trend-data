@@ -1,0 +1,24 @@
+{
+  "product_id": "honor-x9d-reddish-256gb-brown-x9d-br",
+  "sku": "50099025",
+  "name": "Honor X9D 256GB Reddish Brown",
+  "url": "https://www.thegoodguys.com.au/honor-x9d-reddish-256gb-brown-x9d-br",
+  "currency": "AUD",
+  "current_price": 699.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 487.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

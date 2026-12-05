@@ -1,0 +1,24 @@
+{
+  "product_id": "franke-sid110-50-pw-sirius-bowl-kit-sid110-50pw",
+  "sku": "50044034",
+  "name": "Franke SID110-50 PW Sirius Bowl Kit",
+  "url": "https://www.thegoodguys.com.au/franke-sid110-50-pw-sirius-bowl-kit-sid110-50pw",
+  "currency": "AUD",
+  "current_price": 739.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 591.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 739.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

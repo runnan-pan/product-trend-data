@@ -1,0 +1,32 @@
+{
+  "product_id": "dyson-v8-advanced-cordless-vacuum-plus-car-cleaning-kit-626439-01",
+  "sku": "50098670",
+  "name": "Dyson V8 Advanced + Car Cleaning Kit Cordless Vacuum",
+  "url": "https://www.thegoodguys.com.au/dyson-v8-advanced-cordless-vacuum-plus-car-cleaning-kit-626439-01",
+  "currency": "AUD",
+  "current_price": 347.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 375.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 268.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 317.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 347.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

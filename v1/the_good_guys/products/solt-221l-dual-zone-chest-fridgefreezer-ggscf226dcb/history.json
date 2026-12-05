@@ -1,0 +1,24 @@
+{
+  "product_id": "solt-221l-dual-zone-chest-fridgefreezer-ggscf226dcb",
+  "sku": "50100416",
+  "name": "Solt 221L Dual Zone Chest Fridge/Freezer",
+  "url": "https://www.thegoodguys.com.au/solt-221l-dual-zone-chest-fridgefreezer-ggscf226dcb",
+  "currency": "AUD",
+  "current_price": 599.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 545.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 599.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "hp-156-inches-i3-8gb-128gb-chromebook-plus-9j6k2pa",
+  "sku": "50088831",
+  "name": "HP 15.6\" i3 8GB 128GB Chromebook Plus",
+  "url": "https://www.thegoodguys.com.au/hp-156-inches-i3-8gb-128gb-chromebook-plus-9j6k2pa",
+  "currency": "AUD",
+  "current_price": 899.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 499.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 899.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

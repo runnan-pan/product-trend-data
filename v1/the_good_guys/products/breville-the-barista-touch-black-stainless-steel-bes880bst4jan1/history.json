@@ -1,0 +1,24 @@
+{
+  "product_id": "breville-the-barista-touch-black-stainless-steel-bes880bst4jan1",
+  "sku": "50076462",
+  "name": "Breville the Barista Touch - Black Stainless Steel",
+  "url": "https://www.thegoodguys.com.au/breville-the-barista-touch-black-stainless-steel-bes880bst4jan1",
+  "currency": "AUD",
+  "current_price": 1198.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 988.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1198.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

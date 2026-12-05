@@ -1,0 +1,24 @@
+{
+  "product_id": "ryze-flex-gen-2-smart-watch-pink-and-stone-rz-wahb",
+  "sku": "50100307",
+  "name": "Ryze Flex Gen-2 Smart Watch - Pink & Stone",
+  "url": "https://www.thegoodguys.com.au/ryze-flex-gen-2-smart-watch-pink-and-stone-rz-wahb",
+  "currency": "AUD",
+  "current_price": 119.0,
+  "rrp": 149.0,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 149.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 119.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

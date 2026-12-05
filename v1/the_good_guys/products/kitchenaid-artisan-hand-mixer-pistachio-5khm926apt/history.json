@@ -1,0 +1,24 @@
+{
+  "product_id": "kitchenaid-artisan-hand-mixer-pistachio-5khm926apt",
+  "sku": "50087500",
+  "name": "KitchenAid Artisan Hand Mixer Pistachio",
+  "url": "https://www.thegoodguys.com.au/kitchenaid-artisan-hand-mixer-pistachio-5khm926apt",
+  "currency": "AUD",
+  "current_price": 209.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 168.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 209.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

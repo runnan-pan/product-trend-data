@@ -1,0 +1,24 @@
+{
+  "product_id": "msi-cyborg-15-max-156-inches-i7-16gb-512gb-rtx5060-8gb-gaming-laptop-6835084",
+  "sku": "50099652",
+  "name": "MSI Cyborg 15 Max 15.6\" Core 7 16GB 512GB RTX5060 8GB Gaming Laptop",
+  "url": "https://www.thegoodguys.com.au/msi-cyborg-15-max-156-inches-i7-16gb-512gb-rtx5060-8gb-gaming-laptop-6835084",
+  "currency": "AUD",
+  "current_price": 2799.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2099.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 2799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

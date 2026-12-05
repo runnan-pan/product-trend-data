@@ -1,0 +1,28 @@
+{
+  "product_id": "samsung-648l-french-door-refrigerator-srf7500sb",
+  "sku": "50074980",
+  "name": "Samsung 648L French Door Refrigerator",
+  "url": "https://www.thegoodguys.com.au/samsung-648l-french-door-refrigerator-srf7500sb",
+  "currency": "AUD",
+  "current_price": 3799.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2999.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 2643.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 3799.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

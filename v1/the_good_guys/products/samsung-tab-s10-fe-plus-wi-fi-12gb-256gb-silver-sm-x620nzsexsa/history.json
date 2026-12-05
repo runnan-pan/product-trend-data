@@ -1,0 +1,24 @@
+{
+  "product_id": "samsung-tab-s10-fe-plus-wi-fi-12gb-256gb-silver-sm-x620nzsexsa",
+  "sku": "50094532",
+  "name": "Samsung Tab S10 FE+ Wi-Fi 12GB 256GB - Silver",
+  "url": "https://www.thegoodguys.com.au/samsung-tab-s10-fe-plus-wi-fi-12gb-256gb-silver-sm-x620nzsexsa",
+  "currency": "AUD",
+  "current_price": 1049.0,
+  "rrp": null,
+  "in_stock": false,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 699.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1049.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

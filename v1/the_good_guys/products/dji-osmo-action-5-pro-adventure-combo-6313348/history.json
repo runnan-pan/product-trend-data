@@ -1,0 +1,24 @@
+{
+  "product_id": "dji-osmo-action-5-pro-adventure-combo-6313348",
+  "sku": "50091439",
+  "name": "DJI Osmo Action 5 Pro Adventure Combo",
+  "url": "https://www.thegoodguys.com.au/dji-osmo-action-5-pro-adventure-combo-6313348",
+  "currency": "AUD",
+  "current_price": 709.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 609.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 709.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

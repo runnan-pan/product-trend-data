@@ -1,0 +1,24 @@
+{
+  "product_id": "bosch-series-6-90cm-built-in-oven-vbc578fs0",
+  "sku": "50060714",
+  "name": "Bosch Series 6 90cm Built-In Oven",
+  "url": "https://www.thegoodguys.com.au/bosch-series-6-90cm-built-in-oven-vbc578fs0",
+  "currency": "AUD",
+  "current_price": 4049.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 3999.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 4049.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

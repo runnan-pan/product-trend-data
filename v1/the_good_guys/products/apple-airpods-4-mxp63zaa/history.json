@@ -1,0 +1,20 @@
+{
+  "product_id": "apple-airpods-4-mxp63zaa",
+  "sku": "50091897",
+  "name": "Apple AirPods 4",
+  "url": "https://www.thegoodguys.com.au/apple-airpods-4-mxp63zaa",
+  "currency": "AUD",
+  "current_price": 219.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 219.0
+    }
+  ],
+  "snapshot_days": 2,
+  "last_seen": "2026-11-27",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

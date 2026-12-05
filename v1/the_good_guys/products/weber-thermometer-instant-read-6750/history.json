@@ -1,0 +1,24 @@
+{
+  "product_id": "weber-thermometer-instant-read-6750",
+  "sku": "50049662",
+  "name": "Weber Thermometer Instant Read",
+  "url": "https://www.thegoodguys.com.au/weber-thermometer-instant-read-6750",
+  "currency": "AUD",
+  "current_price": 36.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 30.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 36.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

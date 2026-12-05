@@ -1,0 +1,24 @@
+{
+  "product_id": "dell-multimedia-corded-keyboard-580-ahhg",
+  "sku": "50064299",
+  "name": "Dell Multimedia Corded Keyboard",
+  "url": "https://www.thegoodguys.com.au/dell-multimedia-corded-keyboard-580-ahhg",
+  "currency": "AUD",
+  "current_price": 22.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 15.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 22.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

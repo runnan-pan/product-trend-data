@@ -1,0 +1,24 @@
+{
+  "product_id": "sony-bravia-theatre-system-6-hts60",
+  "sku": "50095649",
+  "name": "Sony Bravia Theatre System 6",
+  "url": "https://www.thegoodguys.com.au/sony-bravia-theatre-system-6-hts60",
+  "currency": "AUD",
+  "current_price": 1199.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 794.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1199.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

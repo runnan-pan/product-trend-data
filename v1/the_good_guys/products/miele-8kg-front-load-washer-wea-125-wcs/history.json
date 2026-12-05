@@ -1,0 +1,24 @@
+{
+  "product_id": "miele-8kg-front-load-washer-wea-125-wcs",
+  "sku": "50097221",
+  "name": "Miele 8kg Front Load Washer",
+  "url": "https://www.thegoodguys.com.au/miele-8kg-front-load-washer-wea-125-wcs",
+  "currency": "AUD",
+  "current_price": 1699.0,
+  "rrp": null,
+  "in_stock": null,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1529.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1699.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "oliveri-spectra-single-bowl-stainless-sink-sb50ss",
+  "sku": "50047260",
+  "name": "Oliveri Spectra Single Bowl Stainless Sink",
+  "url": "https://www.thegoodguys.com.au/oliveri-spectra-single-bowl-stainless-sink-sb50ss",
+  "currency": "AUD",
+  "current_price": 1358.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1018.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1358.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

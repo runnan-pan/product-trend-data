@@ -1,0 +1,24 @@
+{
+  "product_id": "wahl-ladies-compact-beauty-shaver-3024925",
+  "sku": "50085801",
+  "name": "Wahl Ladies Compact Beauty Shaver",
+  "url": "https://www.thegoodguys.com.au/wahl-ladies-compact-beauty-shaver-3024925",
+  "currency": "AUD",
+  "current_price": 79.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 55.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 79.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

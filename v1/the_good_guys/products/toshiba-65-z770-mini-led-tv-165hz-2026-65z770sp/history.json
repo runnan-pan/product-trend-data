@@ -1,0 +1,24 @@
+{
+  "product_id": "toshiba-65-z770-mini-led-tv-165hz-2026-65z770sp",
+  "sku": "50099374",
+  "name": "Toshiba 65'' Z770 Mini-LED TV 165Hz 2026",
+  "url": "https://www.thegoodguys.com.au/toshiba-65-z770-mini-led-tv-165hz-2026-65z770sp",
+  "currency": "AUD",
+  "current_price": 1495.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1395.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1495.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

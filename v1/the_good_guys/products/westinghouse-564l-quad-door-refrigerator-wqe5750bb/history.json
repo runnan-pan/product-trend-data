@@ -1,0 +1,32 @@
+{
+  "product_id": "westinghouse-564l-quad-door-refrigerator-wqe5750bb",
+  "sku": "50097799",
+  "name": "Westinghouse 564L Quad Door Refrigerator",
+  "url": "https://www.thegoodguys.com.au/westinghouse-564l-quad-door-refrigerator-wqe5750bb",
+  "currency": "AUD",
+  "current_price": 2299.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1799.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 1499.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 1799.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2299.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,24 @@
+{
+  "product_id": "haier-300-series-freestanding-dishwasher-satina-hdw13f0s1",
+  "sku": "50094582",
+  "name": "Haier 300 Series Freestanding Dishwasher - Satina",
+  "url": "https://www.thegoodguys.com.au/haier-300-series-freestanding-dishwasher-satina-hdw13f0s1",
+  "currency": "AUD",
+  "current_price": 599.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 399.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 599.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

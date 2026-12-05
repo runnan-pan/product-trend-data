@@ -1,0 +1,24 @@
+{
+  "product_id": "haier-hcf195w-300-series-194l-chest-freezer",
+  "sku": "817093",
+  "name": "Haier HCF195W 300 Series 194L Chest Freezer",
+  "url": "https://www.jbhifi.com.au/products/haier-hcf195w-300-series-194l-chest-freezer",
+  "currency": "AUD",
+  "current_price": 499.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 399.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 499.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

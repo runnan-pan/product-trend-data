@@ -1,0 +1,28 @@
+{
+  "product_id": "hisense-40-inches-a4sau-full-hd-smart-tv-2026-40a4sau",
+  "sku": "50098368",
+  "name": "Hisense 40\" A4SAU Full HD Smart TV 2026",
+  "url": "https://www.thegoodguys.com.au/hisense-40-inches-a4sau-full-hd-smart-tv-2026-40a4sau",
+  "currency": "AUD",
+  "current_price": 395.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 345.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 298.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 395.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

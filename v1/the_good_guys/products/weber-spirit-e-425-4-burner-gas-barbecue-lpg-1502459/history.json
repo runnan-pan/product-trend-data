@@ -1,0 +1,24 @@
+{
+  "product_id": "weber-spirit-e-425-4-burner-gas-barbecue-lpg-1502459",
+  "sku": "50100333",
+  "name": "Weber Spirit E-425 4-Burner Gas Barbecue (LPG)",
+  "url": "https://www.thegoodguys.com.au/weber-spirit-e-425-4-burner-gas-barbecue-lpg-1502459",
+  "currency": "AUD",
+  "current_price": 1299.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1104.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1299.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

@@ -1,0 +1,28 @@
+{
+  "product_id": "fisher-and-paykel-6kg-sensor-dryer-de6060m2",
+  "sku": "50069800",
+  "name": "Fisher & Paykel 6kg Sensor Dryer",
+  "url": "https://www.thegoodguys.com.au/fisher-and-paykel-6kg-sensor-dryer-de6060m2",
+  "currency": "AUD",
+  "current_price": 549.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 549.0
+    },
+    {
+      "date": "2026-11-30",
+      "price": 470.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 549.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

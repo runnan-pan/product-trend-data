@@ -1,0 +1,24 @@
+{
+  "product_id": "acer-aspire-go-15-156-inches-core-5-8gb-512gb-laptop-nxjrrsa001",
+  "sku": "50096186",
+  "name": "Acer Aspire Go 15 15.6\" Core 5 8GB 512GB Laptop",
+  "url": "https://www.thegoodguys.com.au/acer-aspire-go-15-156-inches-core-5-8gb-512gb-laptop-nxjrrsa001",
+  "currency": "AUD",
+  "current_price": 1099.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 698.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 1099.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

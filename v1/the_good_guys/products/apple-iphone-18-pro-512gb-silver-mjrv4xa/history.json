@@ -1,0 +1,24 @@
+{
+  "product_id": "apple-iphone-18-pro-512gb-silver-mjrv4xa",
+  "sku": "50100754",
+  "name": "Apple iPhone 18 Pro 512GB Silver",
+  "url": "https://www.thegoodguys.com.au/apple-iphone-18-pro-512gb-silver-mjrv4xa",
+  "currency": "AUD",
+  "current_price": 2497.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 2397.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2497.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

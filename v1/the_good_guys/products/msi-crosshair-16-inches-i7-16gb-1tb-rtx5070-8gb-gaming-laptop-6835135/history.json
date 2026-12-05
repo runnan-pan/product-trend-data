@@ -1,0 +1,24 @@
+{
+  "product_id": "msi-crosshair-16-inches-i7-16gb-1tb-rtx5070-8gb-gaming-laptop-6835135",
+  "sku": "50099651",
+  "name": "MSI Crosshair 16\" i7 16GB 1TB RTX5070 8GB Gaming Laptop",
+  "url": "https://www.thegoodguys.com.au/msi-crosshair-16-inches-i7-16gb-1tb-rtx5070-8gb-gaming-laptop-6835135",
+  "currency": "AUD",
+  "current_price": 3899.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 3149.0
+    },
+    {
+      "date": "2026-12-02",
+      "price": 3899.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

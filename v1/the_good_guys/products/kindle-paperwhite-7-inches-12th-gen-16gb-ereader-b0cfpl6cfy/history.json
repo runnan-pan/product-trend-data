@@ -1,0 +1,24 @@
+{
+  "product_id": "kindle-paperwhite-7-inches-12th-gen-16gb-ereader-b0cfpl6cfy",
+  "sku": "50092362",
+  "name": "Kindle Paperwhite 7\" 12th Gen 16GB eReader",
+  "url": "https://www.thegoodguys.com.au/kindle-paperwhite-7-inches-12th-gen-16gb-ereader-b0cfpl6cfy",
+  "currency": "AUD",
+  "current_price": 249.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 229.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 249.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

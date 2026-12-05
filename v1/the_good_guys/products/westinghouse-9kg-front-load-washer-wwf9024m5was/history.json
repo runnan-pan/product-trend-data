@@ -1,0 +1,28 @@
+{
+  "product_id": "westinghouse-9kg-front-load-washer-wwf9024m5was",
+  "sku": "50097411",
+  "name": "Westinghouse 9kg Front Load Washer",
+  "url": "https://www.thegoodguys.com.au/westinghouse-9kg-front-load-washer-wwf9024m5was",
+  "currency": "AUD",
+  "current_price": 899.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 899.0
+    },
+    {
+      "date": "2026-11-27",
+      "price": 828.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 899.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

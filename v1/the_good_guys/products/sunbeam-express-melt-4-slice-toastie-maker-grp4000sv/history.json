@@ -1,0 +1,24 @@
+{
+  "product_id": "sunbeam-express-melt-4-slice-toastie-maker-grp4000sv",
+  "sku": "50089175",
+  "name": "Sunbeam Express Melt 4 Slice Toastie Maker",
+  "url": "https://www.thegoodguys.com.au/sunbeam-express-melt-4-slice-toastie-maker-grp4000sv",
+  "currency": "AUD",
+  "current_price": 89.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 65.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 89.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

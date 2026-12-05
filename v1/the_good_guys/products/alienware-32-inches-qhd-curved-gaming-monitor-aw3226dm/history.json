@@ -1,0 +1,24 @@
+{
+  "product_id": "alienware-32-inches-qhd-curved-gaming-monitor-aw3226dm",
+  "sku": "50100150",
+  "name": "Alienware 32\" QHD Curved Gaming Monitor",
+  "url": "https://www.thegoodguys.com.au/alienware-32-inches-qhd-curved-gaming-monitor-aw3226dm",
+  "currency": "AUD",
+  "current_price": 599.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 449.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 599.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}

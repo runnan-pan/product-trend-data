@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-pro-12-inch-1st-edition-keyboard-slate",
+  "sku": "796025",
+  "name": "Microsoft Surface Pro 12-inch (1st Edition) Keyboard (Slate)",
+  "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-1st-edition-keyboard-slate",
+  "currency": "AUD",
+  "current_price": 274.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 219.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 274.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
+}

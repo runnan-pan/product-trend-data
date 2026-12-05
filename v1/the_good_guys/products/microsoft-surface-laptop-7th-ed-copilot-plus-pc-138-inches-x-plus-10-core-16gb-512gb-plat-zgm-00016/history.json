@@ -1,0 +1,24 @@
+{
+  "product_id": "microsoft-surface-laptop-7th-ed-copilot-plus-pc-138-inches-x-plus-10-core-16gb-512gb-plat-zgm-00016",
+  "sku": "50089985",
+  "name": "Microsoft Surface Laptop (7th Ed) Copilot+ PC 13.8\" X Plus 10 Core 16GB 512GB - Plat",
+  "url": "https://www.thegoodguys.com.au/microsoft-surface-laptop-7th-ed-copilot-plus-pc-138-inches-x-plus-10-core-16gb-512gb-plat-zgm-00016",
+  "currency": "AUD",
+  "current_price": 2599.0,
+  "rrp": null,
+  "in_stock": true,
+  "source": "live",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "price": 1749.0
+    },
+    {
+      "date": "2026-12-04",
+      "price": 2599.0
+    }
+  ],
+  "snapshot_days": 9,
+  "last_seen": "2026-12-04",
+  "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
+}
