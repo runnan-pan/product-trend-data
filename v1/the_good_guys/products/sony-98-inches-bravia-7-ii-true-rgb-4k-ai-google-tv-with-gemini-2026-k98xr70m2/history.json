@@ -4,7 +4,7 @@
   "name": "Sony 98\" BRAVIA 7 II True RGB 4K AI Google TV with Gemini 2026",
   "url": "https://www.thegoodguys.com.au/sony-98-inches-bravia-7-ii-true-rgb-4k-ai-google-tv-with-gemini-2026-k98xr70m2",
   "currency": "AUD",
-  "current_price": 8261.0,
+  "current_price": 12995.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 8261.0
+    },
+    {
+      "date": "2026-12-06",
+      "price": 12995.0
     }
   ],
-  "snapshot_days": 9,
-  "last_seen": "2026-12-04",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-07",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

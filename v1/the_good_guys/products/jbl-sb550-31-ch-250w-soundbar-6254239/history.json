@@ -4,8 +4,8 @@
   "name": "JBL SB550 3.1 Ch 250W Soundbar",
   "url": "https://www.thegoodguys.com.au/jbl-sb550-31-ch-250w-soundbar-6254239",
   "currency": "AUD",
-  "current_price": 299.0,
-  "rrp": null,
+  "current_price": 249.0,
+  "rrp": 270.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-04",
       "price": 299.0
+    },
+    {
+      "date": "2026-12-05",
+      "price": 249.0
     }
   ],
-  "snapshot_days": 9,
-  "last_seen": "2026-12-04",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-07",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

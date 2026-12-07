@@ -4,7 +4,7 @@
   "name": "Sharp 36L 1200W Inverter Microwave - White",
   "url": "https://www.thegoodguys.com.au/sharp-36l-1200w-inverter-microwave-white-r366avhw",
   "currency": "AUD",
-  "current_price": 259.0,
+  "current_price": 299.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 259.0
+    },
+    {
+      "date": "2026-12-06",
+      "price": 299.0
     }
   ],
-  "snapshot_days": 9,
-  "last_seen": "2026-12-04",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-07",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

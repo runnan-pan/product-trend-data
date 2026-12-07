@@ -4,7 +4,7 @@
   "name": "AOC 25G4S 24.5\" FHD 310Hz Gaming Monitor",
   "url": "https://www.jbhifi.com.au/products/aoc-25g4s-24-5-fhd-310hz-gaming-monitor",
   "currency": "AUD",
-  "current_price": 199.0,
+  "current_price": 279.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 199.0
+    },
+    {
+      "date": "2026-12-07",
+      "price": 279.0
     }
   ],
-  "snapshot_days": 9,
-  "last_seen": "2026-12-04",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-07",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

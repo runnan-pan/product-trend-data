@@ -4,7 +4,7 @@
   "name": "Tineco Floor One S7 Stretch Hard Floor Cleaner",
   "url": "https://www.thegoodguys.com.au/tineco-one-s7-stretch-hard-floor-cleaner-fw060800au",
   "currency": "AUD",
-  "current_price": 999.0,
+  "current_price": 394.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 999.0
+    },
+    {
+      "date": "2026-12-07",
+      "price": 394.0
     }
   ],
-  "snapshot_days": 9,
-  "last_seen": "2026-12-04",
+  "snapshot_days": 12,
+  "last_seen": "2026-12-07",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
