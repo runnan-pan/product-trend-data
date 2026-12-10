@@ -3,7 +3,7 @@
   "name": "DreamZ Spring Mattress Bamboo Euro Top Bed Pocket HD Egg Foam 35cm King Single Size",
   "url": "https://www.chemistwarehouse.com.au/buy/147844/dreamz-spring-mattress-bamboo-euro-top-bed-pocket-hd-egg-foam-35cm-king-single-size",
   "currency": "AUD",
-  "current_price": 189.0,
+  "current_price": 221.99,
   "rrp": 383.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-11-26",
       "price": 189.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 221.99
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

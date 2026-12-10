@@ -4,7 +4,7 @@
   "name": "Tineco Floor One S7 FlashDry Ultra Hard Floor Cleaner",
   "url": "https://www.thegoodguys.com.au/tineco-floor-one-s7-flashdry-ultra-hard-floor-cleaner-fw630700au",
   "currency": "AUD",
-  "current_price": 479.0,
+  "current_price": 999.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 479.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 999.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

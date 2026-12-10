@@ -4,8 +4,8 @@
   "name": "Garmin Instinct 2 Solar Sports Watch (Graphite)",
   "url": "https://www.jbhifi.com.au/products/garmin-instinct-2-solar-sports-watch-graphite",
   "currency": "AUD",
-  "current_price": 497.0,
-  "rrp": 679.0,
+  "current_price": 427.0,
+  "rrp": 497.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 497.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 427.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

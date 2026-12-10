@@ -3,7 +3,7 @@
   "name": "Caremax 7.5(cm) X 4.8(cm) TENS Electrode Pads (Press Stud) 5Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/151905/caremax-7-5-cm-x-4-8-cm-tens-electrode-pads-press-stud-5pack",
   "currency": "AUD",
-  "current_price": 27.99,
+  "current_price": 26.0,
   "rrp": 32.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 27.99
+    },
+    {
+      "date": "2026-12-10",
+      "price": 26.0
     }
   ],
-  "snapshot_days": 106,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 109,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

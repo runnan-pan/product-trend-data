@@ -4,7 +4,7 @@
   "name": "Laser 10 inch Portable Apple CarPlay/ Android Auto",
   "url": "https://www.thegoodguys.com.au/laser-10-inch-portable-apple-carplay-android-auto-navc-10cp-235",
   "currency": "AUD",
-  "current_price": 229.0,
+  "current_price": 149.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 229.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 149.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

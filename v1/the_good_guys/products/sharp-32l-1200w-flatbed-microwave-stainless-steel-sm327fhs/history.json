@@ -4,7 +4,7 @@
   "name": "Sharp 32L 1200W Flatbed Microwave Stainless Steel",
   "url": "https://www.thegoodguys.com.au/sharp-32l-1200w-flatbed-microwave-stainless-steel-sm327fhs",
   "currency": "AUD",
-  "current_price": 369.0,
+  "current_price": 329.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 369.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 329.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

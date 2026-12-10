@@ -4,7 +4,7 @@
   "name": "Samsung Galaxy Watch 8 Silver BT 40MM",
   "url": "https://www.thegoodguys.com.au/samsung-galaxy-watch-8-silver-bt-40mm-sm-l320nzsaxsa",
   "currency": "AUD",
-  "current_price": 649.0,
+  "current_price": 644.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 649.0
+    },
+    {
+      "date": "2026-12-08",
+      "price": 644.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

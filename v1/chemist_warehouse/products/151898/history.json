@@ -3,7 +3,7 @@
   "name": "Caremax  Hard Protective Carrying Case for TENS EMS Machine 1Unit",
   "url": "https://www.chemistwarehouse.com.au/buy/151898/caremax-hard-protective-carrying-case-for-tens-ems-machine-1unit",
   "currency": "AUD",
-  "current_price": 25.0,
+  "current_price": 23.75,
   "rrp": 35.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 25.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 23.75
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

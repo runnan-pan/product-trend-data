@@ -3,7 +3,7 @@
   "name": "Caremax  Electrode Conductive Hand Glove Garment for TENS Machine 1 Pair",
   "url": "https://www.chemistwarehouse.com.au/buy/151906/caremax-electrode-conductive-hand-glove-garment-for-tens-machine-1-pair",
   "currency": "AUD",
-  "current_price": 29.0,
+  "current_price": 27.55,
   "rrp": 39.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 29.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 27.55
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

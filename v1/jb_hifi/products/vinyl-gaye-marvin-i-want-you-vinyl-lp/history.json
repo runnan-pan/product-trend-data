@@ -4,17 +4,21 @@
   "name": "I Want You (Vinyl)",
   "url": "https://www.jbhifi.com.au/products/vinyl-gaye-marvin-i-want-you-vinyl-lp",
   "currency": "AUD",
-  "current_price": 55.99,
-  "rrp": null,
+  "current_price": 44.79,
+  "rrp": 55.99,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 55.99
+    },
+    {
+      "date": "2026-12-09",
+      "price": 44.79
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 14,
+  "last_seen": "2026-12-09",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,17 +4,21 @@
   "name": "NUTRIBULLET Smartsense Blender Combo",
   "url": "https://www.thegoodguys.com.au/nutribullet-smartsense-blender-combo-nbf07700-1507",
   "currency": "AUD",
-  "current_price": 299.0,
-  "rrp": null,
+  "current_price": 199.0,
+  "rrp": 299.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 299.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 199.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

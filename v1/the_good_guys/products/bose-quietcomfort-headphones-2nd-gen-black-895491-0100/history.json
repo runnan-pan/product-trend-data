@@ -4,8 +4,8 @@
   "name": "Bose QuietComfort Headphones 2nd Gen - Black",
   "url": "https://www.thegoodguys.com.au/bose-quietcomfort-headphones-2nd-gen-black-895491-0100",
   "currency": "AUD",
-  "current_price": 438.0,
-  "rrp": null,
+  "current_price": 399.0,
+  "rrp": 438.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-04",
       "price": 438.0
+    },
+    {
+      "date": "2026-12-09",
+      "price": 399.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

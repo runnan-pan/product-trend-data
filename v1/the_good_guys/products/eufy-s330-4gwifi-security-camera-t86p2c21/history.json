@@ -1,7 +1,7 @@
 {
   "product_id": "eufy-s330-4gwifi-security-camera-t86p2c21",
   "sku": "50087003",
-  "name": "eufy S330 4G/WiFi Security Camera",
+  "name": "eufy S330 4G/WiFi 4K Pan-Tilt Security Camera with Solar",
   "url": "https://www.thegoodguys.com.au/eufy-s330-4gwifi-security-camera-t86p2c21",
   "currency": "AUD",
   "current_price": 599.0,
@@ -18,7 +18,7 @@
       "price": 599.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

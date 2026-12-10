@@ -3,7 +3,7 @@
   "name": "Caremax 6.5(cm) X 6.5(cm) Silicone Rubber Electrodes Pad 2 Pads",
   "url": "https://www.chemistwarehouse.com.au/buy/152634/caremax-6-5-cm-x-6-5-cm-silicone-rubber-electrodes-pad-2-pads",
   "currency": "AUD",
-  "current_price": 14.0,
+  "current_price": 13.3,
   "rrp": 18.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 14.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 13.3
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

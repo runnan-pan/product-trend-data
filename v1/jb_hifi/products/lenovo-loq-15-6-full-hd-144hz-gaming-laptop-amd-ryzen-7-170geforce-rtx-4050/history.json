@@ -4,17 +4,21 @@
   "name": "Lenovo LOQ 15.6\" Full HD 144Hz Gaming Laptop (AMD Ryzen 7-170)[GeForce RTX 4050]",
   "url": "https://www.jbhifi.com.au/products/lenovo-loq-15-6-full-hd-144hz-gaming-laptop-amd-ryzen-7-170geforce-rtx-4050",
   "currency": "AUD",
-  "current_price": 1899.0,
-  "rrp": null,
+  "current_price": 1699.0,
+  "rrp": 1899.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 1899.0
+    },
+    {
+      "date": "2026-12-09",
+      "price": 1699.0
     }
   ],
-  "snapshot_days": 1,
-  "last_seen": "2026-11-26",
+  "snapshot_days": 14,
+  "last_seen": "2026-12-09",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

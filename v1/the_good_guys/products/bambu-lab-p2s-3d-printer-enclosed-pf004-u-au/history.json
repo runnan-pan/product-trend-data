@@ -5,8 +5,8 @@
   "url": "https://www.thegoodguys.com.au/bambu-lab-p2s-3d-printer-enclosed-pf004-u-au",
   "currency": "AUD",
   "current_price": 779.0,
-  "rrp": 899.0,
-  "in_stock": true,
+  "rrp": null,
+  "in_stock": false,
   "source": "live",
   "changes": [
     {
@@ -14,7 +14,7 @@
       "price": 779.0
     }
   ],
-  "snapshot_days": 2,
-  "last_seen": "2026-11-27",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -3,7 +3,7 @@
   "name": "TradeRightGroup Kid Chair Cushion High Seat Pad Baby Infant Safe Booster Toddler Dinning Cushion White",
   "url": "https://www.chemistwarehouse.com.au/buy/144491/traderightgroup-kid-chair-cushion-high-seat-pad-baby-infant-safe-booster-toddler-dinning-cushion-white",
   "currency": "AUD",
-  "current_price": 20.95,
+  "current_price": 27.99,
   "rrp": 59.99,
   "in_stock": false,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-11-26",
       "price": 20.95
+    },
+    {
+      "date": "2026-12-10",
+      "price": 27.99
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

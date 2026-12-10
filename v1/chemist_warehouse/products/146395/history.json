@@ -3,7 +3,7 @@
   "name": "Magic Back Support Stretcher - Acupressure top with cushion pads 1Unit",
   "url": "https://www.chemistwarehouse.com.au/buy/146395/magic-back-support-stretcher-acupressure-top-with-cushion-pads-1unit",
   "currency": "AUD",
-  "current_price": 35.0,
+  "current_price": 33.25,
   "rrp": 69.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 35.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 33.25
     }
   ],
-  "snapshot_days": 105,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 108,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

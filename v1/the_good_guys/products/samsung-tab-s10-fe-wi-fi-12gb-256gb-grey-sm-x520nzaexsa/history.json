@@ -4,17 +4,21 @@
   "name": "Samsung Tab S10 FE Wi-Fi 12GB 256GB - Grey",
   "url": "https://www.thegoodguys.com.au/samsung-tab-s10-fe-wi-fi-12gb-256gb-grey-sm-x520nzaexsa",
   "currency": "AUD",
-  "current_price": 999.0,
-  "rrp": null,
+  "current_price": 799.0,
+  "rrp": 999.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 999.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 799.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
