@@ -4,8 +4,8 @@
   "name": "Sgt. Pepper's Lonely Hearts Club Band (Limited 50th Anniversary SuperDeluxe Edition)",
   "url": "https://www.jbhifi.com.au/products/cd-beatles-the-sgt-peppers-lonely-hearts-club-band-limited-50th-anniversary-superdeluxe-edition-4cd-dvd-blu-ray",
   "currency": "AUD",
-  "current_price": 236.0,
-  "rrp": 295.0,
+  "current_price": 295.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-09",
       "price": 236.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 295.0
     }
   ],
-  "snapshot_days": 14,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

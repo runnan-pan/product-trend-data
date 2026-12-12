@@ -4,17 +4,21 @@
   "name": "Samsung Viewfinity S8 S80UH 27\" 4K UHD Monitor",
   "url": "https://www.jbhifi.com.au/products/samsung-viewfinity-s8-s80uh-27-4k-uhd-monitor",
   "currency": "AUD",
-  "current_price": 549.0,
-  "rrp": 699.0,
+  "current_price": 699.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 549.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 699.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -3,7 +3,7 @@
   "name": "Magic Back Support Stretcher - Trigger Point Top 1Unit",
   "url": "https://www.chemistwarehouse.com.au/buy/146392/magic-back-support-stretcher-trigger-point-top-1unit",
   "currency": "AUD",
-  "current_price": 29.0,
+  "current_price": 26.99,
   "rrp": 59.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 29.0
+    },
+    {
+      "date": "2026-12-11",
+      "price": 26.99
     }
   ],
-  "snapshot_days": 108,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 110,
+  "last_seen": "2026-12-11",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

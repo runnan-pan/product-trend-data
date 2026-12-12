@@ -4,7 +4,7 @@
   "name": "Cygnett Charge & Connect Move Gen3 Power Bank 5K (Black)",
   "url": "https://www.jbhifi.com.au/products/cygnett-charge-connect-move-gen3-power-bank-5k-black",
   "currency": "AUD",
-  "current_price": 29.95,
+  "current_price": 23.96,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-30",
       "price": 29.95
+    },
+    {
+      "date": "2026-12-10",
+      "price": 23.96
     }
   ],
-  "snapshot_days": 8,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 11,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

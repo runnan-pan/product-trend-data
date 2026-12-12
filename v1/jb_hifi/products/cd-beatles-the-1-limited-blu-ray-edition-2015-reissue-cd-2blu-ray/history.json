@@ -4,8 +4,8 @@
   "name": "1+ (Limited Blu-Ray Edition) (2015 Reissue)",
   "url": "https://www.jbhifi.com.au/products/cd-beatles-the-1-limited-blu-ray-edition-2015-reissue-cd-2blu-ray",
   "currency": "AUD",
-  "current_price": 67.19,
-  "rrp": 83.99,
+  "current_price": 83.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-09",
       "price": 67.19
+    },
+    {
+      "date": "2026-12-10",
+      "price": 83.99
     }
   ],
-  "snapshot_days": 14,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

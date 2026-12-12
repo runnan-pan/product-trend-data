@@ -3,7 +3,7 @@
   "name": "Caremax Ultrasonic Rechargeable 360 degree Portable Tooth Brush 1Unit",
   "url": "https://www.chemistwarehouse.com.au/buy/149526/caremax-ultrasonic-rechargeable-360-degree-portable-tooth-brush-1unit",
   "currency": "AUD",
-  "current_price": 49.99,
+  "current_price": 46.9,
   "rrp": 89.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 49.99
+    },
+    {
+      "date": "2026-12-11",
+      "price": 46.9
     }
   ],
-  "snapshot_days": 108,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 110,
+  "last_seen": "2026-12-11",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

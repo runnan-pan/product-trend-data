@@ -3,7 +3,7 @@
   "name": "Caremax 3 Pieces Stainless Steel Tongue Scraper with Case Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/152632/caremax-stainless-steel-tongue-scraper-with-case-1unit",
   "currency": "AUD",
-  "current_price": 30.0,
+  "current_price": 27.59,
   "rrp": 35.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 30.0
+    },
+    {
+      "date": "2026-12-11",
+      "price": 27.59
     }
   ],
-  "snapshot_days": 108,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 110,
+  "last_seen": "2026-12-11",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

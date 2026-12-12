@@ -4,17 +4,21 @@
   "name": "Scosche GTFREQ Bluetooth FM Transmitter with Dual USB Ports",
   "url": "https://www.jbhifi.com.au/products/scosche-gtfreq-bluetooth-fm-transmitter-with-dual-usb-ports",
   "currency": "AUD",
-  "current_price": 79.95,
-  "rrp": null,
+  "current_price": 64.95,
+  "rrp": 79.95,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 79.95
+    },
+    {
+      "date": "2026-12-10",
+      "price": 64.95
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,8 +4,8 @@
   "name": "Live Tapes Vol 4, The: The Last Stand of the Sydney Entertainment Centre, December 17 & 18, 2015",
   "url": "https://www.jbhifi.com.au/products/cd-cold-chisel-live-tapes-vol-4-the-the-last-stand-of-the-sydney-entertainment-centre-december-17-18-2015-3cd",
   "currency": "AUD",
-  "current_price": 20.79,
-  "rrp": 25.99,
+  "current_price": 25.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-09",
       "price": 20.79
+    },
+    {
+      "date": "2026-12-10",
+      "price": 25.99
     }
   ],
-  "snapshot_days": 14,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

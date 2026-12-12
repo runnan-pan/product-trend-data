@@ -4,8 +4,8 @@
   "name": "Vikings - Season 2",
   "url": "https://www.jbhifi.com.au/products/vikings-season-2-2014-3-dvd",
   "currency": "AUD",
-  "current_price": 21.58,
-  "rrp": 26.98,
+  "current_price": 26.98,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-09",
       "price": 21.58
+    },
+    {
+      "date": "2026-12-10",
+      "price": 26.98
     }
   ],
-  "snapshot_days": 14,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,8 +4,8 @@
   "name": "A Foot In The Door: The Best Of Pink Floyd (180gm Vinyl)",
   "url": "https://www.jbhifi.com.au/products/vinyl-pink-floyd-a-foot-in-the-door-the-best-of-pink-floyd-180gm-vinyl-2lp",
   "currency": "AUD",
-  "current_price": 76.79,
-  "rrp": 95.99,
+  "current_price": 95.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-09",
       "price": 76.79
+    },
+    {
+      "date": "2026-12-10",
+      "price": 95.99
     }
   ],
-  "snapshot_days": 14,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

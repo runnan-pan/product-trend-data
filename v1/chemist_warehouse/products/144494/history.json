@@ -3,7 +3,7 @@
   "name": "BoPeep Kids Playpen Baby Safety Gate Toddler Fence Child Play Game Toy 16 Panels",
   "url": "https://www.chemistwarehouse.com.au/buy/144494/bopeep-kids-playpen-baby-safety-gate-toddler-fence-child-play-game-toy-16-panels",
   "currency": "AUD",
-  "current_price": 143.0,
+  "current_price": 199.99,
   "rrp": 283.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-12-08",
       "price": 143.0
+    },
+    {
+      "date": "2026-12-11",
+      "price": 199.99
     }
   ],
-  "snapshot_days": 108,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 109,
+  "last_seen": "2026-12-11",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

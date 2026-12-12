@@ -4,17 +4,21 @@
   "name": "BONELK Long-Life USB-C 5 in1 Multiport Hub (Silver)",
   "url": "https://www.jbhifi.com.au/products/bonelk-long-life-usb-c-5-in1-multiport-hub-silver",
   "currency": "AUD",
-  "current_price": 59.0,
-  "rrp": null,
+  "current_price": 49.0,
+  "rrp": 59.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 59.0
+    },
+    {
+      "date": "2026-12-10",
+      "price": 49.0
     }
   ],
-  "snapshot_days": 12,
-  "last_seen": "2026-12-07",
+  "snapshot_days": 15,
+  "last_seen": "2026-12-10",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
