@@ -3,17 +3,21 @@
   "name": "Gtechniq L2 Foaming Leather Cleaner 200ml - L2 0.2",
   "url": "https://www.supercheapauto.com.au/p/gtechniq-gtechniq-l2-foaming-leather-cleaner-200ml---l2-0.2/741752.html",
   "currency": "AUD",
-  "current_price": 18.69,
-  "rrp": 24.99,
+  "current_price": 24.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-12-06",
       "price": 18.69
+    },
+    {
+      "date": "2026-12-14",
+      "price": 24.99
     }
   ],
-  "snapshot_days": 5,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 9,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

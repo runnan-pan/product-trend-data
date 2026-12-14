@@ -4,7 +4,7 @@
   "name": "Victus 15 15.6\" FHD 144Hz Gaming Laptop (Intel Core i7) [GeForce RTX 3050]",
   "url": "https://www.jbhifi.com.au/products/victus-15-15-6-fhd-144hz-gaming-laptop-intel-core-i7-geforce-rtx-3050",
   "currency": "AUD",
-  "current_price": 2499.0,
+  "current_price": 2999.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2499.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 2999.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
