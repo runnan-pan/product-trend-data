@@ -4,7 +4,7 @@
   "name": "Breville The Toast and Melt Sandwich Grill 2 Slice",
   "url": "https://www.thegoodguys.com.au/breville-the-toast-and-melt-sandwich-grill-2-slice-lsg525bss2ian1",
   "currency": "AUD",
-  "current_price": 88.0,
+  "current_price": 99.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 88.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 99.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

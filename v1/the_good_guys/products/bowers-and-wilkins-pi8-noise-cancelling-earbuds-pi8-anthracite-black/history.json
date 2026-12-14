@@ -4,7 +4,7 @@
   "name": "Bowers and Wilkins PI8 Noise Cancelling Earbuds",
   "url": "https://www.thegoodguys.com.au/bowers-and-wilkins-pi8-noise-cancelling-earbuds-pi8-anthracite-black",
   "currency": "AUD",
-  "current_price": 649.0,
+  "current_price": 549.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 649.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 549.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

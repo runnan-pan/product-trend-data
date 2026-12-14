@@ -3,16 +3,12 @@
   "name": "EZZ Hair Growth Shampoo 380ml",
   "url": "https://www.chemistwarehouse.com.au/buy/146891/ezz-hair-growth-shampoo-380ml",
   "currency": "AUD",
-  "current_price": 17.97,
+  "current_price": 21.57,
   "rrp": 35.95,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 35.95
-    },
     {
       "date": "2026-09-07",
       "price": 21.57
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-08",
       "price": 17.97
+    },
+    {
+      "date": "2026-12-14",
+      "price": 21.57
     }
   ],
-  "snapshot_days": 109,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 99,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

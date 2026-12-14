@@ -3,18 +3,22 @@
   "name": "Caremax 4 Channel TENS & EMS Machine Pain Relief Massager 1Unit",
   "url": "https://www.chemistwarehouse.com.au/buy/149531/caremax-4-channel-tens-ems-machine-pain-relief-massager-1unit",
   "currency": "AUD",
-  "current_price": 75.0,
+  "current_price": 69.99,
   "rrp": 169.0,
-  "in_stock": true,
+  "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
     {
       "date": "2026-08-25",
       "price": 75.0
+    },
+    {
+      "date": "2026-12-12",
+      "price": 69.99
     }
   ],
-  "snapshot_days": 107,
-  "last_seen": "2026-12-09",
+  "snapshot_days": 112,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

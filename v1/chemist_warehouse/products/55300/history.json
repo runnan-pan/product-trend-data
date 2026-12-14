@@ -3,16 +3,12 @@
   "name": "Blackmores Odourless Fish Oil 1000mg 400 Capsules",
   "url": "https://www.chemistwarehouse.com.au/buy/55300/blackmores-odourless-fish-oil-1000mg-400-capsules",
   "currency": "AUD",
-  "current_price": 52.49,
+  "current_price": 38.49,
   "rrp": 76.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 51.99
-    },
     {
       "date": "2026-09-07",
       "price": 38.49
@@ -48,9 +44,13 @@
     {
       "date": "2026-11-30",
       "price": 52.49
+    },
+    {
+      "date": "2026-12-14",
+      "price": 38.49
     }
   ],
-  "snapshot_days": 109,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 99,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

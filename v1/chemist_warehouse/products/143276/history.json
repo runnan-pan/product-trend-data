@@ -4,7 +4,7 @@
   "url": "https://www.chemistwarehouse.com.au/buy/143276/salter-rechargeable-dashboard-analyser-scale-180kg-black-1unit",
   "currency": "AUD",
   "current_price": 69.99,
-  "rrp": null,
+  "rrp": 119.95,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -18,7 +18,7 @@
       "price": 69.99
     }
   ],
-  "snapshot_days": 109,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 110,
+  "last_seen": "2026-12-12",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

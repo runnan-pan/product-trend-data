@@ -4,17 +4,21 @@
   "name": "TP-Link AX1800 Dual-Band Wi-Fi 6 VDSL Modem Router",
   "url": "https://www.jbhifi.com.au/products/tp-link-ax1800-dual-band-wi-fi-6-vdsl-modem-router",
   "currency": "AUD",
-  "current_price": 249.0,
-  "rrp": null,
+  "current_price": 199.0,
+  "rrp": 249.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 249.0
+    },
+    {
+      "date": "2026-12-12",
+      "price": 199.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 17,
+  "last_seen": "2026-12-12",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

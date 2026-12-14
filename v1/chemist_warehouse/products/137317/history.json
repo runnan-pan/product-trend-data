@@ -3,7 +3,7 @@
   "name": "Medela Hands-free Collection Cups",
   "url": "https://www.chemistwarehouse.com.au/buy/137317/medela-hands-free-collection-cups",
   "currency": "AUD",
-  "current_price": 106.25,
+  "current_price": 120.49,
   "rrp": 125.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-11-30",
       "price": 106.25
+    },
+    {
+      "date": "2026-12-14",
+      "price": 120.49
     }
   ],
-  "snapshot_days": 110,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

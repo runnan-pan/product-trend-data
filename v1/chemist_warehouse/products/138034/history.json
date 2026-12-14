@@ -3,7 +3,7 @@
   "name": "Unichi Rosa Prima Rosehip Extract 1500mg Complex 60 Vegan Capsules x2 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/138034/unichi-rosa-prima-rosehip-extract-1500mg-complex-60-vegan-capsules-x2-pack",
   "currency": "AUD",
-  "current_price": 63.99,
+  "current_price": 55.93,
   "rrp": 79.9,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-12-09",
       "price": 63.99
+    },
+    {
+      "date": "2026-12-14",
+      "price": 55.93
     }
   ],
-  "snapshot_days": 110,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

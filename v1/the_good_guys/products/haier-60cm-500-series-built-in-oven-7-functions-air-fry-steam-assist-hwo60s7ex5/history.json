@@ -4,7 +4,7 @@
   "name": "Haier 60cm 500 Series Built In Oven 7 Functions Air Fry Steam Assist",
   "url": "https://www.thegoodguys.com.au/haier-60cm-500-series-built-in-oven-7-functions-air-fry-steam-assist-hwo60s7ex5",
   "currency": "AUD",
-  "current_price": 799.0,
+  "current_price": 744.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 799.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 744.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

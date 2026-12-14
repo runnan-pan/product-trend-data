@@ -3,7 +3,7 @@
   "name": "Teddi Lab by Unichi Elderberry Immune Defence Gummy 60s x3 - Daily Immune Support Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/136811/unichi-elderberry-immune-defence-gummy-60-gummies-x3-pack",
   "currency": "AUD",
-  "current_price": 93.99,
+  "current_price": 89.25,
   "rrp": 127.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-12-01",
       "price": 93.99
+    },
+    {
+      "date": "2026-12-14",
+      "price": 89.25
     }
   ],
-  "snapshot_days": 110,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

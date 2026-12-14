@@ -3,8 +3,8 @@
   "name": "Pharmeca Magnesium Oil Spray 1Bottle",
   "url": "https://www.chemistwarehouse.com.au/buy/139767/pharmeca-magnesium-oil-spray-1bottle",
   "currency": "AUD",
-  "current_price": 27.95,
-  "rrp": 28.95,
+  "current_price": 28.95,
+  "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 27.95
+    },
+    {
+      "date": "2026-12-14",
+      "price": 28.95
     }
   ],
-  "snapshot_days": 110,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

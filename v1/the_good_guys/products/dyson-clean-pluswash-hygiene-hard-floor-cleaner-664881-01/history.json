@@ -4,7 +4,7 @@
   "name": "Dyson Clean+Wash Hygiene Hard Floor Cleaner",
   "url": "https://www.thegoodguys.com.au/dyson-clean-pluswash-hygiene-hard-floor-cleaner-664881-01",
   "currency": "AUD",
-  "current_price": 799.0,
+  "current_price": 744.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 799.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 744.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

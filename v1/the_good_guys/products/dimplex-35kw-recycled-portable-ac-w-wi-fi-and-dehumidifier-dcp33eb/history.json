@@ -4,7 +4,7 @@
   "name": "Dimplex 3.5kW Recycled Portable AC w/ Wi-Fi & Dehumidifier",
   "url": "https://www.thegoodguys.com.au/dimplex-35kw-recycled-portable-ac-w-wi-fi-and-dehumidifier-dcp33eb",
   "currency": "AUD",
-  "current_price": 899.0,
+  "current_price": 887.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 899.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 887.0
     }
   ],
-  "snapshot_days": 15,
-  "last_seen": "2026-12-10",
+  "snapshot_days": 19,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -3,7 +3,7 @@
   "name": "Alula Gold Stage 2 Follow-On Formula 6-12 Months 900g",
   "url": "https://www.chemistwarehouse.com.au/buy/85212/alula-gold-stage-2-follow-on-formula-6-12-months-900g",
   "currency": "AUD",
-  "current_price": 27.99,
+  "current_price": 28.99,
   "rrp": 30.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-30",
       "price": 27.99
+    },
+    {
+      "date": "2026-12-14",
+      "price": 28.99
     }
   ],
-  "snapshot_days": 110,
-  "last_seen": "2026-12-11",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-14",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
