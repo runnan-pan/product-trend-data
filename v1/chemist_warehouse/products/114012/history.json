@@ -3,7 +3,7 @@
   "name": "BioCeuticals UltraBiotic 45 30 Vegecaps Fridge Line",
   "url": "https://www.chemistwarehouse.com.au/buy/114012/bioceuticals-ultrabiotic-45-30-vegecaps-fridge-line",
   "currency": "AUD",
-  "current_price": 47.99,
+  "current_price": 48.49,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 47.99
+    },
+    {
+      "date": "2026-12-15",
+      "price": 48.49
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 114,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

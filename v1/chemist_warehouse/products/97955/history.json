@@ -3,7 +3,7 @@
   "name": "BioCeuticals Ultra Muscleze\u00ae Energy 240g",
   "url": "https://www.chemistwarehouse.com.au/buy/97955/bioceuticals-ultra-muscleze-energy-240g",
   "currency": "AUD",
-  "current_price": 45.99,
+  "current_price": 46.49,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 45.99
+    },
+    {
+      "date": "2026-12-15",
+      "price": 46.49
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 114,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

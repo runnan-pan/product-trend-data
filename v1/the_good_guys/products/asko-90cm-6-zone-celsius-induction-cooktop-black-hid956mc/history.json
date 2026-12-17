@@ -4,8 +4,8 @@
   "name": "ASKO 90cm 6 Zone Celsius Induction Cooktop  - Black",
   "url": "https://www.thegoodguys.com.au/asko-90cm-6-zone-celsius-induction-cooktop-black-hid956mc",
   "currency": "AUD",
-  "current_price": 5899.0,
-  "rrp": null,
+  "current_price": 5014.0,
+  "rrp": 5899.0,
   "in_stock": null,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 5899.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 5014.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

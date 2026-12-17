@@ -4,7 +4,7 @@
   "name": "MSI Pro DP80 A14G-046AU Desktop PC (Intel Core i5/1TB/16GB)[Ex-Display]",
   "url": "https://www.jbhifi.com.au/products/msi-pro-dp80-a14g-046au-desktop-pc-intel-core-i5-1tb-16gbex-display",
   "currency": "AUD",
-  "current_price": 1499.0,
+  "current_price": 1029.0,
   "rrp": null,
   "in_stock": false,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1499.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1029.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -3,7 +3,7 @@
   "name": "BioCeuticals Intestamine\u00ae 300g",
   "url": "https://www.chemistwarehouse.com.au/buy/113956/bioceuticals-intestamine-300g",
   "currency": "AUD",
-  "current_price": 87.99,
+  "current_price": 88.49,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 87.99
+    },
+    {
+      "date": "2026-12-15",
+      "price": 88.49
     }
   ],
-  "snapshot_days": 112,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 113,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,7 +4,7 @@
   "name": "Philips HD4814/31 5000 Series Rice & Multicooker",
   "url": "https://www.jbhifi.com.au/products/philips-hd4814-31-5000-series-rice-multicooker",
   "currency": "AUD",
-  "current_price": 199.0,
+  "current_price": 149.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-04",
       "price": 199.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 149.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

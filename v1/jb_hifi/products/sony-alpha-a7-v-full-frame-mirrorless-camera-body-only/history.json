@@ -4,7 +4,7 @@
   "name": "Sony Alpha A7 V Full Frame Mirrorless Camera (Body Only)",
   "url": "https://www.jbhifi.com.au/products/sony-alpha-a7-v-full-frame-mirrorless-camera-body-only",
   "currency": "AUD",
-  "current_price": 3999.0,
+  "current_price": 3898.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 3999.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3898.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

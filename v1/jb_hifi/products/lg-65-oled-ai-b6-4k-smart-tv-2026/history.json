@@ -4,8 +4,8 @@
   "name": "LG 65\" OLED AI B6 4K Smart TV [2026]",
   "url": "https://www.jbhifi.com.au/products/lg-65-oled-ai-b6-4k-smart-tv-2026",
   "currency": "AUD",
-  "current_price": 2461.0,
-  "rrp": 3295.0,
+  "current_price": 3295.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-05",
       "price": 2461.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 3295.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

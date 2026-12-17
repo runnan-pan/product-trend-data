@@ -4,7 +4,7 @@
   "name": "Corsair Sabre V2 Pro Ultralight Wireless Gaming Mouse (White)",
   "url": "https://www.jbhifi.com.au/products/corsair-sabre-v2-pro-ultralight-wireless-gaming-mouse-white",
   "currency": "AUD",
-  "current_price": 169.0,
+  "current_price": 129.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 169.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 129.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

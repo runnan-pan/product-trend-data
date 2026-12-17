@@ -4,8 +4,8 @@
   "name": "Hisense HWF5I1215 Series 5i 12kg Front Load Washing Machine (White)",
   "url": "https://www.jbhifi.com.au/products/hisense-hwf5i1215-series-5i-12kg-front-load-washing-machine-white",
   "currency": "AUD",
-  "current_price": 1097.0,
-  "rrp": null,
+  "current_price": 899.0,
+  "rrp": 1088.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -28,9 +28,17 @@
     {
       "date": "2026-12-10",
       "price": 1097.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 1088.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 899.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

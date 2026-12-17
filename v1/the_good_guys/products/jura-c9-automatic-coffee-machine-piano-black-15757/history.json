@@ -4,7 +4,7 @@
   "name": "JURA C9 Automatic Coffee Machine Piano Black",
   "url": "https://www.thegoodguys.com.au/jura-c9-automatic-coffee-machine-piano-black-15757",
   "currency": "AUD",
-  "current_price": 1999.0,
+  "current_price": 1794.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-06",
       "price": 1999.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1794.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

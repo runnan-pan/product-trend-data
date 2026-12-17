@@ -4,8 +4,8 @@
   "name": "ASKO Craft 60cm Pyrolytic Oven, Black Glass",
   "url": "https://www.thegoodguys.com.au/asko-craft-60cm-pyrolytic-oven-black-glass-otp56bghau",
   "currency": "AUD",
-  "current_price": 2999.0,
-  "rrp": null,
+  "current_price": 2549.0,
+  "rrp": 2999.0,
   "in_stock": null,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2999.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2549.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

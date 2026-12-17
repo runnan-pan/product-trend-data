@@ -3,7 +3,7 @@
   "name": "Inner Health Powder Dairy Free Probiotic 90g Fridge Line",
   "url": "https://www.chemistwarehouse.com.au/buy/84094/inner-health-powder-dairy-free-probiotic-90g-fridge-line",
   "currency": "AUD",
-  "current_price": 48.99,
+  "current_price": 49.49,
   "rrp": 62.5,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-10-29",
       "price": 48.99
+    },
+    {
+      "date": "2026-12-15",
+      "price": 49.49
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 114,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

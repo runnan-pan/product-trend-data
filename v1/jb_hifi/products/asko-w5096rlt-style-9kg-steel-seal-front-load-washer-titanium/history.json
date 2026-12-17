@@ -4,7 +4,7 @@
   "name": "ASKO W5096RLT Style 9kg Steel Seal Front Load Washer (Titanium)",
   "url": "https://www.jbhifi.com.au/products/asko-w5096rlt-style-9kg-steel-seal-front-load-washer-titanium",
   "currency": "AUD",
-  "current_price": 2699.0,
+  "current_price": 2294.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-12-05",
       "price": 2699.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 2294.0
     }
   ],
-  "snapshot_days": 8,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 11,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

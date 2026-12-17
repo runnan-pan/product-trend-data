@@ -4,8 +4,8 @@
   "name": "ASKO Classic Built In Dishwasher 82cm Stainless Steel",
   "url": "https://www.thegoodguys.com.au/asko-classic-built-in-dishwasher-82cm-stainless-steel-dbi364idsau",
   "currency": "AUD",
-  "current_price": 2099.0,
-  "rrp": null,
+  "current_price": 1784.0,
+  "rrp": 2099.0,
   "in_stock": null,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2099.0
+    },
+    {
+      "date": "2026-12-15",
+      "price": 1784.0
     }
   ],
-  "snapshot_days": 19,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

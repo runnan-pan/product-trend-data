@@ -3,8 +3,8 @@
   "name": "Dr Hamid Hair Regrowth Derma Roller 1Piece",
   "url": "https://www.chemistwarehouse.com.au/buy/148177/dr-hamid-hair-regrowth-derma-roller-1piece",
   "currency": "AUD",
-  "current_price": 24.75,
-  "rrp": 27.5,
+  "current_price": 22.99,
+  "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-02",
       "price": 24.75
+    },
+    {
+      "date": "2026-12-15",
+      "price": 22.99
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-14",
+  "snapshot_days": 114,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

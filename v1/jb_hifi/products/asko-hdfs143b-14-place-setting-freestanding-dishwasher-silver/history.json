@@ -4,7 +4,7 @@
   "name": "ASKO HDFS143B 14-Place Setting Freestanding Dishwasher (Silver)",
   "url": "https://www.jbhifi.com.au/products/asko-hdfs143b-14-place-setting-freestanding-dishwasher-silver",
   "currency": "AUD",
-  "current_price": 1599.0,
+  "current_price": 1359.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1599.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 1359.0
     }
   ],
-  "snapshot_days": 17,
-  "last_seen": "2026-12-12",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-15",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
