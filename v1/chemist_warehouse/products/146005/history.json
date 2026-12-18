@@ -3,7 +3,7 @@
   "name": "Aloe Mate Aloe Vera 500mL Passion Fruit 20Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/146005/aloe-mate-aloe-vera-500ml-passion-fruit-20pack",
   "currency": "AUD",
-  "current_price": 56.5,
+  "current_price": 50.85,
   "rrp": 68.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-09-28",
       "price": 56.5
+    },
+    {
+      "date": "2026-12-17",
+      "price": 50.85
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 115,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

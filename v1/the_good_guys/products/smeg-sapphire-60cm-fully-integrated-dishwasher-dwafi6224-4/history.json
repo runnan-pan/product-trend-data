@@ -4,8 +4,8 @@
   "name": "Smeg Sapphire 60cm Fully Integrated Dishwasher",
   "url": "https://www.thegoodguys.com.au/smeg-sapphire-60cm-fully-integrated-dishwasher-dwafi6224-4",
   "currency": "AUD",
-  "current_price": 1790.0,
-  "rrp": null,
+  "current_price": 1610.0,
+  "rrp": 1790.0,
   "in_stock": null,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1790.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 1610.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,7 +4,7 @@
   "name": "Asus TUF A15 15.6\" Ryzen 7 16GB 512GB RTX 2050 4GB Gaming Laptop",
   "url": "https://www.thegoodguys.com.au/asus-tuf-a15-156-inches-ryzen-7-16gb-512gb-rtx-2050-4gb-gaming-laptop-fa506nfr-hn003w",
   "currency": "AUD",
-  "current_price": 1164.0,
+  "current_price": 994.0,
   "rrp": null,
   "in_stock": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 1164.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 994.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

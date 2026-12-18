@@ -4,8 +4,8 @@
   "name": "Audio-Technica ATH-M20x Monitor Over-Ear Headphones (1.2M)",
   "url": "https://www.jbhifi.com.au/products/audio-technica-ath-m20x-monitor-over-ear-headphones-1-2m",
   "currency": "AUD",
-  "current_price": 119.0,
-  "rrp": null,
+  "current_price": 89.0,
+  "rrp": 119.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 119.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 89.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

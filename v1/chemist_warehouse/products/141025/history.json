@@ -3,16 +3,12 @@
   "name": "LivEco Sanitiser Disinfectant Bamboo Natural Wipe 110 Wipes 4Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/141025/liveco-sanitiser-disinfectant-bamboo-natural-wipe-110-wipes-4pack",
   "currency": "AUD",
-  "current_price": 39.49,
+  "current_price": 36.99,
   "rrp": 43.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 39.49
-    },
     {
       "date": "2026-09-07",
       "price": 37.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-01",
       "price": 39.49
+    },
+    {
+      "date": "2026-12-17",
+      "price": 36.99
     }
   ],
-  "snapshot_days": 114,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 102,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

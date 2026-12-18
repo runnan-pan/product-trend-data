@@ -4,7 +4,7 @@
   "name": "Samsung Q-Series 9.1.4 ch Soundbar with Subwoofer and Rear Speaker 2026",
   "url": "https://www.thegoodguys.com.au/samsung-q-series-914-ch-soundbar-with-subwoofer-and-rear-speaker-2026-hw-q930hxy",
   "currency": "AUD",
-  "current_price": 1699.0,
+  "current_price": 1099.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1699.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 1099.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

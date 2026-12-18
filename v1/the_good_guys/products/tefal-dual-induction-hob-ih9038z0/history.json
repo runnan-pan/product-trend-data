@@ -4,7 +4,7 @@
   "name": "Tefal Dual Induction Hob",
   "url": "https://www.thegoodguys.com.au/tefal-dual-induction-hob-ih9038z0",
   "currency": "AUD",
-  "current_price": 229.0,
+  "current_price": 218.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 229.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 218.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

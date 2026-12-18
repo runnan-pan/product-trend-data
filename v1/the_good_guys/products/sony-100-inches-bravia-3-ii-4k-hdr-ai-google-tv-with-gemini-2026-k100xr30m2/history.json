@@ -4,8 +4,8 @@
   "name": "Sony 100\" BRAVIA 3 II 4K HDR AI Google TV with Gemini 2026",
   "url": "https://www.thegoodguys.com.au/sony-100-inches-bravia-3-ii-4k-hdr-ai-google-tv-with-gemini-2026-k100xr30m2",
   "currency": "AUD",
-  "current_price": 5495.0,
-  "rrp": null,
+  "current_price": 3877.0,
+  "rrp": 3922.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-06",
       "price": 5495.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 3877.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

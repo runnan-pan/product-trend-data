@@ -4,7 +4,7 @@
   "name": "Apple Watch Series 12 GPS 42mm Space Grey Aluminium Case Navy Blue Sport Band S/M",
   "url": "https://www.thegoodguys.com.au/apple-watch-series-12-gps-42mm-space-grey-aluminium-case-navy-blue-sport-band-sm-mje74xa",
   "currency": "AUD",
-  "current_price": 649.0,
+  "current_price": 579.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 649.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 579.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

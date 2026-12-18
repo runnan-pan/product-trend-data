@@ -3,7 +3,7 @@
   "name": "Sofeel Original Microfibre Heavy Duty Super Cleaning Wipes Green 85 Pieces/Roll",
   "url": "https://www.chemistwarehouse.com.au/buy/154299/sofeel-original-microfibre-heavy-duty-super-cleaning-wipes-green-85-pieces-roll",
   "currency": "AUD",
-  "current_price": 15.99,
+  "current_price": 12.99,
   "rrp": 17.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-01",
       "price": 15.99
+    },
+    {
+      "date": "2026-12-17",
+      "price": 12.99
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 115,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

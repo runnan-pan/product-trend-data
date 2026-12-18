@@ -3,7 +3,7 @@
   "name": "Universal Vinyl Examination Gloves ASTM Powder Free Medium 100 Pieces/Box",
   "url": "https://www.chemistwarehouse.com.au/buy/152202/universal-vinyl-examination-gloves-astm-powder-free-medium-100-pieces-box",
   "currency": "AUD",
-  "current_price": 6.99,
+  "current_price": 5.99,
   "rrp": 7.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 6.99
+    },
+    {
+      "date": "2026-12-17",
+      "price": 5.99
     }
   ],
-  "snapshot_days": 113,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 115,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
