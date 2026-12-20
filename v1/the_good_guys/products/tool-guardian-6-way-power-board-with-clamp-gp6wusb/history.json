@@ -4,7 +4,7 @@
   "name": "Tool Guardian 6-Way Power Board With Clamp",
   "url": "https://www.thegoodguys.com.au/tool-guardian-6-way-power-board-with-clamp-gp6wusb",
   "currency": "AUD",
-  "current_price": 79.0,
+  "current_price": 29.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-05",
       "price": 79.0
+    },
+    {
+      "date": "2026-12-18",
+      "price": 29.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 23,
+  "last_seen": "2026-12-18",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

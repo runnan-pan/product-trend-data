@@ -4,7 +4,7 @@
   "name": "Tefal First Class Travel Iron",
   "url": "https://www.thegoodguys.com.au/tefal-first-class-travel-iron-db1610",
   "currency": "AUD",
-  "current_price": 39.0,
+  "current_price": 49.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 39.0
+    },
+    {
+      "date": "2026-12-18",
+      "price": 49.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 23,
+  "last_seen": "2026-12-18",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

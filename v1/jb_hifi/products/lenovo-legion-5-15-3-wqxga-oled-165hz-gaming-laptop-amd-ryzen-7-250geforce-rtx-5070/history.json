@@ -4,8 +4,8 @@
   "name": "Lenovo Legion 5 15.3\" WQXGA OLED 165Hz Gaming Laptop (AMD Ryzen 7 250)[GeForce RTX 5070]",
   "url": "https://www.jbhifi.com.au/products/lenovo-legion-5-15-3-wqxga-oled-165hz-gaming-laptop-amd-ryzen-7-250geforce-rtx-5070",
   "currency": "AUD",
-  "current_price": 3499.0,
-  "rrp": null,
+  "current_price": 2799.0,
+  "rrp": 3499.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-30",
       "price": 3499.0
+    },
+    {
+      "date": "2026-12-17",
+      "price": 2799.0
     }
   ],
-  "snapshot_days": 20,
-  "last_seen": "2026-12-15",
+  "snapshot_days": 22,
+  "last_seen": "2026-12-17",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

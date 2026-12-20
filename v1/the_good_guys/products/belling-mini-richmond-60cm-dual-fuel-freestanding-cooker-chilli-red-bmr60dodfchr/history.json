@@ -4,7 +4,7 @@
   "name": "Belling Mini Richmond 60cm Dual Fuel Freestanding Cooker, Chilli Red",
   "url": "https://www.thegoodguys.com.au/belling-mini-richmond-60cm-dual-fuel-freestanding-cooker-chilli-red-bmr60dodfchr",
   "currency": "AUD",
-  "current_price": 3499.0,
+  "current_price": 3278.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 3499.0
+    },
+    {
+      "date": "2026-12-18",
+      "price": 3278.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 23,
+  "last_seen": "2026-12-18",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
