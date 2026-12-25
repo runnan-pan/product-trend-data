@@ -4,7 +4,7 @@
   "name": "VS Sassoon Air Style Brilliance",
   "url": "https://www.thegoodguys.com.au/vs-sassoon-air-style-brilliance-vsha2136a",
   "currency": "AUD",
-  "current_price": 169.0,
+  "current_price": 109.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 169.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 109.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

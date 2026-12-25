@@ -4,8 +4,8 @@
   "name": "Lenovo Yoga 7 14 Copilot+ Core Ultra 7 16GB 1TB 2in1 Laptop",
   "url": "https://www.thegoodguys.com.au/lenovo-yoga-7-14-copilot-plus-core-ultra-7-16gb-1tb-2in1-laptop-83jq000fau",
   "currency": "AUD",
-  "current_price": 2199.0,
-  "rrp": null,
+  "current_price": 1899.0,
+  "rrp": 2199.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2199.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1899.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,8 +4,8 @@
   "name": "Electrolux 60cm Pyrolytic Oven with Added Steam and Food Probe, 22 Function, Black - 700 Series",
   "url": "https://www.thegoodguys.com.au/electrolux-60cm-pyrolytic-oven-with-added-steam-and-food-probe-22-function-black-700-series-evep6818bf",
   "currency": "AUD",
-  "current_price": 2899.0,
-  "rrp": null,
+  "current_price": 2199.0,
+  "rrp": 2899.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-04",
       "price": 2899.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2199.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

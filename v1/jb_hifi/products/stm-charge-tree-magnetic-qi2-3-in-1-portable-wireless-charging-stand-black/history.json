@@ -4,8 +4,8 @@
   "name": "STM Charge Tree Magnetic Qi2 3-in-1 Portable Wireless Charging Stand (Black)",
   "url": "https://www.jbhifi.com.au/products/stm-charge-tree-magnetic-qi2-3-in-1-portable-wireless-charging-stand-black",
   "currency": "AUD",
-  "current_price": 89.0,
-  "rrp": 119.95,
+  "current_price": 119.95,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-10",
       "price": 89.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 119.95
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

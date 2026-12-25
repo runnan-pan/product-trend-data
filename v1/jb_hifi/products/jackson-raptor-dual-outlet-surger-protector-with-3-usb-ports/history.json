@@ -4,8 +4,8 @@
   "name": "Jackson Raptor Dual Outlet Surger Protector with 3 USB Ports",
   "url": "https://www.jbhifi.com.au/products/jackson-raptor-dual-outlet-surger-protector-with-3-usb-ports",
   "currency": "AUD",
-  "current_price": 49.95,
-  "rrp": null,
+  "current_price": 37.0,
+  "rrp": 39.95,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 49.95
+    },
+    {
+      "date": "2026-12-24",
+      "price": 37.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

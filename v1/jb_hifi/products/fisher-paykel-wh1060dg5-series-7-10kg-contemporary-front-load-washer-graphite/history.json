@@ -4,8 +4,8 @@
   "name": "Fisher & Paykel WH1060DG5 Series 7 10kg Contemporary Front Load Washer (Graphite)",
   "url": "https://www.jbhifi.com.au/products/fisher-paykel-wh1060dg5-series-7-10kg-contemporary-front-load-washer-graphite",
   "currency": "AUD",
-  "current_price": 999.0,
-  "rrp": null,
+  "current_price": 888.0,
+  "rrp": 999.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-15",
       "price": 999.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 888.0
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -32,9 +32,25 @@
     {
       "date": "2026-12-18",
       "price": 2258.0
+    },
+    {
+      "date": "2026-12-20",
+      "price": 2176.0
+    },
+    {
+      "date": "2026-12-21",
+      "price": 2258.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 2179.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2258.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

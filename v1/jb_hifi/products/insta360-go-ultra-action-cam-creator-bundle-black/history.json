@@ -4,7 +4,7 @@
   "name": "Insta360 Go Ultra Action Cam Creator Bundle (Black)",
   "url": "https://www.jbhifi.com.au/products/insta360-go-ultra-action-cam-creator-bundle-black",
   "currency": "AUD",
-  "current_price": 839.0,
+  "current_price": 697.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 839.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 697.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

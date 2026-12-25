@@ -4,8 +4,8 @@
   "name": "Westinghouse WQE5700BD 564L French Door Fridge (Matte Black)",
   "url": "https://www.jbhifi.com.au/products/westinghouse-wqe5700bd-564l-french-door-fridge-matte-black",
   "currency": "AUD",
-  "current_price": 1566.0,
-  "rrp": 1688.0,
+  "current_price": 1299.0,
+  "rrp": 1566.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-17",
       "price": 1566.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1299.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

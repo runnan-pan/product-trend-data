@@ -4,7 +4,7 @@
   "name": "Trend Micro Security Suite Pro (1-Device, 2 Year) [Digital Download]",
   "url": "https://www.jbhifi.com.au/products/trend-micro-security-suite-pro-1-device-2-year-digital-download",
   "currency": "AUD",
-  "current_price": 49.0,
+  "current_price": 89.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-07",
       "price": 49.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 89.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

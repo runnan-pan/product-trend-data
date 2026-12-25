@@ -4,8 +4,8 @@
   "name": "LG UltraGear 24G411B 24\" FHD 144Hz Gaming Monitor",
   "url": "https://www.jbhifi.com.au/products/lg-ultragear-24g411b-24-fhd-144hz-gaming-monitor",
   "currency": "AUD",
-  "current_price": 189.0,
-  "rrp": null,
+  "current_price": 139.0,
+  "rrp": 189.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-07",
       "price": 189.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 139.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

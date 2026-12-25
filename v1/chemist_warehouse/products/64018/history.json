@@ -1,9 +1,9 @@
 {
   "product_id": "64018",
-  "name": "Dolce & Gabbana for Men The One 100ml Eau de Toilette + 10ml + Shower Gel 3 Piece Set",
+  "name": "Dolce & Gabbana The One for Men Eau de Toilette 100ml + 10ml + 50ml Shower Gel 3 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/64018/dolce-gabbana-the-one-for-men-100ml-aftershave-balm-3-piece-set",
   "currency": "AUD",
-  "current_price": 79.99,
+  "current_price": 71.99,
   "rrp": 155.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-30",
       "price": 79.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 71.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

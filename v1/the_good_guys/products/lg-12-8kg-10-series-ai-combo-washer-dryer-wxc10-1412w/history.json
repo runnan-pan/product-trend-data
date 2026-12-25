@@ -4,8 +4,8 @@
   "name": "LG 12kg-8kg 10 Series AI Combo Washer Dryer",
   "url": "https://www.thegoodguys.com.au/lg-12-8kg-10-series-ai-combo-washer-dryer-wxc10-1412w",
   "currency": "AUD",
-  "current_price": 1899.0,
-  "rrp": null,
+  "current_price": 1499.0,
+  "rrp": 1899.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1899.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1499.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -3,8 +3,8 @@
   "name": "John Varvatos Dark Rebel Eau de Toilette 125ml 2 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/88866/john-varvatos-dark-rebel-eau-de-toilette-125ml-2-piece-set",
   "currency": "AUD",
-  "current_price": 69.99,
-  "rrp": null,
+  "current_price": 62.99,
+  "rrp": 69.99,
   "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 69.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 62.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

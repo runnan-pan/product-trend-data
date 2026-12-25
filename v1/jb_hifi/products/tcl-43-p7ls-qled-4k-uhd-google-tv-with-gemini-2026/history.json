@@ -4,8 +4,8 @@
   "name": "TCL 43\" P7LS QLED 4K UHD Google TV with Gemini [2026]",
   "url": "https://www.jbhifi.com.au/products/tcl-43-p7ls-qled-4k-uhd-google-tv-with-gemini-2026",
   "currency": "AUD",
-  "current_price": 595.0,
-  "rrp": null,
+  "current_price": 533.0,
+  "rrp": 595.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-10",
       "price": 595.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 533.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

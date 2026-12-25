@@ -4,8 +4,8 @@
   "name": "TCL 65\" C6L QD-MINI LED Google TV with Gemini 2026",
   "url": "https://www.thegoodguys.com.au/tcl-65-inches-c6l-qd-mini-led-google-tv-with-gemini-2026-65c6l",
   "currency": "AUD",
-  "current_price": 1266.0,
-  "rrp": null,
+  "current_price": 1177.0,
+  "rrp": 1266.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-17",
       "price": 1266.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1177.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

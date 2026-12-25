@@ -4,7 +4,7 @@
   "name": "Westinghouse 564L Quad Door Refrigerator",
   "url": "https://www.thegoodguys.com.au/westinghouse-564l-quad-door-refrigerator-wqe5700bd",
   "currency": "AUD",
-  "current_price": 1566.0,
+  "current_price": 1299.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -32,9 +32,21 @@
     {
       "date": "2026-12-18",
       "price": 1566.0
+    },
+    {
+      "date": "2026-12-20",
+      "price": 1277.0
+    },
+    {
+      "date": "2026-12-21",
+      "price": 1566.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1299.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

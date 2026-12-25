@@ -3,7 +3,7 @@
   "name": "Carolina Herrera Very Good Girl Good Girl Eau de Parfum 80ml + Body Lotion 100ml + Eau de Parfum 10ml 3 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/145439/carolina-herrera-very-good-girl-good-girl-blush-eau-de-parfum-80ml-body-lotion-100ml-eau-de-parfum-10ml-3-piece-set",
   "currency": "AUD",
-  "current_price": 159.99,
+  "current_price": 143.99,
   "rrp": 250.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 159.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 143.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

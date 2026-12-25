@@ -4,8 +4,8 @@
   "name": "Jane Austen's Sanditon",
   "url": "https://www.jbhifi.com.au/products/jane-austens-sanditon-2019-2-dvd",
   "currency": "AUD",
-  "current_price": 7.5,
-  "rrp": null,
+  "current_price": 5.62,
+  "rrp": 7.5,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 7.5
+    },
+    {
+      "date": "2026-12-24",
+      "price": 5.62
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

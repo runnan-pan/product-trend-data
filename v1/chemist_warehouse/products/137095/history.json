@@ -3,8 +3,8 @@
   "name": "V-COMB A1 Rechargeable Chemical-Free Head Lice Comb 1pc",
   "url": "https://www.chemistwarehouse.com.au/buy/137095/v-comb-a1-rechargeable-chemical-free-head-lice-comb-1pc",
   "currency": "AUD",
-  "current_price": 72.99,
-  "rrp": null,
+  "current_price": 62.04,
+  "rrp": 72.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-01",
       "price": 72.99
+    },
+    {
+      "date": "2026-12-22",
+      "price": 62.04
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,7 +4,7 @@
   "name": "My Hero Academia - Season 2 Part 1",
   "url": "https://www.jbhifi.com.au/products/my-hero-academia-season-2-part-1-2017-2-blu-ray-2-dvd",
   "currency": "AUD",
-  "current_price": 64.98,
+  "current_price": 48.74,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 64.98
+    },
+    {
+      "date": "2026-12-24",
+      "price": 48.74
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,7 +4,7 @@
   "name": "Canon EOS 1500D DSLR Camera with 18-55mm Lens",
   "url": "https://www.jbhifi.com.au/products/canon-eos-1500d-dslr-camera-with-18-55mm-lens",
   "currency": "AUD",
-  "current_price": 667.0,
+  "current_price": 648.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-17",
       "price": 667.0
+    },
+    {
+      "date": "2026-12-20",
+      "price": 648.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

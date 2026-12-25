@@ -4,8 +4,8 @@
   "name": "Weber Q and Family Q Smoker Box Set Q2X00N/Q3X00N",
   "url": "https://www.thegoodguys.com.au/weber-q-and-family-q-smoker-box-set-q2x00nq3x00n-1500336",
   "currency": "AUD",
-  "current_price": 69.0,
-  "rrp": null,
+  "current_price": 58.0,
+  "rrp": 69.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 69.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 58.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

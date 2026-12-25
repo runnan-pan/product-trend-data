@@ -4,8 +4,8 @@
   "name": "Westinghouse WDH904N7SA 9kg Easycare 700 Series Heat Pump Dryer (Grey)",
   "url": "https://www.jbhifi.com.au/products/westinghouse-wdh904n7sa-9kg-easycare-700-series-heat-pump-dryer-grey",
   "currency": "AUD",
-  "current_price": 999.0,
-  "rrp": 1099.0,
+  "current_price": 1299.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 999.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1299.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

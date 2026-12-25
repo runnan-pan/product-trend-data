@@ -4,17 +4,21 @@
   "name": "Cute & Anxiety (Ver 2.)",
   "url": "https://www.jbhifi.com.au/products/cd-yvesno-more-orders-cute-anxiety-ver-2-cd-mediabook",
   "currency": "AUD",
-  "current_price": 26.99,
-  "rrp": null,
+  "current_price": 21.59,
+  "rrp": 26.99,
   "in_stock": false,
   "source": "live",
   "changes": [
     {
       "date": "2026-12-05",
       "price": 26.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 21.59
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,7 +4,7 @@
   "name": "Coyote vs. Acme/The Day the Earth Blew Up",
   "url": "https://www.jbhifi.com.au/products/coyote-vs-acme-the-day-the-earth-blew-up-2026-2-dvd",
   "currency": "AUD",
-  "current_price": 32.98,
+  "current_price": 24.74,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 32.98
+    },
+    {
+      "date": "2026-12-24",
+      "price": 24.74
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

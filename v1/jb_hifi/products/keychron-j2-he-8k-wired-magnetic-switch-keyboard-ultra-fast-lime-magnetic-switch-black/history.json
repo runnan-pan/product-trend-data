@@ -4,7 +4,7 @@
   "name": "Keychron J2 HE 8K Wired Magnetic Switch Keyboard - Ultra-Fast Lime Magnetic Switch (Black)",
   "url": "https://www.jbhifi.com.au/products/keychron-j2-he-8k-wired-magnetic-switch-keyboard-ultra-fast-lime-magnetic-switch-black",
   "currency": "AUD",
-  "current_price": 149.0,
+  "current_price": 132.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-11-30",
       "price": 149.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 132.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

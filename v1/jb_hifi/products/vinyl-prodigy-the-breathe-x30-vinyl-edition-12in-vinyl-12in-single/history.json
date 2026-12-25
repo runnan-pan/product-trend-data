@@ -4,17 +4,21 @@
   "name": "Breathe (x30 Vinyl Edition) (12in Vinyl)",
   "url": "https://www.jbhifi.com.au/products/vinyl-prodigy-the-breathe-x30-vinyl-edition-12in-vinyl-12in-single",
   "currency": "AUD",
-  "current_price": 38.99,
-  "rrp": null,
+  "current_price": 31.19,
+  "rrp": 38.99,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 38.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 31.19
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

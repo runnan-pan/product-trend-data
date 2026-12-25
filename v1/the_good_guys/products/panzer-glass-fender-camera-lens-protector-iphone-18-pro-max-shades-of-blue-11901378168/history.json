@@ -4,7 +4,7 @@
   "name": "Panzer Glass Fender Camera Lens Protector iPhone 18 Pro Max Shades of Blue",
   "url": "https://www.thegoodguys.com.au/panzer-glass-fender-camera-lens-protector-iphone-18-pro-max-shades-of-blue-11901378168",
   "currency": "AUD",
-  "current_price": 25.0,
+  "current_price": 34.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 25.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 34.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

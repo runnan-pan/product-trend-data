@@ -4,7 +4,7 @@
   "name": "Karcher Glass Cleaner Concentrate for Window Vac",
   "url": "https://www.thegoodguys.com.au/karcher-glass-cleaner-concentrate-for-window-vac-6295-8900",
   "currency": "AUD",
-  "current_price": 12.0,
+  "current_price": 17.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 12.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 17.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

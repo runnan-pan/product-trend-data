@@ -4,9 +4,9 @@
   "name": "Vogels Full Motion TV Wall Mount X-Large (55-100\")",
   "url": "https://www.thegoodguys.com.au/vogels-full-motion-tv-wall-mount-x-large-55-100-inches-tvm3845b",
   "currency": "AUD",
-  "current_price": 694.0,
-  "rrp": null,
-  "in_stock": true,
+  "current_price": 559.0,
+  "rrp": 694.0,
+  "in_stock": false,
   "source": "live",
   "changes": [
     {
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 694.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 559.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

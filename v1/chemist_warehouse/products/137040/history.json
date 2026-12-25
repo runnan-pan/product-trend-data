@@ -3,7 +3,7 @@
   "name": "Guess Seductive Womens Eau de Toilette 75ml 4 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/137040/guess-seductive-womens-eau-de-toilette-75ml-4-piece-set",
   "currency": "AUD",
-  "current_price": 54.99,
+  "current_price": 49.49,
   "rrp": 74.0,
   "in_stock": false,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 54.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49.49
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,17 +4,21 @@
   "name": "Dungeons & Dragons - Arcana Unleashed Deadfall Hardcover",
   "url": "https://www.jbhifi.com.au/products/dungeons-dragons-arcana-unleashed-deadfall-hardcover-board-game",
   "currency": "AUD",
-  "current_price": 42.98,
-  "rrp": null,
+  "current_price": 34.38,
+  "rrp": 42.98,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-12-05",
       "price": 42.98
+    },
+    {
+      "date": "2026-12-24",
+      "price": 34.38
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

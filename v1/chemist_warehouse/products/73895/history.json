@@ -3,8 +3,8 @@
   "name": "Yves Saint Laurent Opium for Women Eau de Toilette 50ml 2 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/73895/yves-saint-laurent-opium-for-women-50ml-2-piece-set",
   "currency": "AUD",
-  "current_price": 119.99,
-  "rrp": null,
+  "current_price": 107.99,
+  "rrp": 119.99,
   "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 119.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 107.99
     }
   ],
-  "snapshot_days": 116,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 122,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

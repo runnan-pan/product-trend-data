@@ -4,8 +4,8 @@
   "name": "Comply Headphone Ear Tips for AirPods Pro 1 & 2 Gen (White) [Large]",
   "url": "https://www.jbhifi.com.au/products/comply-headphone-ear-tips-for-airpods-pro-1-2-gen-white-large",
   "currency": "AUD",
-  "current_price": 34.96,
-  "rrp": 49.95,
+  "current_price": 49.95,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 34.96
+    },
+    {
+      "date": "2026-12-24",
+      "price": 49.95
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

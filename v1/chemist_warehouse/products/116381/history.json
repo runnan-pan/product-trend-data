@@ -3,7 +3,7 @@
   "name": "Chloe And Chloe Nomade Eau de Toilette & Eau de Parfum Mini Set",
   "url": "https://www.chemistwarehouse.com.au/buy/116381/chloe-and-chloe-nomade-eau-de-toilette-eau-de-parfum-mini-set",
   "currency": "AUD",
-  "current_price": 39.99,
+  "current_price": 35.99,
   "rrp": 59.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-14",
       "price": 39.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 35.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,7 +4,7 @@
   "name": "Trend Micro Security Suite Pro 1 Device 1 Year",
   "url": "https://www.thegoodguys.com.au/trend-micro-security-suite-pro-1-device-1-year-autmall004",
   "currency": "AUD",
-  "current_price": 59.0,
+  "current_price": 35.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 59.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 35.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

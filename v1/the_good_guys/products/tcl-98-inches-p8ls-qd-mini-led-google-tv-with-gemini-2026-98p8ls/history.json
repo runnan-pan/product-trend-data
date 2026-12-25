@@ -4,8 +4,8 @@
   "name": "TCL 98\" P8LS QD-MINI LED Google TV with Gemini 2026",
   "url": "https://www.thegoodguys.com.au/tcl-98-inches-p8ls-qd-mini-led-google-tv-with-gemini-2026-98p8ls",
   "currency": "AUD",
-  "current_price": 4495.0,
-  "rrp": null,
+  "current_price": 2745.0,
+  "rrp": 2995.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 4495.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2745.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

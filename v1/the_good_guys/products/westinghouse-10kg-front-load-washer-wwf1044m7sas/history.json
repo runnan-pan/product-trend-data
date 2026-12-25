@@ -4,8 +4,8 @@
   "name": "Westinghouse 10kg Front Load Washer",
   "url": "https://www.thegoodguys.com.au/westinghouse-10kg-front-load-washer-wwf1044m7sas",
   "currency": "AUD",
-  "current_price": 888.0,
-  "rrp": null,
+  "current_price": 699.0,
+  "rrp": 888.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-18",
       "price": 888.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 699.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,7 +4,7 @@
   "name": "LG 8kg Series 3 AI Top Load Washer",
   "url": "https://www.thegoodguys.com.au/lg-8kg-series-3-ai-top-load-washer-wtx3-08w",
   "currency": "AUD",
-  "current_price": 799.0,
+  "current_price": 899.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-17",
       "price": 799.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 899.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

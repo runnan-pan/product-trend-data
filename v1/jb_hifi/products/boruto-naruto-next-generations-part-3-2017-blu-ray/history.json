@@ -4,7 +4,7 @@
   "name": "Boruto: Naruto Next Generations Part 3",
   "url": "https://www.jbhifi.com.au/products/boruto-naruto-next-generations-part-3-2017-blu-ray",
   "currency": "AUD",
-  "current_price": 49.98,
+  "current_price": 37.48,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 49.98
+    },
+    {
+      "date": "2026-12-24",
+      "price": 37.48
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

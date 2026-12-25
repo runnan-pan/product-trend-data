@@ -4,7 +4,7 @@
   "name": "Logitech Flip Folio for iPad Pro 13\" M4 & Air 13\" M4/M3/M2  (Graphite)",
   "url": "https://www.jbhifi.com.au/products/logitech-flip-folio-for-ipad-pro-13-m4-air-13-m4-m3-m2-graphite",
   "currency": "AUD",
-  "current_price": 289.95,
+  "current_price": 229.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 289.95
+    },
+    {
+      "date": "2026-12-24",
+      "price": 229.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

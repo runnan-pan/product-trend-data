@@ -4,7 +4,7 @@
   "name": "Breville the Barista Express Black Truffle",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-express-bes870btr4ian1",
   "currency": "AUD",
-  "current_price": 648.0,
+  "current_price": 699.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 648.0
+    },
+    {
+      "date": "2026-12-21",
+      "price": 699.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

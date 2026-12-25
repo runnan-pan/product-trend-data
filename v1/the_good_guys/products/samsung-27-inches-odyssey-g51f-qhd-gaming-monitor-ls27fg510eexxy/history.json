@@ -4,7 +4,7 @@
   "name": "Samsung 27\" Odyssey G51F QHD Gaming Monitor",
   "url": "https://www.thegoodguys.com.au/samsung-27-inches-odyssey-g51f-qhd-gaming-monitor-ls27fg510eexxy",
   "currency": "AUD",
-  "current_price": 499.0,
+  "current_price": 349.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 499.0
+    },
+    {
+      "date": "2026-12-20",
+      "price": 349.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

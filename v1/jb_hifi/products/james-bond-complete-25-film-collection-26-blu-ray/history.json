@@ -4,17 +4,21 @@
   "name": "James Bond - Complete 25 Film Collection",
   "url": "https://www.jbhifi.com.au/products/james-bond-complete-25-film-collection-26-blu-ray",
   "currency": "AUD",
-  "current_price": 269.0,
-  "rrp": null,
+  "current_price": 201.75,
+  "rrp": 269.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 269.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 201.75
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

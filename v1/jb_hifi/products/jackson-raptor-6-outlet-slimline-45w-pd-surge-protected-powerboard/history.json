@@ -4,8 +4,8 @@
   "name": "Jackson Raptor 6 Outlet Slimline 45W PD Surge Protected Powerboard",
   "url": "https://www.jbhifi.com.au/products/jackson-raptor-6-outlet-slimline-45w-pd-surge-protected-powerboard",
   "currency": "AUD",
-  "current_price": 79.95,
-  "rrp": null,
+  "current_price": 59.0,
+  "rrp": 63.95,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 79.95
+    },
+    {
+      "date": "2026-12-24",
+      "price": 59.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -4,7 +4,7 @@
   "name": "OKKO Pro Slim UV Protector Lens Filter (82mm)",
   "url": "https://www.jbhifi.com.au/products/okko-pro-slim-uv-protector-lens-filter-82mm",
   "currency": "AUD",
-  "current_price": 109.0,
+  "current_price": 76.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 109.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 76.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

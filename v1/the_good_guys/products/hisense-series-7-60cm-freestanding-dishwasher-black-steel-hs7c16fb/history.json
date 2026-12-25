@@ -4,7 +4,7 @@
   "name": "Hisense Series 7 60cm Freestanding Dishwasher, Black Steel",
   "url": "https://www.thegoodguys.com.au/hisense-series-7-60cm-freestanding-dishwasher-black-steel-hs7c16fb",
   "currency": "AUD",
-  "current_price": 899.0,
+  "current_price": 999.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-18",
       "price": 899.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 999.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,8 +4,8 @@
   "name": "Fisher & Paykel 498L Quad Door Refrigerator",
   "url": "https://www.thegoodguys.com.au/fisher-and-paykel-498l-quad-door-refrigerator-rf500qnux1",
   "currency": "AUD",
-  "current_price": 2699.0,
-  "rrp": null,
+  "current_price": 2299.0,
+  "rrp": 2699.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2699.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2299.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

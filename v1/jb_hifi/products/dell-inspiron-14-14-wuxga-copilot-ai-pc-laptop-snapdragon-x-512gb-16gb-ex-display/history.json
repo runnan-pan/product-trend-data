@@ -4,7 +4,7 @@
   "name": "Dell Inspiron 14 14\" WUXGA Copilot+ AI PC Laptop Snapdragon X (512GB/16GB) [Ex-Display]",
   "url": "https://www.jbhifi.com.au/products/dell-inspiron-14-14-wuxga-copilot-ai-pc-laptop-snapdragon-x-512gb-16gb-ex-display",
   "currency": "AUD",
-  "current_price": 1248.0,
+  "current_price": 997.0,
   "rrp": null,
   "in_stock": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-12-05",
       "price": 1248.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 997.0
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

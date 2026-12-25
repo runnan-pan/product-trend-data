@@ -4,17 +4,21 @@
   "name": "Grand Theft Auto VI (Original Score)",
   "url": "https://www.jbhifi.com.au/products/cd-soundtrack-justice-various-grand-theft-auto-vi-original-score-2cd",
   "currency": "AUD",
-  "current_price": 33.99,
-  "rrp": null,
+  "current_price": 27.19,
+  "rrp": 33.99,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-12-05",
       "price": 33.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 27.19
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

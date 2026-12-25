@@ -4,7 +4,7 @@
   "name": "JURA E8 Cosmic Black Automatic Coffee Machine",
   "url": "https://www.thegoodguys.com.au/jura-e8-cosmic-black-automatic-coffee-machine-15840",
   "currency": "AUD",
-  "current_price": 2295.0,
+  "current_price": 2298.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,17 @@
     {
       "date": "2026-12-04",
       "price": 2295.0
+    },
+    {
+      "date": "2026-12-20",
+      "price": 2499.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 2298.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

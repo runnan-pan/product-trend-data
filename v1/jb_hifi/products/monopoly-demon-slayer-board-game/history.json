@@ -4,8 +4,8 @@
   "name": "Monopoly - Demon Slayer",
   "url": "https://www.jbhifi.com.au/products/monopoly-demon-slayer-board-game",
   "currency": "AUD",
-  "current_price": 45.0,
-  "rrp": 59.98,
+  "current_price": 36.0,
+  "rrp": 45.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-15",
       "price": 45.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 36.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

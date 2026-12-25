@@ -4,8 +4,8 @@
   "name": "Miele 29cm Gourmet Warming Drawer Obsidian Black",
   "url": "https://www.thegoodguys.com.au/miele-29cm-gourmet-warming-drawer-obsidian-black-esw-7020-obsw",
   "currency": "AUD",
-  "current_price": 2999.0,
-  "rrp": null,
+  "current_price": 2749.0,
+  "rrp": 2999.0,
   "in_stock": null,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 2999.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 2749.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

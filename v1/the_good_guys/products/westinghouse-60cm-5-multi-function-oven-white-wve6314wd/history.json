@@ -4,8 +4,8 @@
   "name": "Westinghouse 60cm 5 Multi Function Oven, White",
   "url": "https://www.thegoodguys.com.au/westinghouse-60cm-5-multi-function-oven-white-wve6314wd",
   "currency": "AUD",
-  "current_price": 648.0,
-  "rrp": null,
+  "current_price": 499.0,
+  "rrp": 648.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-18",
       "price": 648.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 499.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

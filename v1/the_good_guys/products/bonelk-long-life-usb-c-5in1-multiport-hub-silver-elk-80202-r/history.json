@@ -4,7 +4,7 @@
   "name": "Bonelk Long-Life USB-C 5in1 Multiport Hub (Silver)",
   "url": "https://www.thegoodguys.com.au/bonelk-long-life-usb-c-5in1-multiport-hub-silver-elk-80202-r",
   "currency": "AUD",
-  "current_price": 49.0,
+  "current_price": 59.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-08",
       "price": 49.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 59.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

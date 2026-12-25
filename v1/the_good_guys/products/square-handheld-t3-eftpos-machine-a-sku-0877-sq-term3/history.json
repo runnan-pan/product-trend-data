@@ -4,17 +4,21 @@
   "name": "Square Handheld T3 EFTPOS Machine (A-SKU-0877)",
   "url": "https://www.thegoodguys.com.au/square-handheld-t3-eftpos-machine-a-sku-0877-sq-term3",
   "currency": "AUD",
-  "current_price": 349.0,
-  "rrp": null,
+  "current_price": 173.0,
+  "rrp": 349.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 349.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 173.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

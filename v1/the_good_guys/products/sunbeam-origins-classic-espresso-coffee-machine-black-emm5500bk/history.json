@@ -4,8 +4,8 @@
   "name": "Sunbeam Origins Classic Espresso Coffee Machine Black",
   "url": "https://www.thegoodguys.com.au/sunbeam-origins-classic-espresso-coffee-machine-black-emm5500bk",
   "currency": "AUD",
-  "current_price": 589.0,
-  "rrp": null,
+  "current_price": 388.0,
+  "rrp": 589.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 589.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 388.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

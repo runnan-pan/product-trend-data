@@ -4,7 +4,7 @@
   "name": "Nothing Phone (4a) 256GB Blue",
   "url": "https://www.thegoodguys.com.au/nothing-phone-4a-256gb-blue-a10400287",
   "currency": "AUD",
-  "current_price": 849.0,
+  "current_price": 699.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-10",
       "price": 849.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 699.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

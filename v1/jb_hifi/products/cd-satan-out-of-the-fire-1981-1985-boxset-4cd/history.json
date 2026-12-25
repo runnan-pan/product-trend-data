@@ -4,17 +4,21 @@
   "name": "Out Of The Fire 1981 - 1985 (Boxset)",
   "url": "https://www.jbhifi.com.au/products/cd-satan-out-of-the-fire-1981-1985-boxset-4cd",
   "currency": "AUD",
-  "current_price": 75.99,
-  "rrp": null,
+  "current_price": 60.79,
+  "rrp": 75.99,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 75.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 60.79
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

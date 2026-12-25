@@ -4,8 +4,8 @@
   "name": "Electrolux 7kg Vented Dryer",
   "url": "https://www.thegoodguys.com.au/electrolux-7kg-vented-dryer-edv705h3wc",
   "currency": "AUD",
-  "current_price": 649.0,
-  "rrp": null,
+  "current_price": 549.0,
+  "rrp": 649.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 649.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 549.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

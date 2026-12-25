@@ -4,8 +4,8 @@
   "name": "Westinghouse WWW9024M5WAS Easycare 500 Series 9kg/5kg Washer Dryer Combo (White)",
   "url": "https://www.jbhifi.com.au/products/westinghouse-www9024m5was-easycare-500-series-9kg-5kg-washer-dryer-combo-white",
   "currency": "AUD",
-  "current_price": 1199.0,
-  "rrp": null,
+  "current_price": 999.0,
+  "rrp": 1199.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1199.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 999.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

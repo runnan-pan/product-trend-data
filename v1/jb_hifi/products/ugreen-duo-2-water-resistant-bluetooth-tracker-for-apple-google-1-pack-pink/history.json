@@ -4,7 +4,7 @@
   "name": "Ugreen Duo 2 Water Resistant Bluetooth Tracker for Apple & Google 1 Pack (Pink)",
   "url": "https://www.jbhifi.com.au/products/ugreen-duo-2-water-resistant-bluetooth-tracker-for-apple-google-1-pack-pink",
   "currency": "AUD",
-  "current_price": 32.0,
+  "current_price": 39.95,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-12-05",
       "price": 32.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 39.95
     }
   ],
-  "snapshot_days": 13,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 20,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

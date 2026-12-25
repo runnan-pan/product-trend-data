@@ -4,7 +4,7 @@
   "name": "NUTRIBULLET Turbo Ultimate Pack Sage Green",
   "url": "https://www.thegoodguys.com.au/nutribullet-turbo-ultimate-pack-sage-green-nbt07400-1009sg",
   "currency": "AUD",
-  "current_price": 139.0,
+  "current_price": 99.0,
   "rrp": null,
   "in_stock": false,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 139.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 99.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

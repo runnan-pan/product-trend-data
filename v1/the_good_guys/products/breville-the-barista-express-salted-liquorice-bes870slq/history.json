@@ -4,7 +4,7 @@
   "name": "Breville The Barista Express Salted Liquorice",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-express-salted-liquorice-bes870slq",
   "currency": "AUD",
-  "current_price": 578.0,
+  "current_price": 568.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -32,9 +32,13 @@
     {
       "date": "2026-12-18",
       "price": 578.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 568.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

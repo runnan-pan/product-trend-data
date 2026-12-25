@@ -4,7 +4,7 @@
   "name": "Haier HRF510FHS 600 Series 509L French Door Refrigerator (Satina)",
   "url": "https://www.jbhifi.com.au/products/haier-hrf510fhs-600-series-509l-french-door-refrigerator-satina",
   "currency": "AUD",
-  "current_price": 1599.0,
+  "current_price": 1282.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -28,9 +28,17 @@
     {
       "date": "2026-12-17",
       "price": 1599.0
+    },
+    {
+      "date": "2026-12-22",
+      "price": 1462.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 1282.0
     }
   ],
-  "snapshot_days": 22,
-  "last_seen": "2026-12-17",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

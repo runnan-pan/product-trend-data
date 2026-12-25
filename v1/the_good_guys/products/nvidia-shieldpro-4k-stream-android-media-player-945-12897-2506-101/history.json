@@ -4,17 +4,21 @@
   "name": "Nvidia SHIELDPRO 4K STREAM ANDROID MEDIA PLAYER",
   "url": "https://www.thegoodguys.com.au/nvidia-shieldpro-4k-stream-android-media-player-945-12897-2506-101",
   "currency": "AUD",
-  "current_price": 389.0,
-  "rrp": null,
+  "current_price": 378.0,
+  "rrp": 389.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 389.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 378.0
     }
   ],
-  "snapshot_days": 23,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 29,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

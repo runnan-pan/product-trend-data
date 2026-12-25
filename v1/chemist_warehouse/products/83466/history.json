@@ -4,7 +4,7 @@
   "url": "https://www.chemistwarehouse.com.au/buy/83466/cenovis-cranberry-30-000mg-90-capsules-exclusive-size",
   "currency": "AUD",
   "current_price": 21.99,
-  "rrp": 34.49,
+  "rrp": 32.49,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -34,7 +34,7 @@
       "price": 21.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

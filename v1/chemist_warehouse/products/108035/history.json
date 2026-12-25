@@ -3,7 +3,7 @@
   "name": "Yves Saint Laurent Opium Black Eau de Parfum 90ml 3 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/108035/yves-saint-laurent-opium-black-eau-de-parfum-90ml-3-piece-set",
   "currency": "AUD",
-  "current_price": 189.0,
+  "current_price": 170.1,
   "rrp": 292.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 189.0
+    },
+    {
+      "date": "2026-12-24",
+      "price": 170.1
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

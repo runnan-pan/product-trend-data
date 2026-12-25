@@ -3,8 +3,8 @@
   "name": "Delta By Delta Goodrem Eau de Parfum 100ml plus Body Lotion and Rollerball 3 Piece Set",
   "url": "https://www.chemistwarehouse.com.au/buy/85601/delta-by-delta-goodrem-eau-de-parfum-100ml-plus-body-lotion-and-rollerball-3-piece-set",
   "currency": "AUD",
-  "current_price": 59.99,
-  "rrp": null,
+  "current_price": 53.99,
+  "rrp": 59.99,
   "in_stock": false,
   "pharmacist_only": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-24",
       "price": 59.99
+    },
+    {
+      "date": "2026-12-24",
+      "price": 53.99
     }
   ],
-  "snapshot_days": 117,
-  "last_seen": "2026-12-18",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-24",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }
