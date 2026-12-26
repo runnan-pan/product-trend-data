@@ -4,8 +4,8 @@
   "name": "Kapture KPT-W51 Wireless 5\" Apple Carplay Android Auto Navigation with  Dash Camera",
   "url": "https://www.jbhifi.com.au/products/kapture-kpt-w51-wireless-5-apple-carplay-android-auto-navigation-with-dash-camera",
   "currency": "AUD",
-  "current_price": 188.0,
-  "rrp": 279.0,
+  "current_price": 279.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-10",
       "price": 188.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 279.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

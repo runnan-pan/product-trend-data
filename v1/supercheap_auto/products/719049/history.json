@@ -3,8 +3,8 @@
   "name": "SCA Semi Synthetic Engine Oil 10W-40 20 Litre",
   "url": "https://www.supercheapauto.com.au/p/sca-sca-semi-synthetic-engine-oil-10w-40-20-litre/719049.html",
   "currency": "AUD",
-  "current_price": 156.99,
-  "rrp": null,
+  "current_price": 116.17,
+  "rrp": 156.99,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -27,9 +27,13 @@
     {
       "date": "2026-11-30",
       "price": 156.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 116.17
     }
   ],
-  "snapshot_days": 121,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 123,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }
