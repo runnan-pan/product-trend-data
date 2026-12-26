@@ -3,7 +3,7 @@
   "name": "Mustela No Rinse Cleansing Water 300ml",
   "url": "https://www.chemistwarehouse.com.au/buy/85574/mustela-no-rinse-cleansing-water-300ml",
   "currency": "AUD",
-  "current_price": 24.49,
+  "current_price": 19.95,
   "rrp": 26.6,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 24.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 19.95
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

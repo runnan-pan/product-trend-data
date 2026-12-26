@@ -3,16 +3,12 @@
   "name": "Bunjie Baby Top To Toe Wash 1L",
   "url": "https://www.chemistwarehouse.com.au/buy/137648/bunjie-baby-top-to-toe-wash-1l",
   "currency": "AUD",
-  "current_price": 34.49,
+  "current_price": 20.99,
   "rrp": 34.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 33.99
-    },
     {
       "date": "2026-09-07",
       "price": 20.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 34.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 20.99
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

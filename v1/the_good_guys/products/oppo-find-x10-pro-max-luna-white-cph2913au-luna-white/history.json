@@ -4,8 +4,8 @@
   "name": "OPPO Find X10 Pro Max Luna White",
   "url": "https://www.thegoodguys.com.au/oppo-find-x10-pro-max-luna-white-cph2913au-luna-white",
   "currency": "AUD",
-  "current_price": 2499.0,
-  "rrp": 2699.0,
+  "current_price": 2699.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-17",
       "price": 2499.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 2699.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

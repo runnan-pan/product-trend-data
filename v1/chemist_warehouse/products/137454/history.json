@@ -3,7 +3,7 @@
   "name": "Colgate Toothbrush 360 Degree Advanced Whole Mouth Health Soft 4 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/137454/colgate-toothbrush-360-degree-advanced-whole-mouth-health-soft-4-pack",
   "currency": "AUD",
-  "current_price": 11.99,
+  "current_price": 15.99,
   "rrp": 18.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -12,9 +12,13 @@
     {
       "date": "2026-08-25",
       "price": 11.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 15.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,8 +4,8 @@
   "name": "Jackson Surge Protected Hub Board w/ 2 x Power Socket, 2 x USB-C & 2 X USB-A Outlets",
   "url": "https://www.jbhifi.com.au/products/jackson-surge-protected-hub-board-w-2-x-power-socket-2-x-usb-c-2-x-usb-a-outlets",
   "currency": "AUD",
-  "current_price": 28.76,
-  "rrp": 35.95,
+  "current_price": 35.95,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 28.76
+    },
+    {
+      "date": "2026-12-26",
+      "price": 35.95
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

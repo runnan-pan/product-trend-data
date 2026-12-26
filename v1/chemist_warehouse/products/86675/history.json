@@ -3,16 +3,12 @@
   "name": "Dr. LeWinn's Brighten And Even Cellular Regeneration Cream 30ml",
   "url": "https://www.chemistwarehouse.com.au/buy/86675/dr-lewinn-s-reversaderm-antioxidant-regeneration-cream-30ml",
   "currency": "AUD",
-  "current_price": 50.49,
+  "current_price": 29.49,
   "rrp": 58.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 31.49
-    },
     {
       "date": "2026-10-01",
       "price": 37.69
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 50.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 29.49
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

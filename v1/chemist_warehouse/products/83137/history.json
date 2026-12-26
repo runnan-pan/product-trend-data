@@ -3,16 +3,12 @@
   "name": "Dr. LeWinn's Smooth + Firm Triple Action Serum 30g",
   "url": "https://www.chemistwarehouse.com.au/buy/83137/dr-lewinn-s-line-smoothing-complex-triple-action-day-defence-30g",
   "currency": "AUD",
-  "current_price": 60.49,
+  "current_price": 34.99,
   "rrp": 69.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 38.99
-    },
     {
       "date": "2026-10-01",
       "price": 46.69
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 60.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 34.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

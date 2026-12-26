@@ -4,7 +4,7 @@
   "name": "Mother!",
   "url": "https://www.jbhifi.com.au/products/mother-2017-4k-ultra-hd",
   "currency": "AUD",
-  "current_price": 13.5,
+  "current_price": 10.12,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 13.5
+    },
+    {
+      "date": "2026-12-26",
+      "price": 10.12
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

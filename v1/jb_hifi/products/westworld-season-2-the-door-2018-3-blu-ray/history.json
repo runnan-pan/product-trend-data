@@ -4,8 +4,8 @@
   "name": "Westworld - Season 2: The Door",
   "url": "https://www.jbhifi.com.au/products/westworld-season-2-the-door-2018-3-blu-ray",
   "currency": "AUD",
-  "current_price": 32.98,
-  "rrp": null,
+  "current_price": 24.74,
+  "rrp": 32.98,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 32.98
+    },
+    {
+      "date": "2026-12-26",
+      "price": 24.74
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

@@ -3,16 +3,12 @@
   "name": "Eaoron Moisturizing Hyaluronic Toner 120ml",
   "url": "https://www.chemistwarehouse.com.au/buy/145950/eaoron-moisturizing-hyaluronic-toner-120ml",
   "currency": "AUD",
-  "current_price": 24.99,
+  "current_price": 14.47,
   "rrp": 28.95,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 19.99
-    },
     {
       "date": "2026-09-07",
       "price": 14.47
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 24.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 14.47
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

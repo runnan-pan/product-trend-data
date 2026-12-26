@@ -3,7 +3,7 @@
   "name": "Manicare E14 Lash/Brow Brush",
   "url": "https://www.chemistwarehouse.com.au/buy/79539/manicare-tools-lash-brow-brush-23044",
   "currency": "AUD",
-  "current_price": 8.99,
+  "current_price": 6.24,
   "rrp": 12.49,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 8.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 6.24
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

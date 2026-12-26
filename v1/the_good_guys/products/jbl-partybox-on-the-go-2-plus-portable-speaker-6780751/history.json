@@ -4,17 +4,21 @@
   "name": "JBL PartyBox On The Go 2 Plus Portable Speaker",
   "url": "https://www.thegoodguys.com.au/jbl-partybox-on-the-go-2-plus-portable-speaker-6780751",
   "currency": "AUD",
-  "current_price": 445.0,
-  "rrp": 599.0,
+  "current_price": 395.0,
+  "rrp": 445.0,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 445.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 395.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

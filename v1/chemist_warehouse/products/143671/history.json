@@ -3,7 +3,7 @@
   "name": "Bioderma Cicabio Cr\u00e8me+ Soothing and Hydrating Restorative Cream 40ml",
   "url": "https://www.chemistwarehouse.com.au/buy/143671/bioderma-cicabio-creme-soothing-and-hydrating-restorative-cream-40ml",
   "currency": "AUD",
-  "current_price": 21.99,
+  "current_price": 16.69,
   "rrp": 23.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -40,9 +40,13 @@
     {
       "date": "2026-12-14",
       "price": 21.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 16.69
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

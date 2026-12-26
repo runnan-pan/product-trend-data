@@ -3,7 +3,7 @@
   "name": "Breathe Right Nasal Strips Clear Large 30",
   "url": "https://www.chemistwarehouse.com.au/buy/54402/breathe-right-clear-large-nasal-congestion-strips-30",
   "currency": "AUD",
-  "current_price": 30.99,
+  "current_price": 32.49,
   "rrp": 35.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-11-30",
       "price": 30.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 32.49
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

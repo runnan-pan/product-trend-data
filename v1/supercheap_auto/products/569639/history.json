@@ -3,8 +3,8 @@
   "name": "Tridon Oil Filter Cap TCC025 To Suit Mazda 3 Mazda 6 CX-7 Ford Escape",
   "url": "https://www.supercheapauto.com.au/p/tridon-tridon-oil-filter-cap-tcc025-to-suit-mazda-3-mazda-6-cx-7-ford-escape/569639.html",
   "currency": "AUD",
-  "current_price": 50.49,
-  "rrp": null,
+  "current_price": 37.36,
+  "rrp": 50.49,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -19,9 +19,13 @@
     {
       "date": "2026-11-30",
       "price": 50.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 37.36
     }
   ],
-  "snapshot_days": 48,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 50,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

@@ -3,16 +3,12 @@
   "name": "Dr. LeWinn's Smooth + Firm Firming Caviar Eye Serum 15ml",
   "url": "https://www.chemistwarehouse.com.au/buy/111835/dr-lewinns-line-smoothing-complex-intensive-action-caviar-eye-serum-15ml",
   "currency": "AUD",
-  "current_price": 68.49,
+  "current_price": 39.99,
   "rrp": 79.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 41.99
-    },
     {
       "date": "2026-10-01",
       "price": 50.39
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 68.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 39.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 87,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

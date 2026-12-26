@@ -4,8 +4,8 @@
   "name": "Journey Fortix Connect Semi SS Power Bank With Cable 20K Green",
   "url": "https://www.thegoodguys.com.au/journey-fortix-connect-semi-ss-power-bank-with-cable-20k-green-11901378911",
   "currency": "AUD",
-  "current_price": 119.0,
-  "rrp": null,
+  "current_price": 107.0,
+  "rrp": 109.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-14",
       "price": 119.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 107.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

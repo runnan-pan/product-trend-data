@@ -4,8 +4,8 @@
   "name": "LG 8kg Series 3 AI Heat Pump Dryer",
   "url": "https://www.thegoodguys.com.au/lg-8kg-series-3-ai-heat-pump-dryer-dxh3-08w",
   "currency": "AUD",
-  "current_price": 1199.0,
-  "rrp": 1478.0,
+  "current_price": 1188.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-24",
       "price": 1199.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 1188.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

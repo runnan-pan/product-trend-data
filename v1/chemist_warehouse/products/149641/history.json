@@ -3,7 +3,7 @@
   "name": "OPI On Point Instant Press-On Mani I Gleam of Spring",
   "url": "https://www.chemistwarehouse.com.au/buy/149641/opi-on-point-instant-press-on-mani-i-gleam-of-spring",
   "currency": "AUD",
-  "current_price": 14.0,
+  "current_price": 11.97,
   "rrp": 23.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-02",
       "price": 14.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 11.97
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

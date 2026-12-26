@@ -3,7 +3,7 @@
   "name": "Kristin Ess Weightless Shine Leave In Conditioner 250ml",
   "url": "https://www.chemistwarehouse.com.au/buy/108804/kristin-ess-weightless-shine-leave-in-conditioner-250ml",
   "currency": "AUD",
-  "current_price": 11.69,
+  "current_price": 16.99,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-12-14",
       "price": 11.69
+    },
+    {
+      "date": "2026-12-26",
+      "price": 16.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

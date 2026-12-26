@@ -3,16 +3,12 @@
   "name": "Dr. LeWinn's Barrier Protect Ceramide Balm 30ml",
   "url": "https://www.chemistwarehouse.com.au/buy/137463/dr-lewinn-s-barrier-protect-ceramide-balm-30ml",
   "currency": "AUD",
-  "current_price": 50.49,
+  "current_price": 29.24,
   "rrp": 58.49,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-10-01",
-      "price": 35.99
-    },
     {
       "date": "2026-10-08",
       "price": 34.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 50.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 29.24
     }
   ],
-  "snapshot_days": 85,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 80,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

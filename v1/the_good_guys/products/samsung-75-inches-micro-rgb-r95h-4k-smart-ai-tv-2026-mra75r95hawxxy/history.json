@@ -4,7 +4,7 @@
   "name": "Samsung 75\" MICRO RGB R95H 4K Smart AI TV 2026",
   "url": "https://www.thegoodguys.com.au/samsung-75-inches-micro-rgb-r95h-4k-smart-ai-tv-2026-mra75r95hawxxy",
   "currency": "AUD",
-  "current_price": 4987.0,
+  "current_price": 4476.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 4987.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 4476.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

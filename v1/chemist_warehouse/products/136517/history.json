@@ -3,16 +3,12 @@
   "name": "NYX Thick It Stick It Brow Mascara Brunette",
   "url": "https://www.chemistwarehouse.com.au/buy/136517/nyx-thick-it-stick-it-brow-mascara-brunette",
   "currency": "AUD",
-  "current_price": 11.5,
+  "current_price": 11.49,
   "rrp": 23.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 19.99
-    },
     {
       "date": "2026-09-07",
       "price": 11.49
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-02",
       "price": 11.5
+    },
+    {
+      "date": "2026-12-26",
+      "price": 11.49
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

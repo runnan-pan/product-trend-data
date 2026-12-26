@@ -3,7 +3,7 @@
   "name": "The Beauty Chef Collagen Boost Fermented Probiotic Elixir 500ml",
   "url": "https://www.chemistwarehouse.com.au/buy/148000/the-beauty-chef-collagen-boost-fermented-probiotic-elixir-500ml",
   "currency": "AUD",
-  "current_price": 40.99,
+  "current_price": 24.5,
   "rrp": 49.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 40.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 24.5
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

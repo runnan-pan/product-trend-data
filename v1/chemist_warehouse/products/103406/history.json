@@ -3,16 +3,12 @@
   "name": "B.Box Silicone Fresh Food Feeder Sage",
   "url": "https://www.chemistwarehouse.com.au/buy/103406/b-box-silicone-fresh-food-feeder-sage",
   "currency": "AUD",
-  "current_price": 12.49,
+  "current_price": 8.37,
   "rrp": 14.95,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 10.46
-    },
     {
       "date": "2026-09-07",
       "price": 8.37
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 12.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 8.37
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

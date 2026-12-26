@@ -3,15 +3,11 @@
   "name": "SCA Folding Garage Creeper 2 In 1 V2",
   "url": "https://www.supercheapauto.com.au/p/sca-sca-folding-garage-creeper-2-in-1-v2/630463.html",
   "currency": "AUD",
-  "current_price": 92.99,
-  "rrp": null,
+  "current_price": 68.81,
+  "rrp": 92.99,
   "in_stock": true,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-09-05",
-      "price": 69.74
-    },
     {
       "date": "2026-09-06",
       "price": 92.99
@@ -47,9 +43,13 @@
     {
       "date": "2026-12-14",
       "price": 92.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 68.81
     }
   ],
-  "snapshot_days": 111,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 112,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

@@ -3,16 +3,12 @@
   "name": "Go Healthy Magnesium Sleep 120 Vege Capsules Exclusive Size",
   "url": "https://www.chemistwarehouse.com.au/buy/143892/go-healthy-magnesium-sleep-120-vege-capsules-exclusive-size",
   "currency": "AUD",
-  "current_price": 20.99,
+  "current_price": 32.74,
   "rrp": null,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 41.99
-    },
     {
       "date": "2026-09-07",
       "price": 30.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 20.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 32.74
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

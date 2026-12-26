@@ -3,16 +3,12 @@
   "name": "St Tropez Gradual Tan Watermelon Firming Self Tanning Lotion 200ml",
   "url": "https://www.chemistwarehouse.com.au/buy/119010/st-tropez-gradual-tan-watermelon-firming-self-tanning-lotion-200ml",
   "currency": "AUD",
-  "current_price": 33.49,
+  "current_price": 22.69,
   "rrp": 37.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 18.99
-    },
     {
       "date": "2026-09-07",
       "price": 22.69
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 33.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 22.69
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

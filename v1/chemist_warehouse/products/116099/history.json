@@ -3,16 +3,12 @@
   "name": "Fusion Curcumin Advanced 60 Tablets",
   "url": "https://www.chemistwarehouse.com.au/buy/116099/fusion-curcumin-advanced-60-tablets",
   "currency": "AUD",
-  "current_price": 53.49,
+  "current_price": 32.99,
   "rrp": 65.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-25",
-      "price": 52.99
-    },
     {
       "date": "2026-09-07",
       "price": 32.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 53.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 32.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

@@ -4,8 +4,8 @@
   "name": "Remington Botanicals Straightener",
   "url": "https://www.thegoodguys.com.au/remington-botanicals-straightener-s5860au",
   "currency": "AUD",
-  "current_price": 63.0,
-  "rrp": 79.0,
+  "current_price": 49.0,
+  "rrp": 63.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-17",
       "price": 63.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 49.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

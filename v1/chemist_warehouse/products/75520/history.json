@@ -3,7 +3,7 @@
   "name": "Pine O Cleen Disinfectant Eucalyptus 1.25 Litre",
   "url": "https://www.chemistwarehouse.com.au/buy/75520/pine-o-cleen-disinfectant-eucalyptus-1-25-litre",
   "currency": "AUD",
-  "current_price": 8.49,
+  "current_price": 5.74,
   "rrp": 9.6,
   "in_stock": true,
   "pharmacist_only": false,
@@ -32,9 +32,13 @@
     {
       "date": "2026-11-30",
       "price": 8.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 5.74
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

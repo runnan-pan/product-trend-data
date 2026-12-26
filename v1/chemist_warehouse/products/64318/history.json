@@ -3,16 +3,12 @@
   "name": "Johnson's Face Care Moisturising Facial Cleansing Wipes For Dry Skin 25 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/64318/johnson-s-face-care-moisturising-facial-cleansing-wipes-for-dry-skin-25-pack",
   "currency": "AUD",
-  "current_price": 4.99,
+  "current_price": 5.99,
   "rrp": 7.2,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 4.99
-    },
     {
       "date": "2026-09-07",
       "price": 5.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 4.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 5.99
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

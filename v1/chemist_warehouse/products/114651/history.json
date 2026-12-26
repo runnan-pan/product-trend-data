@@ -3,7 +3,7 @@
   "name": "Nude By Nature Brow Pencil 03 Dark Brown",
   "url": "https://www.chemistwarehouse.com.au/buy/114651/nude-by-nature-brow-pencil-03-dark-brown",
   "currency": "AUD",
-  "current_price": 10.0,
+  "current_price": 9.47,
   "rrp": 18.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-10",
       "price": 10.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 9.47
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

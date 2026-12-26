@@ -4,7 +4,7 @@
   "name": "Breville The Kitchen Wizz 12 Food Processor",
   "url": "https://www.thegoodguys.com.au/breville-the-kitchen-wizz-12-food-processor-bfp710bss3ian1",
   "currency": "AUD",
-  "current_price": 549.0,
+  "current_price": 649.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-18",
       "price": 549.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 649.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

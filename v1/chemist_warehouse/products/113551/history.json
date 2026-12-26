@@ -3,7 +3,7 @@
   "name": "Cetaphil Baby Calendula Wash & Shampoo 400ml",
   "url": "https://www.chemistwarehouse.com.au/buy/113551/cetaphil-baby-calendula-wash-shampoo-400ml",
   "currency": "AUD",
-  "current_price": 10.19,
+  "current_price": 9.99,
   "rrp": 16.99,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 10.19
+    },
+    {
+      "date": "2026-12-26",
+      "price": 9.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

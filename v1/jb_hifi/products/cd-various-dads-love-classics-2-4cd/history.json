@@ -4,8 +4,8 @@
   "name": "Dads Love Classics 2",
   "url": "https://www.jbhifi.com.au/products/cd-various-dads-love-classics-2-4cd",
   "currency": "AUD",
-  "current_price": 39.99,
-  "rrp": null,
+  "current_price": 31.99,
+  "rrp": 39.99,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-10",
       "price": 39.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 31.99
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

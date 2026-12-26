@@ -4,7 +4,7 @@
   "name": "Smeg Classic 90cm Dual Fuel Upright Cooker, Anthracite",
   "url": "https://www.thegoodguys.com.au/smeg-classic-90cm-dual-fuel-upright-cooker-anthracite-fs9606as-1",
   "currency": "AUD",
-  "current_price": 2490.0,
+  "current_price": 2450.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 2490.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 2450.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

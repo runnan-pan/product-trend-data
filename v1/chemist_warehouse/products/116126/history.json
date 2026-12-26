@@ -3,16 +3,12 @@
   "name": "Fusion Kidney Tonic 60 Tablets",
   "url": "https://www.chemistwarehouse.com.au/buy/116126/fusion-kidney-tonic-60-tablets",
   "currency": "AUD",
-  "current_price": 45.49,
+  "current_price": 27.49,
   "rrp": 54.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 44.99
-    },
     {
       "date": "2026-09-07",
       "price": 27.49
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 45.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 27.49
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

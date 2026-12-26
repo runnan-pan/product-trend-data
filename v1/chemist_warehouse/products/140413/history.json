@@ -3,7 +3,7 @@
   "name": "Glow Culture Double Duty Retinol Repair Serum 30ml",
   "url": "https://www.chemistwarehouse.com.au/buy/140413/glow-culture-double-duty-retinol-repair-serum-30ml",
   "currency": "AUD",
-  "current_price": 50.99,
+  "current_price": 35.99,
   "rrp": 60.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-11-30",
       "price": 50.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 35.99
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

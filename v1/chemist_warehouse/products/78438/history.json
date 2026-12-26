@@ -3,8 +3,8 @@
   "name": "Depend Real Fit Super Incontinence Underwear for Women Large 8 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/78438/depend-women-real-fit-underwear-super-large-8-pack",
   "currency": "AUD",
-  "current_price": 17.99,
-  "rrp": null,
+  "current_price": 13.49,
+  "rrp": 17.99,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
@@ -36,9 +36,13 @@
     {
       "date": "2026-12-14",
       "price": 17.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 13.49
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

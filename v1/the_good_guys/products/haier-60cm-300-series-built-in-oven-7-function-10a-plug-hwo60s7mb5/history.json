@@ -4,7 +4,7 @@
   "name": "Haier 60cm 300 Series Built In Oven 7 Function 10A Plug",
   "url": "https://www.thegoodguys.com.au/haier-60cm-300-series-built-in-oven-7-function-10a-plug-hwo60s7mb5",
   "currency": "AUD",
-  "current_price": 495.0,
+  "current_price": 472.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 495.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 472.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

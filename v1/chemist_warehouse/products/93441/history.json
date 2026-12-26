@@ -3,7 +3,7 @@
   "name": "Oli6 - Stage 4 Goat A2 Milk Junior Drink 800g",
   "url": "https://www.chemistwarehouse.com.au/buy/93441/oli6-stage-4-dairy-goat-milk-drink-junior-800g",
   "currency": "AUD",
-  "current_price": 43.49,
+  "current_price": 36.93,
   "rrp": 46.75,
   "in_stock": true,
   "pharmacist_only": false,
@@ -20,9 +20,13 @@
     {
       "date": "2026-10-15",
       "price": 43.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 36.93
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

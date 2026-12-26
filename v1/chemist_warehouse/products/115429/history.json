@@ -3,7 +3,7 @@
   "name": "Palmolive Kids 3 In 1 Merry Strawberry 700ml",
   "url": "https://www.chemistwarehouse.com.au/buy/115429/palmolive-kids-3-in-1-merry-strawberry-700ml",
   "currency": "AUD",
-  "current_price": 8.99,
+  "current_price": 3.0,
   "rrp": 11.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-14",
       "price": 8.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 3.0
     }
   ],
-  "snapshot_days": 122,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 124,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

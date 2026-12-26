@@ -3,16 +3,12 @@
   "name": "SKIN1004 Madagascar Centella Soothing Cream 75ml",
   "url": "https://www.chemistwarehouse.com.au/buy/147011/skin1004-madagascar-centella-soothing-cream-75ml",
   "currency": "AUD",
-  "current_price": 23.49,
+  "current_price": 18.69,
   "rrp": 27.0,
   "in_stock": true,
   "pharmacist_only": false,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-08-24",
-      "price": 22.99
-    },
     {
       "date": "2026-09-07",
       "price": 19.99
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-14",
       "price": 23.49
+    },
+    {
+      "date": "2026-12-26",
+      "price": 18.69
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 111,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

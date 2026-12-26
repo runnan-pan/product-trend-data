@@ -3,7 +3,7 @@
   "name": "John Plunketts SuperFade De Pigment Treatment Moisturiser 50g",
   "url": "https://www.chemistwarehouse.com.au/buy/113486/john-plunketts-superfade-depigma-moisturiser-50g",
   "currency": "AUD",
-  "current_price": 30.69,
+  "current_price": 37.99,
   "rrp": 44.05,
   "in_stock": true,
   "pharmacist_only": false,
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-04",
       "price": 30.69
+    },
+    {
+      "date": "2026-12-26",
+      "price": 37.99
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

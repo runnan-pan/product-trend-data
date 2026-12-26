@@ -4,7 +4,7 @@
   "name": "Bosch SMS4HVI01A Series 4 14-Place Setting Freestanding Dishwasher (Stainless Steel)",
   "url": "https://www.jbhifi.com.au/products/bosch-sms4hvi01a-series-4-14-place-setting-freestanding-dishwasher-stainless-steel",
   "currency": "AUD",
-  "current_price": 1149.0,
+  "current_price": 1052.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-15",
       "price": 1149.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 1052.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

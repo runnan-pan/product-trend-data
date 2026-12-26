@@ -3,7 +3,7 @@
   "name": "Gillette Fusion Power Blades 12 Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/153209/gillette-fusion-power-blades-12pk",
   "currency": "AUD",
-  "current_price": 44.99,
+  "current_price": 48.39,
   "rrp": 81.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -40,9 +40,13 @@
     {
       "date": "2026-12-14",
       "price": 44.99
+    },
+    {
+      "date": "2026-12-26",
+      "price": 48.39
     }
   ],
-  "snapshot_days": 123,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 125,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

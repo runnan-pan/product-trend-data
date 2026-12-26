@@ -4,7 +4,7 @@
   "name": "Smeg TOASTER 50's STYLE 4 SLOT PINK",
   "url": "https://www.thegoodguys.com.au/smeg-toaster-50s-style-4-slot-pink-tsf03pkau",
   "currency": "AUD",
-  "current_price": 329.0,
+  "current_price": 299.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-07",
       "price": 329.0
+    },
+    {
+      "date": "2026-12-26",
+      "price": 299.0
     }
   ],
-  "snapshot_days": 29,
-  "last_seen": "2026-12-24",
+  "snapshot_days": 31,
+  "last_seen": "2026-12-26",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
