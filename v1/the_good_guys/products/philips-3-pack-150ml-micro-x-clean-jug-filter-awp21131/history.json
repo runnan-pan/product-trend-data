@@ -4,7 +4,7 @@
   "name": "Philips 3 Pack 150ml Micro X Clean Jug Filter",
   "url": "https://www.thegoodguys.com.au/philips-3-pack-150ml-micro-x-clean-jug-filter-awp21131",
   "currency": "AUD",
-  "current_price": 27.0,
+  "current_price": 35.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 27.0
+    },
+    {
+      "date": "2026-12-27",
+      "price": 35.0
     }
   ],
-  "snapshot_days": 31,
-  "last_seen": "2026-12-26",
+  "snapshot_days": 32,
+  "last_seen": "2026-12-27",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

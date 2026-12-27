@@ -4,7 +4,7 @@
   "name": "Philips Reverse Osmosis Purification Pure Mineral Water Station Chilled to Boiling",
   "url": "https://www.thegoodguys.com.au/philips-reverse-osmosis-purification-pure-mineral-water-station-chilled-to-boiling-add6921dg79",
   "currency": "AUD",
-  "current_price": 998.0,
+  "current_price": 1299.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 998.0
+    },
+    {
+      "date": "2026-12-27",
+      "price": 1299.0
     }
   ],
-  "snapshot_days": 31,
-  "last_seen": "2026-12-26",
+  "snapshot_days": 32,
+  "last_seen": "2026-12-27",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
