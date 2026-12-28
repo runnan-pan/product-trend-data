@@ -3,15 +3,11 @@
   "name": "Turtle Wax Bug Off  Windscreen Wash 750mL",
   "url": "https://www.supercheapauto.com.au/p/turtle-wax-turtle-wax-bug-off--windscreen-wash-750ml/367353.html",
   "currency": "AUD",
-  "current_price": 8.09,
-  "rrp": 13.49,
+  "current_price": 13.49,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-09-05",
-      "price": 9.36
-    },
     {
       "date": "2026-09-06",
       "price": 12.49
@@ -47,9 +43,13 @@
     {
       "date": "2026-12-26",
       "price": 8.09
+    },
+    {
+      "date": "2026-12-28",
+      "price": 13.49
     }
   ],
   "snapshot_days": 114,
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "disclaimer": "These are publicly displayed Supercheap Auto online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ by store or for in-store, Club, and delivery-only promotions. Selecting a store on the site is used to check stock or fitment, not recorded here."
 }

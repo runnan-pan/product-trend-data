@@ -4,7 +4,7 @@
   "name": "Westinghouse C2.7kW H3.25kW Reverse Cycle Split System",
   "url": "https://www.thegoodguys.com.au/westinghouse-c27kw-h325kw-reverse-cycle-split-system-wsd27hwc",
   "currency": "AUD",
-  "current_price": 688.0,
+  "current_price": 788.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-26",
       "price": 688.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 788.0
     }
   ],
-  "snapshot_days": 32,
-  "last_seen": "2026-12-27",
+  "snapshot_days": 33,
+  "last_seen": "2026-12-28",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,8 +4,8 @@
   "name": "Haier HWF75KW1 300 Series 7.5kg Front Load Washer (White)",
   "url": "https://www.jbhifi.com.au/products/haier-hwf75kw1-300-series-7-5kg-front-load-washer-white",
   "currency": "AUD",
-  "current_price": 388.0,
-  "rrp": 442.0,
+  "current_price": 445.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -36,9 +36,13 @@
     {
       "date": "2026-12-26",
       "price": 388.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 445.0
     }
   ],
-  "snapshot_days": 31,
-  "last_seen": "2026-12-26",
+  "snapshot_days": 33,
+  "last_seen": "2026-12-28",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

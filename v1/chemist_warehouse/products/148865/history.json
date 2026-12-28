@@ -3,7 +3,7 @@
   "name": "Voss Still Water Glass 375mL 24Pack",
   "url": "https://www.chemistwarehouse.com.au/buy/148865/voss-still-water-glass-375ml-24pack",
   "currency": "AUD",
-  "current_price": 64.8,
+  "current_price": 72.0,
   "rrp": 85.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -40,9 +40,13 @@
     {
       "date": "2026-12-17",
       "price": 64.8
+    },
+    {
+      "date": "2026-12-28",
+      "price": 72.0
     }
   ],
-  "snapshot_days": 126,
-  "last_seen": "2026-12-27",
+  "snapshot_days": 127,
+  "last_seen": "2026-12-28",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

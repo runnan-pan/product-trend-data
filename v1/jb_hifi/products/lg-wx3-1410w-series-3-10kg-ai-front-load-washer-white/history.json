@@ -4,8 +4,8 @@
   "name": "LG WX3-1410W Series 3 10kg Ai Front Load Washer (White)",
   "url": "https://www.jbhifi.com.au/products/lg-wx3-1410w-series-3-10kg-ai-front-load-washer-white",
   "currency": "AUD",
-  "current_price": 788.0,
-  "rrp": 888.0,
+  "current_price": 888.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-26",
       "price": 788.0
+    },
+    {
+      "date": "2026-12-28",
+      "price": 888.0
     }
   ],
-  "snapshot_days": 31,
-  "last_seen": "2026-12-26",
+  "snapshot_days": 33,
+  "last_seen": "2026-12-28",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
