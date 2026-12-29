@@ -3,7 +3,7 @@
   "name": "Waterpulse Portable Handheld Bidet 450ml with 30 Washing Salt Pack Bundle",
   "url": "https://www.chemistwarehouse.com.au/buy/149524/waterpulse-portable-handheld-bidet-450ml-with-30-washing-salt-pack-bundle",
   "currency": "AUD",
-  "current_price": 27.0,
+  "current_price": 34.99,
   "rrp": 49.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-10",
       "price": 27.0
+    },
+    {
+      "date": "2026-12-29",
+      "price": 34.99
     }
   ],
-  "snapshot_days": 127,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 128,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

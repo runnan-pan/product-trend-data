@@ -3,7 +3,7 @@
   "name": "Caremax Massage Conductive Gel for TENS Machine 100ml",
   "url": "https://www.chemistwarehouse.com.au/buy/151894/caremax-massage-conductive-gel-for-tens-machine-100ml-1unit",
   "currency": "AUD",
-  "current_price": 16.5,
+  "current_price": 17.99,
   "rrp": 25.0,
   "in_stock": true,
   "pharmacist_only": false,
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-12",
       "price": 16.5
+    },
+    {
+      "date": "2026-12-29",
+      "price": 17.99
     }
   ],
-  "snapshot_days": 126,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 127,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

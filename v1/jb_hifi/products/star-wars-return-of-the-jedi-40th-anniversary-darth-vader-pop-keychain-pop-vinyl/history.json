@@ -4,8 +4,8 @@
   "name": "Star Wars: Return of the Jedi 40th Anniversary -Darth Vader Pop! Keychain",
   "url": "https://www.jbhifi.com.au/products/star-wars-return-of-the-jedi-40th-anniversary-darth-vader-pop-keychain-pop-vinyl",
   "currency": "AUD",
-  "current_price": 8.99,
-  "rrp": 11.99,
+  "current_price": 11.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 8.99
+    },
+    {
+      "date": "2026-12-29",
+      "price": 11.99
     }
   ],
-  "snapshot_days": 33,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 34,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

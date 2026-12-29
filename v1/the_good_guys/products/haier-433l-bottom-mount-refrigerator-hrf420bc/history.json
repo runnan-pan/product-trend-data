@@ -4,15 +4,11 @@
   "name": "Haier 433L Bottom Mount Refrigerator",
   "url": "https://www.thegoodguys.com.au/haier-433l-bottom-mount-refrigerator-hrf420bc",
   "currency": "AUD",
-  "current_price": 698.0,
+  "current_price": 784.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-11-26",
-      "price": 792.0
-    },
     {
       "date": "2026-11-30",
       "price": 738.0
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-26",
       "price": 698.0
+    },
+    {
+      "date": "2026-12-29",
+      "price": 784.0
     }
   ],
-  "snapshot_days": 33,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 30,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

@@ -4,8 +4,8 @@
   "name": "One Piece - Buggy The Clown (On Throne) NYCC 2024 Pop! Deluxe",
   "url": "https://www.jbhifi.com.au/products/one-piece-buggy-the-clown-on-throne-nycc-2024-pop-deluxe-pop-vinyl",
   "currency": "AUD",
-  "current_price": 22.5,
-  "rrp": 30.0,
+  "current_price": 30.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 22.5
+    },
+    {
+      "date": "2026-12-29",
+      "price": 30.0
     }
   ],
-  "snapshot_days": 33,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 34,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
