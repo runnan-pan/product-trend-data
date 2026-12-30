@@ -3,7 +3,7 @@
   "name": "Moov Head Lice Shampoo 200Ml - Lice/Nits",
   "url": "https://www.chemistwarehouse.com.au/buy/61229/moov-head-lice-shampoo-200ml-lice-nits",
   "currency": "AUD",
-  "current_price": 13.5,
+  "current_price": 14.0,
   "rrp": 26.49,
   "in_stock": true,
   "pharmacist_only": false,
@@ -36,9 +36,13 @@
     {
       "date": "2026-12-02",
       "price": 13.5
+    },
+    {
+      "date": "2026-12-30",
+      "price": 14.0
     }
   ],
-  "snapshot_days": 128,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 129,
+  "last_seen": "2026-12-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

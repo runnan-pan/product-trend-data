@@ -4,8 +4,8 @@
   "name": "LG DXH3-08W Series 3 8kg Ai Heat Pump Dryer (White)",
   "url": "https://www.jbhifi.com.au/products/lg-dxh3-08w-series-3-8kg-ai-heat-pump-dryer-white",
   "currency": "AUD",
-  "current_price": 1199.0,
-  "rrp": 1499.0,
+  "current_price": 1188.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 1199.0
+    },
+    {
+      "date": "2026-12-29",
+      "price": 1188.0
     }
   ],
-  "snapshot_days": 33,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 34,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

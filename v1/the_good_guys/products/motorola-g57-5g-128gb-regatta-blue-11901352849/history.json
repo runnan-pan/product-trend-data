@@ -4,7 +4,7 @@
   "name": "Motorola g57 5G 128GB Regatta",
   "url": "https://www.thegoodguys.com.au/motorola-g57-5g-128gb-regatta-blue-11901352849",
   "currency": "AUD",
-  "current_price": 299.0,
+  "current_price": 199.0,
   "rrp": null,
   "in_stock": false,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 299.0
+    },
+    {
+      "date": "2026-12-30",
+      "price": 199.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 35,
+  "last_seen": "2026-12-30",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

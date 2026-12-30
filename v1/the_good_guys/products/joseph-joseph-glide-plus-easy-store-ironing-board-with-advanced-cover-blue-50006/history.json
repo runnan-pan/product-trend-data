@@ -4,8 +4,8 @@
   "name": "Joseph Joseph Glide Plus Easy Store Ironing Board with Advanced Cover Blue",
   "url": "https://www.thegoodguys.com.au/joseph-joseph-glide-plus-easy-store-ironing-board-with-advanced-cover-blue-50006",
   "currency": "AUD",
-  "current_price": 249.0,
-  "rrp": null,
+  "current_price": 125.0,
+  "rrp": 249.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 249.0
+    },
+    {
+      "date": "2026-12-30",
+      "price": 125.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 35,
+  "last_seen": "2026-12-30",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

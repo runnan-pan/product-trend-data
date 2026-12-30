@@ -4,7 +4,7 @@
   "name": "Logitech MX Anywhere 3S Wireless Mouse (Pale Grey)",
   "url": "https://www.jbhifi.com.au/products/logitech-mx-anywhere-3s-wireless-mouse-pale-grey",
   "currency": "AUD",
-  "current_price": 118.0,
+  "current_price": 139.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 118.0
+    },
+    {
+      "date": "2026-12-30",
+      "price": 139.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 35,
+  "last_seen": "2026-12-30",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

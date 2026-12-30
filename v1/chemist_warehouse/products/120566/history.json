@@ -3,7 +3,7 @@
   "name": "Bondi Sands Gradual Tanning Lotion Skin Illuminator 150ml",
   "url": "https://www.chemistwarehouse.com.au/buy/120566/bondi-sands-gradual-tanning-lotion-skin-illuminator-150ml",
   "currency": "AUD",
-  "current_price": 13.99,
+  "current_price": 12.5,
   "rrp": 23.95,
   "in_stock": true,
   "pharmacist_only": false,
@@ -44,9 +44,13 @@
     {
       "date": "2026-12-26",
       "price": 13.99
+    },
+    {
+      "date": "2026-12-30",
+      "price": 12.5
     }
   ],
-  "snapshot_days": 128,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 129,
+  "last_seen": "2026-12-30",
   "disclaimer": "These are publicly displayed Chemist Warehouse online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ for online-only promotions, marketplace sellers, or PBS / pharmacist-only items."
 }

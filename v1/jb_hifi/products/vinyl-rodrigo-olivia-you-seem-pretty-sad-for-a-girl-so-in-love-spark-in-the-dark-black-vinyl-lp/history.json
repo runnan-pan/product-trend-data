@@ -5,8 +5,8 @@
   "url": "https://www.jbhifi.com.au/products/vinyl-rodrigo-olivia-you-seem-pretty-sad-for-a-girl-so-in-love-spark-in-the-dark-black-vinyl-lp",
   "currency": "AUD",
   "current_price": 47.99,
-  "rrp": 59.99,
-  "in_stock": true,
+  "rrp": null,
+  "in_stock": false,
   "source": "live",
   "changes": [
     {
@@ -22,7 +22,7 @@
       "price": 47.99
     }
   ],
-  "snapshot_days": 33,
-  "last_seen": "2026-12-28",
+  "snapshot_days": 34,
+  "last_seen": "2026-12-29",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }
