@@ -4,15 +4,11 @@
   "name": "Breville The Barista Touch Impress Brushed Stainless Steel Brass (Cold Brew)",
   "url": "https://www.thegoodguys.com.au/breville-the-barista-touch-impress-brushed-stainless-steel-brass-cold-brew-bes881bsb4ian1",
   "currency": "AUD",
-  "current_price": 1487.0,
+  "current_price": 1698.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
-    {
-      "date": "2026-12-06",
-      "price": 1999.0
-    },
     {
       "date": "2026-12-09",
       "price": 1598.0
@@ -48,9 +44,13 @@
     {
       "date": "2026-12-30",
       "price": 1487.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1698.0
     }
   ],
-  "snapshot_days": 25,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 24,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

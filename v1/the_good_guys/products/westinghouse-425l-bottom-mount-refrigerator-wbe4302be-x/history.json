@@ -4,7 +4,7 @@
   "name": "Westinghouse 425L Bottom Mount Refrigerator",
   "url": "https://www.thegoodguys.com.au/westinghouse-425l-bottom-mount-refrigerator-wbe4302be-x",
   "currency": "AUD",
-  "current_price": 1099.0,
+  "current_price": 705.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 1099.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 705.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

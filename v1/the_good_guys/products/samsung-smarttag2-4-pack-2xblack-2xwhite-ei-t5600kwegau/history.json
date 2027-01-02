@@ -4,7 +4,7 @@
   "name": "Samsung SmartTag2 4 Pack (2xBlack 2xWhite)",
   "url": "https://www.thegoodguys.com.au/samsung-smarttag2-4-pack-2xblack-2xwhite-ei-t5600kwegau",
   "currency": "AUD",
-  "current_price": 118.0,
+  "current_price": 169.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 118.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 169.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

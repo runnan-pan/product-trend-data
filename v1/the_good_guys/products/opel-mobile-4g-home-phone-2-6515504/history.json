@@ -4,8 +4,8 @@
   "name": "Opel Mobile 4G Home Phone 2",
   "url": "https://www.thegoodguys.com.au/opel-mobile-4g-home-phone-2-6515504",
   "currency": "AUD",
-  "current_price": 199.0,
-  "rrp": null,
+  "current_price": 179.0,
+  "rrp": 199.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 199.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 179.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

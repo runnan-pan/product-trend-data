@@ -4,8 +4,8 @@
   "name": "LIFTED or The Story Is In The Soil, Keep Your Ear To The Ground: A Companion (Gold Vinyl)",
   "url": "https://www.jbhifi.com.au/products/vinyl-bright-eyes-lifted-or-the-story-is-in-the-soil-keep-your-ear-to-the-ground-a-companion-gold-vinyl-12in-colour-may-vary",
   "currency": "AUD",
-  "current_price": 43.99,
-  "rrp": 54.99,
+  "current_price": 54.99,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 43.99
+    },
+    {
+      "date": "2027-01-01",
+      "price": 54.99
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

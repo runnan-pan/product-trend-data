@@ -4,17 +4,21 @@
   "name": "Hobolite Micro 8W Bi-Color Continuous LED Light Standard Kit",
   "url": "https://www.jbhifi.com.au/products/hobolite-micro-8w-bi-color-continuous-led-light-standard-kit",
   "currency": "AUD",
-  "current_price": 169.0,
-  "rrp": 349.0,
+  "current_price": 349.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 169.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 349.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

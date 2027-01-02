@@ -4,7 +4,7 @@
   "name": "Sonos Sub Mini",
   "url": "https://www.thegoodguys.com.au/sonos-sub-mini-subm1au1blk",
   "currency": "AUD",
-  "current_price": 559.0,
+  "current_price": 699.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 559.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 699.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

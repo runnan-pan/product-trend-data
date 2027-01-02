@@ -4,7 +4,7 @@
   "name": "Ring Wired Video Doorbell 2K - Plug-In - Speckled Grey",
   "url": "https://www.thegoodguys.com.au/ring-wired-video-doorbell-2k-plug-in-speckled-grey-b0fjjjbjk1",
   "currency": "AUD",
-  "current_price": 49.0,
+  "current_price": 99.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-12-20",
       "price": 49.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 99.0
     }
   ],
-  "snapshot_days": 11,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 13,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

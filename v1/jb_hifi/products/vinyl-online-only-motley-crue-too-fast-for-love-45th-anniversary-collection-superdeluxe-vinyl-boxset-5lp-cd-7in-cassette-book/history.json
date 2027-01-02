@@ -4,8 +4,8 @@
   "name": "Too Fast For Love (45th Anniversary Collection) (SuperDeluxe Vinyl Boxset)",
   "url": "https://www.jbhifi.com.au/products/vinyl-online-only-motley-crue-too-fast-for-love-45th-anniversary-collection-superdeluxe-vinyl-boxset-5lp-cd-7in-cassette-book",
   "currency": "AUD",
-  "current_price": 352.0,
-  "rrp": 440.0,
+  "current_price": 440.0,
+  "rrp": null,
   "in_stock": false,
   "source": "live",
   "changes": [
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-24",
       "price": 352.0
+    },
+    {
+      "date": "2026-12-30",
+      "price": 440.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

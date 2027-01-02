@@ -4,7 +4,7 @@
   "name": "Sunbeam 1.7 Litre Obliq Collection Kettle",
   "url": "https://www.thegoodguys.com.au/sunbeam-17-litre-obliq-collection-kettle-kep3007wh",
   "currency": "AUD",
-  "current_price": 79.0,
+  "current_price": 54.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-04",
       "price": 79.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 54.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

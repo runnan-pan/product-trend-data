@@ -4,8 +4,8 @@
   "name": "Sony 32\" W830K BRAVIA LED HDR Google TV",
   "url": "https://www.jbhifi.com.au/products/sony-32-w830k-bravia-led-hdr-google-tv",
   "currency": "AUD",
-  "current_price": 495.0,
-  "rrp": null,
+  "current_price": 349.0,
+  "rrp": 477.0,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -24,9 +24,13 @@
     {
       "date": "2026-12-30",
       "price": 495.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 349.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

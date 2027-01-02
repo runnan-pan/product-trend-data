@@ -4,7 +4,7 @@
   "name": "Sunbeam Cafe Style Sandwich Maker 4 Slice",
   "url": "https://www.thegoodguys.com.au/sunbeam-cafe-style-sandwich-maker-4-slice-spm4000ss",
   "currency": "AUD",
-  "current_price": 99.0,
+  "current_price": 79.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -20,9 +20,13 @@
     {
       "date": "2026-12-17",
       "price": 99.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 79.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

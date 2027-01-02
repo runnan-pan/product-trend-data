@@ -4,7 +4,7 @@
   "name": "JBL SB510 3.1ch Soundbar with built in sub",
   "url": "https://www.thegoodguys.com.au/jbl-sb510-31ch-soundbar-with-built-in-sub-6082378",
   "currency": "AUD",
-  "current_price": 140.0,
+  "current_price": 249.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-26",
       "price": 140.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 249.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

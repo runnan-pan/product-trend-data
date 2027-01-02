@@ -4,8 +4,8 @@
   "name": "Directed by Don Siegel (Imprint Limited Edition)",
   "url": "https://www.jbhifi.com.au/products/directed-by-don-siegel-imprint-limited-edition-4-blu-ray",
   "currency": "AUD",
-  "current_price": 93.75,
-  "rrp": 125.0,
+  "current_price": 125.0,
+  "rrp": null,
   "in_stock": true,
   "source": "live",
   "changes": [
@@ -16,9 +16,13 @@
     {
       "date": "2026-12-24",
       "price": 93.75
+    },
+    {
+      "date": "2027-01-01",
+      "price": 125.0
     }
   ],
-  "snapshot_days": 34,
-  "last_seen": "2026-12-29",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed JB Hi-Fi online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or member and other promotions. JB Hi-Fi Marketplace listings sold by third parties are not recorded."
 }

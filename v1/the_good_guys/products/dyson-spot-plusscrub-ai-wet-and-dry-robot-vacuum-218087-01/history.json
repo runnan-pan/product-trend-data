@@ -4,7 +4,7 @@
   "name": "Dyson Spot+Scrub Ai Wet & Dry Robot Vacuum",
   "url": "https://www.thegoodguys.com.au/dyson-spot-plusscrub-ai-wet-and-dry-robot-vacuum-218087-01",
   "currency": "AUD",
-  "current_price": 988.0,
+  "current_price": 1999.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -28,9 +28,13 @@
     {
       "date": "2026-12-17",
       "price": 988.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1999.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

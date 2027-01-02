@@ -4,17 +4,21 @@
   "name": "Fisher & Paykel Series 9, Contemporary Double DishDrawer Dishwasher",
   "url": "https://www.thegoodguys.com.au/fisher-and-paykel-double-dishdrawer-dishwasher-stainless-steel-dd60d4nx9",
   "currency": "AUD",
-  "current_price": 1980.0,
-  "rrp": null,
+  "current_price": 1869.0,
+  "rrp": 1980.0,
   "in_stock": null,
   "source": "live",
   "changes": [
     {
       "date": "2026-11-26",
       "price": 1980.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 1869.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

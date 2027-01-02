@@ -4,7 +4,7 @@
   "name": "Fisher & Paykel 90cm Series 9 Classic 5 Burner Dual Fuel Pyrolytic Cooker",
   "url": "https://www.thegoodguys.com.au/fisher-and-paykel-90cm-freestanding-dual-fuel-cooker-or90scg6b1",
   "currency": "AUD",
-  "current_price": 6750.0,
+  "current_price": 7499.0,
   "rrp": null,
   "in_stock": null,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-11-26",
       "price": 6750.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 7499.0
     }
   ],
-  "snapshot_days": 35,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 37,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }

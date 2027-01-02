@@ -4,7 +4,7 @@
   "name": "Ring Battery Video Doorbell 2K Plus - Nickle Silver",
   "url": "https://www.thegoodguys.com.au/ring-battery-video-doorbell-2k-plus-nickel-silver-b0f14n7hhh",
   "currency": "AUD",
-  "current_price": 119.0,
+  "current_price": 249.0,
   "rrp": null,
   "in_stock": true,
   "source": "live",
@@ -12,9 +12,13 @@
     {
       "date": "2026-12-20",
       "price": 119.0
+    },
+    {
+      "date": "2027-01-01",
+      "price": 249.0
     }
   ],
-  "snapshot_days": 11,
-  "last_seen": "2026-12-30",
+  "snapshot_days": 13,
+  "last_seen": "2027-01-01",
   "disclaimer": "These are publicly displayed The Good Guys online prices that we recorded. They are not an official history, not a lowest-price guarantee, and may differ from in-store prices or other promotions. Promotional prices can end without notice."
 }
